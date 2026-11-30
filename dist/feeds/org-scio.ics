@@ -79,9 +79,9 @@ BEGIN:VEVENT
 SUMMARY:Making relational\, place-based public services ordinary
 DTSTART:20260921T124500Z
 DTEND:20260921T141500Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261130T154605Z
 UID:8c00d12aaf979855624fa772@systemsmap.antlerboy.com
-SEQUENCE:107
+SEQUENCE:108
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:SCiO / SysPrac26\nBenjamin Taylor's workshop at SysPrac26. Con
  ference booking required.\nLanguage: Not specified\nLanguage requirements:
@@ -89,7 +89,7 @@ DESCRIPTION:SCiO / SysPrac26\nBenjamin Taylor's workshop at SysPrac26. Con
  s://www.systemspractice.org/Schedule26\nPresenter withdrew from the confer
  ence session\; organiser's follow-up offers separate online workshops. Che
  cked 7 October 2026.
-LAST-MODIFIED:20261129T133357Z
+LAST-MODIFIED:20261130T154605Z
 LOCATION:LR4\, Vincent Building\, Cranfield University\, United Kingdom
 STATUS:CANCELLED
 TRANSP:TRANSPARENT
@@ -255,9 +255,9 @@ BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - November 2026
 DTSTART:20261116T183000Z
 DTEND:20261116T210000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261130T154605Z
 UID:76da874472c5593ae9184169@systemsmap.antlerboy.com
-SEQUENCE:23
+SEQUENCE:24
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  ion for systems practitioners and others. See the organiser’s page for c
@@ -266,7 +266,7 @@ DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  tps://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november
  -2026\nManually checked against the SCiO event page on 30 October 2026. Ch
  eck the organiser for later changes.
-LAST-MODIFIED:20261129T133357Z
+LAST-MODIFIED:20261130T154605Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -347,13 +347,34 @@ DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
  y-meeting-december-2025-live-woerden-and-dutch\nTitle year differs from th
- e published date. Check with the organiser.
+ e published date. Check with the organiser.\nNo longer found in the latest
+  source listing\; confirmation needed.\nThis event could not be rechecked 
+ on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.systemspractice.org/events/scio-nl-monthly-meeting-decembe
  r-2025-live-woerden-and-dutch
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SCIO-NL monthly meeting December 2026 (live WOERDEN and in Dutch)
+DTSTART:20261211T113000Z
+DTEND:20261211T153000Z
+DTSTAMP:20261130T154605Z
+UID:15234885158e5833b8895611@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
+ y-meeting-december-2026-live-woerden-and-dutch
+LAST-MODIFIED:20261130T154605Z
+LOCATION:Woerden\, Netherlands
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-nl-monthly-meeting-decembe
+ r-2026-live-woerden-and-dutch
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SCiO Finland Systemic Pre-Christmas Party
@@ -433,6 +454,25 @@ URL:https://www.systemspractice.org/events/kybernetik-stammtisch-jahresabs
  chluss-offene-beitrage-1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SCIO-NL monthly meeting January 2027 (live WOERDEN and in Dutch)
+DTSTART:20270115T113000Z
+DTEND:20270115T150000Z
+DTSTAMP:20261130T154605Z
+UID:c9d599a823c77845d2ab14c9@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
+ y-meeting-january-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261130T154605Z
+LOCATION:Woerden\, Netherlands
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-nl-monthly-meeting-january
+ -2027-live-woerden-and-dutch
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - January 2027
 DTSTART:20270118T183000Z
 DTEND:20270118T210000Z
@@ -470,6 +510,25 @@ URL:https://www.systemspractice.org/events/deep-dive-intervisie-critical-s
  ystems-heuristics-1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SCIO-NL monthly meeting February 2027 (live WOERDEN and in Dutch)
+DTSTART:20270212T113000Z
+DTEND:20270212T150000Z
+DTSTAMP:20261130T154605Z
+UID:d0a74be484dd11a42d162b7d@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
+ y-meeting-february-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261130T154605Z
+LOCATION:Woerden\, Netherlands
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-nl-monthly-meeting-februar
+ y-2027-live-woerden-and-dutch
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Deep Dive Intervisie: Critical Systems Heuristics
 DTSTART:20270218T170000Z
 DTEND:20270218T190000Z
@@ -487,6 +546,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.systemspractice.org/events/deep-dive-intervisie-critical-s
  ystems-heuristics-3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SCIO-NL monthly meeting March 2027 (live WOERDEN and in Dutch)
+DTSTART:20270312T113000Z
+DTEND:20270312T150000Z
+DTSTAMP:20261130T154605Z
+UID:886fa62901e8054f940d697e@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
+ y-meeting-march-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261130T154605Z
+LOCATION:Woerden\, Netherlands
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-nl-monthly-meeting-march-2
+ 027-live-woerden-and-dutch
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deep Dive Intervisie: Critical Systems Heuristics
@@ -508,6 +586,44 @@ URL:https://www.systemspractice.org/events/deep-dive-intervisie-critical-s
  ystems-heuristics-4
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SCIO-NL monthly meeting April 2027 (live WOERDEN and in Dutch)
+DTSTART:20270409T103000Z
+DTEND:20270409T140000Z
+DTSTAMP:20261130T154605Z
+UID:67dd75e0a573c173326b4a28@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
+ y-meeting-april-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261130T154605Z
+LOCATION:Woerden\, Netherlands
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-nl-monthly-meeting-april-2
+ 027-live-woerden-and-dutch
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SCIO-NL monthly meeting May 2027 (live WOERDEN and in Dutch)
+DTSTART:20270507T103000Z
+DTEND:20270507T140000Z
+DTSTAMP:20261130T154605Z
+UID:38515c02708825b0561fcd24@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
+ y-meeting-may-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261130T154605Z
+LOCATION:Woerden\, Netherlands
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-nl-monthly-meeting-may-202
+ 7-live-woerden-and-dutch
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Deep Dive Intervisie: Critical Systems Heuristics
 DTSTART:20270520T160000Z
 DTEND:20270520T180000Z
@@ -525,5 +641,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.systemspractice.org/events/deep-dive-intervisie-critical-s
  ystems-heuristics-5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SCIO-NL monthly meeting June 2027 (live WOERDEN and in Dutch)
+DTSTART:20270604T103000Z
+DTEND:20270604T140000Z
+DTSTAMP:20261130T154605Z
+UID:6ddacc9697abac76c3a56325@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
+ y-meeting-june-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261130T154605Z
+LOCATION:Woerden\, Netherlands
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-nl-monthly-meeting-june-20
+ 27-live-woerden-and-dutch
 END:VEVENT
 END:VCALENDAR
