@@ -169,4 +169,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://cssociety.org/event/5bc59df7-f92a-47d3-8f82-c4f18928f4f6/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Conference on Complex Systems 2027
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270925
+DTSTAMP:20261201T225117Z
+UID:2c0bcf64f82287712f447e0a@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complex Systems Society\n\nLanguage: Not specified\nLanguage r
+ equirements: Not specified\nInterpretation: Not specified\nAccess: See org
+ aniser\nhttps://cssociety.org/event/4815535f-a660-49a9-b82d-5ce91ba893e7/
+ \nDate-only listing\; check the organiser for session times.
+LAST-MODIFIED:20261201T225117Z
+LOCATION:Wroclaw (Poland) Copyright © 2023 Complex Systems Society - All 
+ rights reserved css@cssociety.org Privacy Policy Powered by Smart Systems
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://cssociety.org/event/4815535f-a660-49a9-b82d-5ce91ba893e7/
+END:VEVENT
 END:VCALENDAR
