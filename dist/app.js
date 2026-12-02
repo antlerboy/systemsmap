@@ -81,7 +81,7 @@
     renderPins();$('#reset-map').addEventListener('click',()=>map.setView([23,8],2));
   }
   function openEvent(id){const e=events.find(x=>x.id===id);if(!e)return;selectedId=id;
-    $('#detail-content').innerHTML=`<p class="eyebrow">${esc(e.organiser)}</p><h2>${esc(e.title)}</h2>${badge(e)}<p>${esc(when(e))}</p><dl><dt>Where</dt><dd>${esc(place(e))}${e.locationPrecision==='city'?'<br><small>Map pin is approximate, at city level.</small>':''}</dd>${focus(e).length?`<dt>Geographic focus</dt><dd>${esc(focus(e).join(', '))}<br><small>Focus does not imply an access restriction.</small></dd>`:''}<dt>Language</dt><dd>${esc(e.language)}</dd><dt>Language requirements</dt><dd>${esc(e.languageRequirement||'Not specified by the organiser')}</dd><dt>Interpretation</dt><dd>${esc(e.interpretation||'Not specified by the organiser')}</dd><dt>Cost</dt><dd>${esc(e.price)}</dd><dt>Access</dt><dd>${esc(e.access)}</dd></dl>${e.description?`<p>${esc(e.description)}</p>`:''}${e.notes.length?`<p class="event-meta">${e.notes.map(esc).join('<br>')}</p>`:''}<p class="event-meta">Last found: ${esc(new Date(e.lastSeen).toLocaleDateString('en-GB'))}${e.stale?' · Latest recheck incomplete':''}</p><div class="detail-buttons"><a class="button" href="${safe(e.url)}" target="_blank" rel="noopener">Event details / booking</a>${e.calendarEligible?`<button class="secondary" data-download="${esc(e.id)}">Add to calendar</button>`:''}</div><p class="event-meta">Sources: ${e.sources.map(s=>`<a target="_blank" rel="noopener" href="${safe(s.url)}">${esc(s.name)}</a>`).join(', ')}</p><a class="event-meta" href="https://github.com/antlerboy/systemsmap/issues/new?title=${encodeURIComponent('Correction: '+e.title)}&body=${encodeURIComponent('Event: '+e.url+'\n\nCorrection and evidence:\n')}">Report a correction</a>`;
+    $('#detail-content').innerHTML=`<p class="eyebrow">${esc(e.organiser)}</p><h2>${esc(e.title)}</h2>${badge(e)}<p>${esc(when(e))}</p><dl><dt>Where</dt><dd>${esc(place(e))}${e.locationPrecision==='city'?'<br><small>Map pin is approximate, at city level.</small>':''}</dd>${focus(e).length?`<dt>Geographic focus</dt><dd>${esc(focus(e).join(', '))}<br><small>Focus does not imply an access restriction.</small></dd>`:''}<dt>Language</dt><dd>${esc(e.language)}</dd><dt>Language requirements</dt><dd>${esc(e.languageRequirement||'Not specified by the organiser')}</dd><dt>Interpretation</dt><dd>${esc(e.interpretation||'Not specified by the organiser')}</dd><dt>Cost</dt><dd>${esc(e.price)}</dd><dt>Access</dt><dd>${esc(e.access)}</dd></dl>${e.description?`<p>${esc(e.description)}</p>`:''}${e.notes.length?`<p class="event-meta">${e.notes.map(esc).join('<br>')}</p>`:''}<p class="event-meta">Last found: ${esc(new Date(e.lastSeen).toLocaleDateString('en-GB'))}${e.stale?' · Latest recheck incomplete':''}</p><div class="detail-buttons"><a class="button" href="${safe(e.url)}" target="_blank" rel="noopener">Event details / booking</a>${e.calendarEligible?`<button class="secondary" aria-describedby="detail-export-status" data-download="${esc(e.id)}">Add to calendar</button>`:''}</div><p id="detail-export-status" class="event-meta" role="status" aria-live="polite"></p><p class="event-meta">Sources: ${e.sources.map(s=>`<a target="_blank" rel="noopener" href="${safe(s.url)}">${esc(s.name)}</a>`).join(', ')}</p><a class="event-meta" href="https://github.com/antlerboy/systemsmap/issues/new?title=${encodeURIComponent('Correction: '+e.title)}&body=${encodeURIComponent('Event: '+e.url+'\n\nCorrection and evidence:\n')}">Report a correction</a>`;
     $('#detail').showModal();
   }
   const icEsc=s=>String(s??'').replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
@@ -91,15 +91,20 @@
     for(const [k,f] of [['start','DTSTART'],['end','DTEND']])if(e[k])a.push(f+(e.allDay?';VALUE=DATE:':':')+(e.allDay?e[k].replace(/-/g,''):new Date(e[k]).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')));
     a.push('URL:'+e.url,'LOCATION:'+icEsc(e.location),'DESCRIPTION:'+icEsc(e.organiser+'\n'+(focus(e).length?'Geographic focus: '+focus(e).join(', ')+'\n':'')+'Language: '+e.language+'\nLanguage requirements: '+(e.languageRequirement||'Not specified')+'\nInterpretation: '+(e.interpretation||'Not specified')+'\nAccess: '+e.access+'\n'+e.url+'\n'+e.notes.join('\n')),'STATUS:'+(e.status==='cancelled'?'CANCELLED':'CONFIRMED'),'TRANSP:TRANSPARENT','END:VEVENT');
   }return a.concat('END:VCALENDAR').map(fold).join('\r\n')+'\r\n';}
+  function exportStatus(message){
+    $('#export-status').textContent=message;
+    const detailStatus=$('#detail-export-status');
+    if($('#detail').open&&detailStatus)detailStatus.textContent=message;
+  }
   function download(es){
     const included=es.filter(e=>e.calendarEligible);
-    if(!included.length){$('#export-status').textContent='No events with published time zones to download.';return;}
+    if(!included.length){exportStatus('No events with published time zones to download.');return;}
     let url;
     try{
       const blob=new Blob([ics(included)],{type:'text/calendar;charset=utf-8'}),a=document.createElement('a');
       url=URL.createObjectURL(blob);a.href=url;a.download='systems-events.ics';a.click();
-      $('#export-status').textContent=`Downloaded ${included.length} event${included.length===1?'':'s'}.${es.length>included.length?' '+(es.length-included.length)+' excluded because their time zone is not published.':''}`;
-    }catch{$('#export-status').textContent='The download could not start. Try again, or use a calendar subscription below.';}
+      exportStatus(`Download started for ${included.length} event${included.length===1?'':'s'}.${es.length>included.length?' '+(es.length-included.length)+' excluded because their time zone is not published.':''}`);
+    }catch{exportStatus('The download could not start. Try again, or use a calendar subscription below.');}
     finally{if(url)setTimeout(()=>URL.revokeObjectURL(url),1000);}
   }
   function updateFeed(){const url=new URL(dataBase+'feeds/'+$('#feed').value+'.ics',location.href).href;$('#feed-url').textContent=url;$('#feed-url').href=url;$('#webcal-feed').href=url.replace(/^https?:/,'webcal:');$('#google-feed').href='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(url.replace(/^https?:/,'webcal:'));$('#copy-status').textContent='';}

@@ -1,8 +1,6 @@
 name: Review product reliability
 on:
   pull_request:
-  push:
-    branches: ['codex/commission-15-calendar-reliability-20261202']
 permissions:
   contents: read
 jobs:
@@ -38,5 +36,5 @@ jobs:
         if: always()
         with:
           name: synthetic-product-review
-          path: .product-test-results/
+          path: test-results/calendar/
           if-no-files-found: ignore

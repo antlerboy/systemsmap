@@ -4,7 +4,7 @@ const fs=require('node:fs/promises');
 const http=require('node:http');
 const path=require('node:path');
 const {chromium}=require('playwright');
-const root=path.resolve('dist'),out=path.resolve('.product-test-results');
+const root=path.resolve('dist'),out=path.resolve('test-results/calendar');
 const base={organiser:'Synthetic organiser',organisationIds:['example'],description:'Synthetic fixture, not a real event.',format:'online',country:'',location:'Online',audienceCountries:[],audienceRegions:[],language:'English',topics:['systems'],notes:[],updatedAt:'2026-12-01T12:00:00Z',lastSeen:'2026-12-01T12:00:00Z',sequence:2,url:'https://example.org/event',access:'Fixture only',price:'Not applicable',sources:[{name:'Synthetic fixture',url:'https://example.org/'}]};
 const events=[
  {...base,id:'synthetic-midnight',title:'Synthetic midnight workshop',start:'2027-06-01T00:30:00+02:00',end:'2027-06-01T02:00:00+02:00',timezone:'Europe/Berlin',calendarEligible:true,allDay:false},
@@ -38,7 +38,7 @@ const server=http.createServer(async(req,res)=>{
    const context=await browser.newContext({viewport:{width,height:900},timezoneId:'Europe/London',acceptDownloads:true});
    await context.route('**/*',route=>new URL(route.request().url()).hostname==='127.0.0.1'?route.continue():route.abort());
    const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
-   await page.goto(origin);
+   await page.goto(origin+'/?period=all');
    await page.waitForFunction(()=>document.querySelector('#count').textContent==='3 events');
    await page.selectOption('#period','all');
    assert.match(await page.locator('#export-status').textContent(),/^2 of 3 events can be downloaded\. 1 excluded/);
@@ -71,6 +71,17 @@ const server=http.createServer(async(req,res)=>{
    evidence.push({width,passed:true,flow:'Open, filter, read dates, keyboard-download, check exclusion, and export an all-day event.'});
    await context.close();
   }
+  const blocked=await browser.newContext({timezoneId:'Europe/London'});
+  await blocked.addInitScript(()=>{URL.createObjectURL=()=>{throw Error('Synthetic blocked download');};});
+  await blocked.route('**/*',route=>new URL(route.request().url()).hostname==='127.0.0.1'?route.continue():route.abort());
+  const blockedPage=await blocked.newPage();await blockedPage.goto(origin+'/?period=all');
+  await blockedPage.waitForFunction(()=>document.querySelector('#count').textContent==='3 events');
+  await blockedPage.locator('[data-event="synthetic-midnight"]').click();
+  await blockedPage.locator('[data-download="synthetic-midnight"]').click();
+  assert.match(await blockedPage.locator('#detail-export-status').textContent(),/could not start/);
+  assert(await blockedPage.locator('#detail').evaluate(node=>node.open));
+  evidence.push({passed:true,flow:'Blocked single-event download explains failure inside the open dialog.'});
+  await blocked.close();
   const context=await browser.newContext();
   await context.route('**/*',route=>{
    const url=new URL(route.request().url());

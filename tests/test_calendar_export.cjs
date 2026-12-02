@@ -41,6 +41,8 @@ next.test.setEvents([]);next.test.render();check('Empty selection explained',nex
 check('Local demo uses its own data',next.test.dataBase==='./');
 check('Blocked browser download gives recovery text',(next.test.download([event]),next.el('#export-status').textContent.includes('calendar subscription')));
 check('No eligible events do not trigger a download',(next.test.download([{...event,calendarEligible:false}]),next.el('#export-status').textContent==='No events with published time zones to download.'));
+next.el('#detail').open=true;next.test.download([event]);
+check('Blocked single-event download is explained in the dialog',next.el('#detail-export-status').textContent.includes('calendar subscription'));
 return {checks,event};
 
 })();
