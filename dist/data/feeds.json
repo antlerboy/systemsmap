@@ -2,17 +2,17 @@
   {
     "id": "all",
     "name": "All systems, cybernetics, and complexity events",
-    "events": 340
+    "events": 346
   },
   {
     "id": "online",
     "name": "Online events",
-    "events": 101
+    "events": 107
   },
   {
     "id": "topic-systems",
     "name": "Systems thinking",
-    "events": 156
+    "events": 162
   },
   {
     "id": "topic-cybernetics",
@@ -32,7 +32,7 @@
   {
     "id": "topic-systemic-design",
     "name": "Systemic design",
-    "events": 14
+    "events": 20
   },
   {
     "id": "topic-relational-public-services",
@@ -122,7 +122,7 @@
   {
     "id": "org-rsd",
     "name": "Relating Systems Thinking and Design (RSD)",
-    "events": 11
+    "events": 17
   },
   {
     "id": "org-sda",
