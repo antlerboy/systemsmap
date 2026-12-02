@@ -57,3 +57,12 @@ Shanghai remains unconfirmed. Later RSDX sessions are not inferred from broad mo
 The Streaming Knowledge hub additionally confirms two 7 October sessions: Shades of Metadesign (03:00–04:30 PDT) and CMM Office Hours (09:00–10:00 PDT). Added both. The 8–9 October paper-talk event already exists; individual parallel paper panels are left within that programme rather than duplicating the conference listing. No 5 October mapping session was displayed in the checked public session list. Source: https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA
 
 Publication check found that sessions sharing a booking URL and day were being merged. Added explicit occurrence keys to the additional same-day workshops, preserving IDs for the already published first session of each day. Verified all eight RSD records survive collector deduplication.
+
+
+## 2 December 2026: final public programme check
+
+The organiser's RSDX link redirects to its public Zoom hub. The final Streaming Knowledge programme lists Mapping the Under-Visible on 5 October (16:00–17:00 BST), Symbiotic Design Framework on 7 October (14:00–15:00 BST), and four separately timed workshop blocks on 9 October. Added these six records with distinct source UIDs and occurrence keys. The CMM Office Hours slot remains 7 October 17:00–18:00 BST; its existing ID is unchanged. The 8–9 October paper talks already have an aggregate programme record; their parallel paper panels are not duplicated here.
+
+The earlier Shades of Metadesign record is retained with an explicit note that it was absent from the final visible session list. Absence alone does not prove cancellation. Shanghai remains undated in the organiser's navigation, so no Shanghai date is added. The inconsistent August–October / August–November wording is not turned into a continuous calendar booking.
+
+Primary sources checked: https://rsdsymposium.org/rsd15/rsd15-events/ ; https://rsdsymposium.org/rsd15-rsdx-online/ ; https://rsdsymposium.org/rsd15-cmmi/ ; https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA

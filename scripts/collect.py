@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse, parse_qs, quote, unquote
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
+from xml.etree import ElementTree
 import requests
 import html
 from bs4 import BeautifulSoup
@@ -415,13 +416,17 @@ def parse_thempra(soup,source,url):
     return events
 
 def parse_discovery_feed(text,source,url):
-    soup=BeautifulSoup(text,'xml')
-    for item in soup.find_all('item'):
-        title=clean(item.title.text if item.title else '')
-        body=' '.join(el.text for el in item.find_all(['description','encoded']))
-        if not re.search(r'event|workshop|seminar|conference|webinar|2026|2027',title,re.I):continue
-        post=item.find('link');post=post.text if post else url
+    root=ElementTree.fromstring(text)
+    for item in root.iter():
+        if item.tag.rsplit('}',1)[-1]!='item':continue
+        children={el.tag.rsplit('}',1)[-1]:el for el in item}
+        title=clean(''.join(children['title'].itertext()) if 'title' in children else '')
+        body=html.unescape(' '.join(''.join(el.itertext()) for key,el in children.items() if key in ('description','encoded')))
+        if not re.search(r'\b(?:events?|workshops?|seminars?|conferences?|webinars?|symposium|speaking at|registration|register|join us)\b',title+' '+BeautifulSoup(body,'html.parser').get_text(' ',strip=True),re.I):continue
+        post=clean(''.join(children['link'].itertext())) if 'link' in children else url
         links=re.findall(r'https?://[^\s<>"\']+',body)
+        # Excerpt-only feeds omit the external links. Keep the public post for review.
+        if not links and post.startswith(('http://','https://')):links=[post]
         for link in list(dict.fromkeys(links))[:12]:
             with GUARD:DISCOVERED.append(dict(name=title[:140],url=link,foundOn=post,checkedAt=STAMP,reviewStatus='date_and_organiser_check_required'))
     return []
@@ -430,13 +435,15 @@ def collect_source(source):
     report={**source,'checkedAt':STAMP,'status':'ok','message':'','events':0,'feedsFound':[],'pagesChecked':0}
     events=[];errors=[];successful=0
     try:
-        text,url=get(source['url']);soup=BeautifulSoup(text,'html.parser');successful+=1;report['pagesChecked']+=1
+        text,url=get(source['url']);soup=BeautifulSoup('' if source['adapter']=='rss_discovery' else text,'html.parser');successful+=1;report['pagesChecked']+=1
         if text.lstrip().startswith('BEGIN:VCALENDAR'):
             events+=parse_ics(text,source,url)
         # Detect explicit parked/reassigned domains, never import unrelated pages.
         if re.search(r'casino|slot gacor|togel|buy this domain',soup.title.get_text() if soup.title else '',re.I):raise ValueError('Domain appears unrelated to this organisation; review needed')
         if source['adapter']=='thempra':events+=parse_thempra(soup,source,url)
-        elif source['adapter']=='rss_discovery':events+=parse_discovery_feed(text,source,url)
+        elif source['adapter']=='rss_discovery':
+            report['postsChecked']=sum(1 for item in ElementTree.fromstring(text).iter() if item.tag.rsplit('}',1)[-1]=='item')
+            events+=parse_discovery_feed(text,source,url)
         elif source['adapter']=='wordpress_discovery':
             posts=json.loads(text).get('posts',[])
             for post in posts:

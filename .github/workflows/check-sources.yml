@@ -1,0 +1,37 @@
+name: Check public source updates
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install existing event parsers
+        run: pip install -r requirements.txt
+      - name: Check calendar and submission behaviour
+        run: |
+          python -m unittest discover -s tests -v
+          node tests/test_interface.cjs
+      - name: Probe the public SysCoI RSS discovery source
+        run: |
+          python - <<'PY'
+          import importlib.util, json
+          spec=importlib.util.spec_from_file_location('collector','scripts/collect.py')
+          module=importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          source=next(s for s in json.load(open('data/sources.json')) if s['id']=='syscoi')
+          events,report=module.collect_source(source)
+          assert not report['errors'], report
+          assert report['status'] in ('ok','needs-review'), report
+          assert report.get('postsChecked',0)>0, report
+          assert module.DISCOVERED, 'Feed was read but no review candidates were discovered'
+          assert all(d.get('foundOn','').startswith('https://stream.syscoi.com/') for d in module.DISCOVERED)
+          print(json.dumps({'status':report['status'],'postsChecked':report['postsChecked'],'reviewCandidates':len(module.DISCOVERED),'directEvents':len(events)},indent=2))
+          PY

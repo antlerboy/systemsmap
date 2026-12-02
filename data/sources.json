@@ -357,8 +357,8 @@
   {
     "id": "syscoi",
     "name": "Systems Community of Inquiry: event discovery",
-    "url": "https://public-api.wordpress.com/rest/v1.1/sites/stream.syscoi.com/posts/?number=100",
-    "adapter": "wordpress_discovery",
+    "url": "https://stream.syscoi.com/feed/",
+    "adapter": "rss_discovery",
     "topics": [
       "systems"
     ],
