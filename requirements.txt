@@ -3,3 +3,4 @@ beautifulsoup4==4.15.0
 icalendar==7.3.0
 recurring-ical-events==3.8.2
 python-dateutil==2.9.0.post0
+lxml==6.2.1
