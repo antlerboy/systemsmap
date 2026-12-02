@@ -436,7 +436,9 @@ def collect_source(source):
         # Detect explicit parked/reassigned domains, never import unrelated pages.
         if re.search(r'casino|slot gacor|togel|buy this domain',soup.title.get_text() if soup.title else '',re.I):raise ValueError('Domain appears unrelated to this organisation; review needed')
         if source['adapter']=='thempra':events+=parse_thempra(soup,source,url)
-        elif source['adapter']=='rss_discovery':events+=parse_discovery_feed(text,source,url)
+        elif source['adapter']=='rss_discovery':
+            report['postsChecked']=len(BeautifulSoup(text,'xml').find_all('item'))
+            events+=parse_discovery_feed(text,source,url)
         elif source['adapter']=='wordpress_discovery':
             posts=json.loads(text).get('posts',[])
             for post in posts:
