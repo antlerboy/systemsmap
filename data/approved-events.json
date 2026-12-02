@@ -732,7 +732,10 @@
     "description": "A separately scheduled session in the RSD15 Streaming Knowledge programme. Listed contributors: Mathilda Tham and Hannah Jones. Times transcribed from the public Zoom programme, displayed in PDT. See the programme for participation details and registration.",
     "access": "Registration through the organiser's Zoom event page",
     "uid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#shades-of-metadesign-diversity-and-coherence-in-emergence",
-    "submission": "https://github.com/antlerboy/systemsmap/issues/3"
+    "submission": "https://github.com/antlerboy/systemsmap/issues/3",
+    "notes": [
+      "Earlier programme listing: this session was not shown in the final organiser session list checked on 2 December 2026. Its earlier time has not been reconfirmed; no cancellation or replacement is inferred."
+    ]
   },
   {
     "title": "RSD15: CMM Office Hours",
@@ -1417,5 +1420,137 @@
       "Date, time, hybrid format, and speakers checked against Guild and the organiser's event page on 9 November 2026. Toronto time is 18:30–20:15 EST on 18 November; UK time is 23:30 GMT on 18 November to 01:15 GMT on 19 November.",
       "Cost is not stated on the accessible event pages; check registration."
     ]
+  },
+  {
+    "title": "RSD15: Mapping the Under-Visible",
+    "url": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA",
+    "organiser": "RSD15 / Systemic Design Association",
+    "start": "2026-10-05T16:00:00+01:00",
+    "end": "2026-10-05T17:00:00+01:00",
+    "timezone": "Europe/London",
+    "location": "Online",
+    "format": "online",
+    "topics": [
+      "systems",
+      "systemic-design"
+    ],
+    "description": "A separately timed mapping or workshop session in the published RSD15 Streaming Knowledge programme. Listed contributors: Neha Mandlik, Ayano Iwasaki, Malavika A B, and other listed contributors. Times transcribed from the organiser's public Zoom programme displayed in BST.",
+    "access": "The session is now past; see the organiser's programme for its public record",
+    "notes": [
+      "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
+    ],
+    "uid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#mapping-the-under-visible",
+    "recurrenceId": "2026-10-05T16:00:00+01:00",
+    "submission": "https://github.com/antlerboy/systemsmap/issues/3"
+  },
+  {
+    "title": "RSD15: Interactive: Symbiotic Design Framework",
+    "url": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA",
+    "organiser": "RSD15 / Systemic Design Association",
+    "start": "2026-10-07T14:00:00+01:00",
+    "end": "2026-10-07T15:00:00+01:00",
+    "timezone": "Europe/London",
+    "location": "Online",
+    "format": "online",
+    "topics": [
+      "systems",
+      "systemic-design"
+    ],
+    "description": "A separately timed mapping or workshop session in the published RSD15 Streaming Knowledge programme. Listed contributors: Gonzalo Raineri. Times transcribed from the organiser's public Zoom programme displayed in BST.",
+    "access": "The session is now past; see the organiser's programme for its public record",
+    "notes": [
+      "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
+    ],
+    "uid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#symbiotic-design-framework",
+    "recurrenceId": "2026-10-07T14:00:00+01:00",
+    "submission": "https://github.com/antlerboy/systemsmap/issues/3"
+  },
+  {
+    "title": "RSD15: KAIZO FUTURES: Pluralistic Speculations through Collaborative Digital Kitbashing",
+    "url": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA",
+    "organiser": "RSD15 / Systemic Design Association",
+    "start": "2026-10-09T13:00:00+01:00",
+    "end": "2026-10-09T15:00:00+01:00",
+    "timezone": "Europe/London",
+    "location": "Online",
+    "format": "online",
+    "topics": [
+      "systems",
+      "systemic-design"
+    ],
+    "description": "A separately timed mapping or workshop session in the published RSD15 Streaming Knowledge programme. Listed contributors: Shahid Javed Ali, Sahil Thappa, and Fabiana Rovera. Times transcribed from the organiser's public Zoom programme displayed in BST.",
+    "access": "The session is now past; see the organiser's programme for its public record",
+    "notes": [
+      "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
+    ],
+    "uid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#kaizo-futures",
+    "recurrenceId": "2026-10-09T13:00:00+01:00",
+    "submission": "https://github.com/antlerboy/systemsmap/issues/3"
+  },
+  {
+    "title": "RSD15: Shifting Systems Awareness: Inner Work and Human Skills for Authentic Engagement",
+    "url": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA",
+    "organiser": "RSD15 / Systemic Design Association",
+    "start": "2026-10-09T14:00:00+01:00",
+    "end": "2026-10-09T16:00:00+01:00",
+    "timezone": "Europe/London",
+    "location": "Online",
+    "format": "online",
+    "topics": [
+      "systems",
+      "systemic-design"
+    ],
+    "description": "A separately timed mapping or workshop session in the published RSD15 Streaming Knowledge programme. Listed contributors: Sheila Pontis and Sara Ghione. Times transcribed from the organiser's public Zoom programme displayed in BST.",
+    "access": "The session is now past; see the organiser's programme for its public record",
+    "notes": [
+      "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
+    ],
+    "uid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#shifting-systems-awareness",
+    "recurrenceId": "2026-10-09T14:00:00+01:00",
+    "submission": "https://github.com/antlerboy/systemsmap/issues/3"
+  },
+  {
+    "title": "RSD15: A Quest for Roots: Pluralising Processes of Deep Scaling for Regenerative Sustainability – lecture",
+    "url": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA",
+    "organiser": "RSD15 / Systemic Design Association",
+    "start": "2026-10-09T15:00:00+01:00",
+    "end": "2026-10-09T16:00:00+01:00",
+    "timezone": "Europe/London",
+    "location": "Online",
+    "format": "online",
+    "topics": [
+      "systems",
+      "systemic-design"
+    ],
+    "description": "A separately timed mapping or workshop session in the published RSD15 Streaming Knowledge programme. Listed contributors: Perin Ruttonsha and Fabiana Rovera. Times transcribed from the organiser's public Zoom programme displayed in BST.",
+    "access": "The session is now past; see the organiser's programme for its public record",
+    "notes": [
+      "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
+    ],
+    "uid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#a-quest-for-roots-lecture",
+    "recurrenceId": "2026-10-09T15:00:00+01:00",
+    "submission": "https://github.com/antlerboy/systemsmap/issues/3"
+  },
+  {
+    "title": "RSD15: A Quest for Roots: Pluralising Processes of Deep Scaling for Regenerative Sustainability – discussion",
+    "url": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA",
+    "organiser": "RSD15 / Systemic Design Association",
+    "start": "2026-10-09T16:00:00+01:00",
+    "end": "2026-10-09T17:00:00+01:00",
+    "timezone": "Europe/London",
+    "location": "Online",
+    "format": "online",
+    "topics": [
+      "systems",
+      "systemic-design"
+    ],
+    "description": "A separately timed mapping or workshop session in the published RSD15 Streaming Knowledge programme. Listed contributors: Perin Ruttonsha and Fabiana Rovera. Times transcribed from the organiser's public Zoom programme displayed in BST.",
+    "access": "The session is now past; see the organiser's programme for its public record",
+    "notes": [
+      "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
+    ],
+    "uid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#a-quest-for-roots-discussion",
+    "recurrenceId": "2026-10-09T16:00:00+01:00",
+    "submission": "https://github.com/antlerboy/systemsmap/issues/3"
   }
 ]
