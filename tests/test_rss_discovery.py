@@ -30,13 +30,14 @@ class RssDiscoveryTests(unittest.TestCase):
         <description><![CDATA[The guest is speaking at the SCiO UK Virtual conference.]]></description>
         </item><item><title>Research paper (2026)</title>
         <link>https://stream.syscoi.com/research/</link>
-        <description><![CDATA[A paper without an event invitation.]]></description>
+        <description><![CDATA[A paper about regulation.]]></description>
         </item></channel></rss>"""
         before=list(collect.DISCOVERED)
         try:
             collect.DISCOVERED.clear()
             events=collect.parse_discovery_feed(feed,{'id':'syscoi'},'https://stream.syscoi.com/feed/')
             self.assertEqual(events,[])
+            self.assertEqual(len(collect.DISCOVERED),1)
             self.assertEqual(collect.DISCOVERED[0]['url'],'https://stream.syscoi.com/2026/11/16/teaching-meaning/')
             self.assertEqual(collect.DISCOVERED[0]['reviewStatus'],'date_and_organiser_check_required')
         finally:
