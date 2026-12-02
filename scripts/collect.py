@@ -421,10 +421,12 @@ def parse_discovery_feed(text,source,url):
         if item.tag.rsplit('}',1)[-1]!='item':continue
         children={el.tag.rsplit('}',1)[-1]:el for el in item}
         title=clean(''.join(children['title'].itertext()) if 'title' in children else '')
-        if not re.search(r'event|workshop|seminar|conference|webinar|2026|2027',title,re.I):continue
         body=html.unescape(' '.join(''.join(el.itertext()) for key,el in children.items() if key in ('description','encoded')))
+        if not re.search(r'\b(?:events?|workshops?|seminars?|conferences?|webinars?|symposium|speaking at|registration|register|join us)\b',title+' '+BeautifulSoup(body,'html.parser').get_text(' ',strip=True),re.I):continue
         post=clean(''.join(children['link'].itertext())) if 'link' in children else url
         links=re.findall(r'https?://[^\s<>"\']+',body)
+        # Excerpt-only feeds omit the external links. Keep the public post for review.
+        if not links and post.startswith(('http://','https://')):links=[post]
         for link in list(dict.fromkeys(links))[:12]:
             with GUARD:DISCOVERED.append(dict(name=title[:140],url=link,foundOn=post,checkedAt=STAMP,reviewStatus='date_and_organiser_check_required'))
     return []
