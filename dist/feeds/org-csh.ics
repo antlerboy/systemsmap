@@ -1259,6 +1259,31 @@ URL:https://csh.ac.at/events/why-is-collective-action-so-challenging-in-th
  e-modern-world/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:WEdnesday TALK – with Hiroki Sayama (Binghamton University)
+DTSTART:20270120T150000Z
+DTEND:20270120T160000Z
+DTSTAMP:20261204T052128Z
+UID:f0479b86700942095283f4e4@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nAdaptive networks in action: social dy
+ namics\, biological modeling\, and beyond Adaptive networks are a class of
+  dynamical network models in which both the states of nodes/edges and the 
+ structure of the network itself interact with each other and co-evolve at 
+ similar time scales. They have been actively studied since the mid-2000s a
+ nd are now considered one of the major modeling frameworks in networ\nLang
+ uage: Not specified\nLanguage requirements: Not specified\nInterpretation:
+  Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/wednesday-
+ talk-with-hiroki-sayama-binghamton-university/
+LAST-MODIFIED:20261204T052128Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/wednesday-talk-with-hiroki-sayama-binghamton-
+ university/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Winter School 2027
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305

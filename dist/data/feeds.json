@@ -2,7 +2,7 @@
   {
     "id": "all",
     "name": "All systems, cybernetics, and complexity events",
-    "events": 346
+    "events": 347
   },
   {
     "id": "online",
@@ -22,7 +22,7 @@
   {
     "id": "topic-complexity",
     "name": "Complexity",
-    "events": 139
+    "events": 140
   },
   {
     "id": "topic-system-dynamics",
@@ -102,7 +102,7 @@
   {
     "id": "org-csh",
     "name": "Complexity Science Hub",
-    "events": 48
+    "events": 49
   },
   {
     "id": "org-css",
