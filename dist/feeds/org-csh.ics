@@ -1209,6 +1209,30 @@ TRANSP:TRANSPARENT
 URL:https://csh.ac.at/events/wednesday-salon-with-dirk-helbing/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Why is collective action so challenging in the modern world?
+DTSTART:20261210T170000Z
+DTEND:20261210T183000Z
+DTSTAMP:20261206T134231Z
+UID:841c5538180fe709f959892d@systemsmap.antlerboy.com
+SEQUENCE:3
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nOpportunities and obstacles for collec
+ tive action in the age of AICitizens can feel discouraged and powerless in
+  the face of rapid and sweeping changes in our political systems\, economi
+ es\, and environment. And yet\, as Margaret Mead reminded us\, we should 
+ “never doubt that a small group of thoughtful\, committed citizens can c
+ hange the world\; indeed\, it's the only thing that ever has." New technol
+ og\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
+ etation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/wh
+ y-is-collective-action-so-challenging-in-the-modern-world/
+LAST-MODIFIED:20261206T134231Z
+LOCATION:CSH Salon
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/why-is-collective-action-so-challenging-in-th
+ e-modern-world/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Public Panel: Collective Action in the Modern World – Opportunit
  ies and Obstacles for Collective Action in the Age of AI
 DTSTART:20261210T180000Z
@@ -1237,36 +1261,12 @@ URL:https://csh.ac.at/events/public-panel-collective-action-in-the-modern-
  world-opportunities-and-obstacles-for-collective-action-in-the-age-of-ai/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Why is collective action so challenging in the modern world?
-DTSTART:20261210T180000Z
-DTEND:20261210T193000Z
-DTSTAMP:20261120T131206Z
-UID:841c5538180fe709f959892d@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nOpportunities and obstacles for collec
- tive action in the age of AICitizens can feel discouraged and powerless in
-  the face of rapid and sweeping changes in our political systems\, economi
- es\, and environment. And yet\, as Margaret Mead reminded us\, we should 
- “never doubt that a small group of thoughtful\, committed citizens can c
- hange the world\; indeed\, it's the only thing that ever has." New technol
- og\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
- etation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/wh
- y-is-collective-action-so-challenging-in-the-modern-world/
-LAST-MODIFIED:20261120T131206Z
-LOCATION:CSH Salon
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/why-is-collective-action-so-challenging-in-th
- e-modern-world/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:WEdnesday TALK – with Hiroki Sayama (Binghamton University)
-DTSTART:20270120T150000Z
-DTEND:20270120T160000Z
-DTSTAMP:20261204T052128Z
+DTSTART:20270120T140000Z
+DTEND:20270120T150000Z
+DTSTAMP:20261206T134231Z
 UID:f0479b86700942095283f4e4@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Complexity Science Hub\nAdaptive networks in action: social dy
  namics\, biological modeling\, and beyond Adaptive networks are a class of
@@ -1277,7 +1277,7 @@ DESCRIPTION:Complexity Science Hub\nAdaptive networks in action: social dy
  uage: Not specified\nLanguage requirements: Not specified\nInterpretation:
   Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/wednesday-
  talk-with-hiroki-sayama-binghamton-university/
-LAST-MODIFIED:20261204T052128Z
+LAST-MODIFIED:20261206T134231Z
 LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
  \, 1030 Vienna
 STATUS:CONFIRMED
