@@ -2,7 +2,7 @@
   {
     "id": "all",
     "name": "All systems, cybernetics, and complexity events",
-    "events": 347
+    "events": 346
   },
   {
     "id": "online",
@@ -22,7 +22,7 @@
   {
     "id": "topic-complexity",
     "name": "Complexity",
-    "events": 140
+    "events": 139
   },
   {
     "id": "topic-system-dynamics",
@@ -152,7 +152,7 @@
   {
     "id": "org-iscpif",
     "name": "Institut des systèmes complexes Paris Île-de-France",
-    "events": 52
+    "events": 51
   },
   {
     "id": "org-griffith",
