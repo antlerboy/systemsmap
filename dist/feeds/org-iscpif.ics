@@ -6,29 +6,6 @@ X-WR-CALNAME:Institut des systèmes complexes Paris Île-de-France
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:CoPil RE2 France Life Imaging
-DTSTART:20260908T070000Z
-DTEND:20260908T130000Z
-DTSTAMP:20260906T191842Z
-UID:e5215a1c196db05bc2f610a6@systemsmap.antlerboy.com
-SEQUENCE:1
-CATEGORIES:Complexity
-DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
- n du comité de pilotage du réseau d’expertise « instrumentations et i
- nnovations technologiques » de l’infrastructure de recherche France Lif
- e Imaging. Accueil\nLanguage: Not specified\nLanguage requirements: Not sp
- ecified\nInterpretation: Not specified\nAccess: See organiser\nhttps://isc
- pif.fr/evenements/copil-re2-france-life-imaging/\nNo longer found in the l
- atest source listing\; confirmation needed.\nSource could not be fully rec
- hecked.\nThis event could not be rechecked on the latest collection. Confi
- rm with the organiser.
-LAST-MODIFIED:20260906T191842Z
-LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://iscpif.fr/evenements/copil-re2-france-life-imaging/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Conseil d'administration de l AFSCET
 DTSTART:20260910T123000Z
 DTEND:20260910T143000Z
@@ -863,9 +840,9 @@ BEGIN:VEVENT
 SUMMARY:Séminaire annuel du projet PARICI en bio
 DTSTART:20261207T070000Z
 DTEND:20261208T103000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:50badaa6704d6ade88b66033@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nSémina
  ire annuel du projet PARICI EN BIO PARiCi en bio est un projet national de
@@ -876,9 +853,7 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nSémina
  oires à travers la France pour t\nLanguage: Not specified\nLanguage requi
  rements: Not specified\nInterpretation: Not specified\nAccess: See organis
  er\nhttps://iscpif.fr/evenements/seminaire-annuel-du-projet-parici-en-bio/
- \nSource could not be fully rechecked.\nThis event could not be rechecked 
- on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261201T225117Z
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -888,19 +863,17 @@ BEGIN:VEVENT
 SUMMARY:Journée d'études Principes de la démonstration au Moyen Age
 DTSTART:20261208T070000Z
 DTEND:20261208T150000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:2f814c053fa28d9a9449b398@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nCette j
  ournée d’études est organisée dans le cadre du projet ANR Axiomatic D
  efinitions porté par Vincenzo De Risi (CNRS)\nLanguage: Not specified\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   See organiser\nhttps://iscpif.fr/evenements/journee-detudes-principes-de-
- la-demonstration-au-moyen-age/\nSource could not be fully rechecked.\nThis
-  event could not be rechecked on the latest collection. Confirm with the o
- rganiser.
-LAST-MODIFIED:20261201T225117Z
+ la-demonstration-au-moyen-age/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -911,17 +884,15 @@ BEGIN:VEVENT
 SUMMARY:Conseil des partenaires
 DTSTART:20261208T130000Z
 DTEND:20261208T150000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:631ec30b44ad9565aa95e836@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nConseil
   des partenaires de l’ISC-PIF\nLanguage: Not specified\nLanguage require
  ments: Not specified\nInterpretation: Not specified\nAccess: See organiser
- \nhttps://iscpif.fr/evenements/conseil-des-partenaires-16/\nSource could n
- ot be fully rechecked.\nThis event could not be rechecked on the latest co
- llection. Confirm with the organiser.
-LAST-MODIFIED:20261201T225117Z
+ \nhttps://iscpif.fr/evenements/conseil-des-partenaires-16/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -931,17 +902,16 @@ BEGIN:VEVENT
 SUMMARY:Réunion métaprogramme INRAE SuMCrop
 DTSTART:20261210T070000Z
 DTEND:20261210T153000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:3682ab28e77630fa33578648@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nreunion
   comité pilotage du Metaprogramme INRAE SuMCrop.\nLanguage: Not specified
  \nLanguage requirements: Not specified\nInterpretation: Not specified\nAcc
  ess: See organiser\nhttps://iscpif.fr/evenements/reunion-metaprogramme-inr
- ae-sumcrop-2/\nSource could not be fully rechecked.\nThis event could not 
- be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261201T225117Z
+ ae-sumcrop-2/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -951,18 +921,16 @@ BEGIN:VEVENT
 SUMMARY:Répétition chorale du CNRS 2
 DTSTART:20261210T163000Z
 DTEND:20261210T190000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:425b4756d058863505621863@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRépét
  ition chorale du CNRS en raison du blocage de l’Université UPC.\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
  ot specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/repetiti
- on-chorale-du-cnrs-5-2/\nSource could not be fully rechecked.\nThis event 
- could not be rechecked on the latest collection. Confirm with the organise
- r.
-LAST-MODIFIED:20261201T225117Z
+ on-chorale-du-cnrs-5-2/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -972,18 +940,16 @@ BEGIN:VEVENT
 SUMMARY:Préparation projet ERC Synergy
 DTSTART:20261215T070000Z
 DTEND:20261215T160000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:333cdd486d334722a5ab57bf@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
  n de 7 personnes dans le contexte d’un montage de projet ERC Synergy que
   nous déposerons en mai 2027\nLanguage: Not specified\nLanguage requireme
  nts: Not specified\nInterpretation: Not specified\nAccess: See organiser\n
- https://iscpif.fr/evenements/preparation-projet-erc-synergy/\nSource could
-  not be fully rechecked.\nThis event could not be rechecked on the latest 
- collection. Confirm with the organiser.
-LAST-MODIFIED:20261201T225117Z
+ https://iscpif.fr/evenements/preparation-projet-erc-synergy/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -993,9 +959,9 @@ BEGIN:VEVENT
 SUMMARY:Workflow4metabolomics: coreteam days
 DTSTART:20261215T110000Z
 DTEND:20261217T110000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:26add3bbfb68620e9ed8691e@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nworkflo
  w4metabolomics est une instance web dédiée au traitement des données de
@@ -1004,10 +970,8 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nworkflo
  ée écoulée et établir la feuille de retour de l’année suivante\nLan
  guage: Not specified\nLanguage requirements: Not specified\nInterpretation
  : Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/workf
- low4metabolomics-coreteam-days/\nSource could not be fully rechecked.\nThi
- s event could not be rechecked on the latest collection. Confirm with the 
- organiser.
-LAST-MODIFIED:20261201T225117Z
+ low4metabolomics-coreteam-days/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1017,16 +981,15 @@ BEGIN:VEVENT
 SUMMARY:formation à la tarification
 DTSTART:20261216T070000Z
 DTEND:20261216T150000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:39fd93113af2214bb16852ec@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/formati
- on-a-la-tarification/\nSource could not be fully rechecked.\nThis event co
- uld not be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261201T225117Z
+ on-a-la-tarification/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1036,17 +999,15 @@ BEGIN:VEVENT
 SUMMARY:GET-A-PAN: méthodologies pour les graphes de pangénome.
 DTSTART:20261216T080000Z
 DTEND:20261217T160000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:f34ac44023af754f061c6be1@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/get-a-p
- an-methodologies-pour-les-graphes-de-pangenome/\nSource could not be fully
-  rechecked.\nThis event could not be rechecked on the latest collection. C
- onfirm with the organiser.
-LAST-MODIFIED:20261201T225117Z
+ an-methodologies-pour-les-graphes-de-pangenome/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1057,18 +1018,16 @@ BEGIN:VEVENT
 SUMMARY:Répétition chorale du CNRS 3
 DTSTART:20261217T163000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:cd634e8a01813fc7dd22e10d@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRépét
  ition chorale du CNRS en raison du blocage de l’Université UPC.\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
  ot specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/repetiti
- on-chorale-du-cnrs-5-2-2/\nSource could not be fully rechecked.\nThis even
- t could not be rechecked on the latest collection. Confirm with the organi
- ser.
-LAST-MODIFIED:20261201T225117Z
+ on-chorale-du-cnrs-5-2-2/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1078,16 +1037,15 @@ BEGIN:VEVENT
 SUMMARY:Indisponible
 DTSTART:20261221T060000Z
 DTEND:20261231T150000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:7c27495246e9680df1046a17@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/indispo
- nible-7/\nSource could not be fully rechecked.\nThis event could not be re
- checked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261201T225117Z
+ nible-7/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1097,16 +1055,15 @@ BEGIN:VEVENT
 SUMMARY:Férié
 DTSTART:20261225T060000Z
 DTEND:20261225T150000Z
-DTSTAMP:20261201T225117Z
+DTSTAMP:20261208T154118Z
 UID:b5bd99f5b3a159721202c733@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/ferie-1
- 1/\nSource could not be fully rechecked.\nThis event could not be rechecke
- d on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261201T225117Z
+ 1/
+LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

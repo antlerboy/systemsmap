@@ -6,59 +6,6 @@ X-WR-CALNAME:Complexity Science Hub
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Follow-up Workshop at CSH <> Copenhagen Health Complexity Center
-DTSTART:20260907T090000Z
-DTEND:20260908T170000Z
-DTSTAMP:20260906T191842Z
-UID:09dd4320f2c9407a3b7a08a7@systemsmap.antlerboy.com
-SEQUENCE:1
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nThe Complexity Science Hub will host a
-  two-day workshop between its Healthcare and Medicine research group and t
- he Copenhagen Health Complexity Center (Department of Public Health\, Facu
- lty of Health Sciences\, University of Copenhagen) on Monday\, September 7
- \, and Tuesday\, September 8. The workshop will bring together researchers
-  from both institutions to explore complex systems approaches to health\nL
- anguage: Not specified\nLanguage requirements: Not specified\nInterpretati
- on: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/follow-
- up-workshop-at-csh-copenhagen-health-complexity-center/\nSource could not 
- be fully rechecked.\nNo longer found in the latest source listing\; confir
- mation needed.\nThis event could not be rechecked on the latest collection
- . Confirm with the organiser.
-LAST-MODIFIED:20260906T191842Z
-LOCATION:Library Metternichgasse 8\, 1030 Vienna
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/follow-up-workshop-at-csh-copenhagen-health-c
- omplexity-center/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Copenhagen Health Complexity Center – Talks
-DTSTART:20260908T120000Z
-DTEND:20260908T130000Z
-DTSTAMP:20260906T191842Z
-UID:ef5ba3c76d8f11ddf271f5c1@systemsmap.antlerboy.com
-SEQUENCE:1
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\n1. Tibor V. Varga: Introduction to the
-  Copenhagen Health Complexity Center 2. René de Vries: Emergence of child
- hood adversity across scales and generations How does childhood adversity 
- take shape\, and how does it shape lives across generations? In this prese
- ntation\, we will explore how different constellations of adversity emerge
-  across scales to influence mortality\, and how such patterns of adver\nLa
- nguage: Not specified\nLanguage requirements: Not specified\nInterpretatio
- n: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/copenhag
- en-health-complexity-center-talks/\nSource could not be fully rechecked.\n
- No longer found in the latest source listing\; confirmation needed.\nThis 
- event could not be rechecked on the latest collection. Confirm with the or
- ganiser.
-LAST-MODIFIED:20260906T191842Z
-LOCATION:Library Metternichgasse 8\, 1030 Vienna
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/copenhagen-health-complexity-center-talks/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Interpreting AI at Work: Direct Use\, Workplace Support\, and Tech
  nological Displacement Concerns
 DTSTART:20260909T150000Z

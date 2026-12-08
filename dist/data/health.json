@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-07T15:44:45+00:00",
-  "events": 346,
+  "checkedAt": "2026-12-08T15:41:18+00:00",
+  "events": 341,
   "upcoming": 106,
   "sources": 37,
-  "collecting": 9,
-  "failed": 9
+  "collecting": 10,
+  "failed": 8
 }
