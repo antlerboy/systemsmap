@@ -6,34 +6,6 @@ X-WR-CALNAME:Complexity Science Hub
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Interpreting AI at Work: Direct Use\, Workplace Support\, and Tech
- nological Displacement Concerns
-DTSTART:20260909T150000Z
-DTEND:20260909T160000Z
-DTSTAMP:20260909T085810Z
-UID:cb5f64c3c79ca091a73f440a@systemsmap.antlerboy.com
-SEQUENCE:3
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nWhat happens when employees are asked 
- to embrace a technology that may also threaten their jobs? In this talk\, 
- Christos Makridis examines how workers interpret AI at work using the Gall
- up Workplace Panel\, a probability-based longitudinal survey that follows 
- U.S. adults over time and repeatedly measures their use of AI\, workplace 
- experiences\, and expectations about job loss. Drawing on more than 10\nLa
- nguage: Not specified\nLanguage requirements: Not specified\nInterpretatio
- n: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/interpre
- ting-ai-at-work-direct-use-workplace-support-and-technological-displacemen
- t-concerns/\nNo longer found in the latest source listing\; confirmation n
- eeded.\nThis event could not be rechecked on the latest collection. Confir
- m with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:CSH Salon
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/interpreting-ai-at-work-direct-use-workplace-
- support-and-technological-displacement-concerns/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:IAS + CSH Connection Workshop
 DTSTART:20260914T090000Z
 DTEND:20260916T170000Z
