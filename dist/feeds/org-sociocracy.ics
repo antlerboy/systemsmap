@@ -6,32 +6,6 @@ X-WR-CALNAME:Sociocracy For All
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Weaving Our Wisdom\, a Professional Partner unconference
-DTSTART:20260910T130000Z
-DTEND:20260910T150000Z
-DTSTAMP:20261129T133357Z
-UID:78107442758e413d91237690@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Systems thinking
-DESCRIPTION:Sociocracy For All\n<p>For members and prospective members of 
- the Professional Partner Program. This two our "unconference" is an opport
- unity to break out of our Communities of Practice and share our burning qu
- estions and the wisdom we\\'ve gained from our professional experience. Pr
- ospective Professional Partners should have at least a Facilitator level c
- ertification.</p>\\n\nLanguage: Not specified\nLanguage requirements: Not 
- specified\nInterpretation: Not specified\nAccess: See organiser\nhttps://w
- ww.sociocracyforall.org/event/weaving-our-wisdom-a-professional-partner-un
- conference/\nNo longer found in the latest source listing\; confirmation n
- eeded.\nSource could not be fully rechecked.\nThis event could not be rech
- ecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261129T133357Z
-LOCATION:Location not published
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://www.sociocracyforall.org/event/weaving-our-wisdom-a-profession
- al-partner-unconference/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Academy 2 (Level 2)
 DTSTART:20260921T213000Z
 DTEND:20260921T233000Z

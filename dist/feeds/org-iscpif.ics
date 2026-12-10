@@ -6,27 +6,6 @@ X-WR-CALNAME:Institut des systèmes complexes Paris Île-de-France
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Conseil d'administration de l AFSCET
-DTSTART:20260910T123000Z
-DTEND:20260910T143000Z
-DTSTAMP:20260909T085810Z
-UID:16add3561fd02630fbcb9f07@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nConseil
-  d’administration de l AFSCET https://afscet.asso.fr\nLanguage: Not spec
- ified\nLanguage requirements: Not specified\nInterpretation: Not specified
- \nAccess: See organiser\nhttps://iscpif.fr/evenements/conseil-dadministrat
- ion-de-l-afscet-2/\nNo longer found in the latest source listing\; confirm
- ation needed.\nSource could not be fully rechecked.\nThis event could not 
- be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://iscpif.fr/evenements/conseil-dadministration-de-l-afscet-2/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Réunion Jugement majoritaire
 DTSTART:20260914T160000Z
 DTEND:20260914T183000Z
