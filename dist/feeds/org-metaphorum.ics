@@ -6,32 +6,6 @@ X-WR-CALNAME:Metaphorum
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Zertifizierter VSM Coach 2.\, 4. und 11. September 2026 • Züric
- h
-DTSTART:20260902T070000Z
-DTEND:20260911T160000Z
-DTSTAMP:20260909T085810Z
-UID:1327388df871e880b96550b4@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Systems thinking,Cybernetics
-DESCRIPTION:Metaphorum\nDas Seminar für Unternehmer:innen\, Unternehmensl
- enker:innen\, Unternehmensentwickler:innen und Organisationsentwickler:inn
- en. mit Pascal A. Miserez\, Certified VSM Trainer Ungewissheit\, Volatilit
- ät und Komplexität nehmen weiterhin zu. Und damit die Anforderungen an w
- irkungsvolle Führung und Steuerung. Das dreitägige Seminar zum zertifizi
- erten VSM Coach (Metaphorum) bietet eine umfassende Einführung \nLanguage
- : Not specified\nLanguage requirements: Not specified\nInterpretation: Not
-  specified\nAccess: See organiser\nhttps://metaphorum.org/event/zertifizie
- rter-vsm-coach-2026-09\nNo longer found in the latest source listing\; con
- firmation needed.\nThis event could not be rechecked on the latest collect
- ion. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:Zürich\, Switzerland
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://metaphorum.org/event/zertifizierter-vsm-coach-2026-09
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:VSM-AI Special Integration Group
 DTSTART:20260916T160000Z
 DTEND:20260916T173000Z
@@ -142,9 +116,9 @@ BEGIN:VEVENT
 SUMMARY:Beer's Pedagogy: Lessons from the Concordia University Lectures
 DTSTART:20261104T170000Z
 DTEND:20261104T183000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:d712cf5af68cb1fe2529b149@systemsmap.antlerboy.com
-SEQUENCE:40
+SEQUENCE:41
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:Metaphorum\nMarc-André Pigeon examines Stafford Beer's teachi
  ng through recordings of his Concordia University lectures. This webinar w
@@ -155,7 +129,7 @@ DESCRIPTION:Metaphorum\nMarc-André Pigeon examines Stafford Beer's teachi
  ober-December 2026 newsletter confirms the speaker\, title and 4 November 
  date. The submitted organiser announcement supplies 17:00-18:30 GMT on Zoo
  m. Retained as a past event\; no new date inferred.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online (Zoom)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -218,7 +192,9 @@ DESCRIPTION:Metaphorum\nIn this VSM Course [ 4 (5-hour) days]\, you’ll l
  systemic methodology – the Self-Transformation Methodology’.\nLanguage
  : Not specified\nLanguage requirements: Not specified\nInterpretation: Not
   specified\nAccess: See organiser\nhttps://metaphorum.org/event/the-viable
- -system-model-theory-and-application
+ -system-model-theory-and-application\nNo longer found in the latest source
+  listing\; confirmation needed.\nThis event could not be rechecked on the 
+ latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261003T095602Z
 LOCATION:Location not published
 STATUS:CONFIRMED

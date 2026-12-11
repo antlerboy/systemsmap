@@ -2,27 +2,27 @@
   {
     "id": "all",
     "name": "All systems, cybernetics, and complexity events",
-    "events": 337
+    "events": 339
   },
   {
     "id": "online",
     "name": "Online events",
-    "events": 105
+    "events": 104
   },
   {
     "id": "topic-systems",
     "name": "Systems thinking",
-    "events": 159
+    "events": 157
   },
   {
     "id": "topic-cybernetics",
     "name": "Cybernetics",
-    "events": 86
+    "events": 85
   },
   {
     "id": "topic-complexity",
     "name": "Complexity",
-    "events": 134
+    "events": 138
   },
   {
     "id": "topic-system-dynamics",
@@ -67,7 +67,7 @@
   {
     "id": "org-isss",
     "name": "International Society for the Systems Sciences (ISSS)",
-    "events": 6
+    "events": 5
   },
   {
     "id": "org-isss-lab",
@@ -102,7 +102,7 @@
   {
     "id": "org-csh",
     "name": "Complexity Science Hub",
-    "events": 46
+    "events": 50
   },
   {
     "id": "org-css",
@@ -112,7 +112,7 @@
   {
     "id": "org-metaphorum",
     "name": "Metaphorum",
-    "events": 31
+    "events": 30
   },
   {
     "id": "org-wosc",

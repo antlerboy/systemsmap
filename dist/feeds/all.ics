@@ -6,51 +6,6 @@ X-WR-CALNAME:All systems, cybernetics, and complexity events
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Zertifizierter VSM Coach 2.\, 4. und 11. September 2026 • Züric
- h
-DTSTART:20260902T070000Z
-DTEND:20260911T160000Z
-DTSTAMP:20260909T085810Z
-UID:1327388df871e880b96550b4@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Systems thinking,Cybernetics
-DESCRIPTION:Metaphorum\nDas Seminar für Unternehmer:innen\, Unternehmensl
- enker:innen\, Unternehmensentwickler:innen und Organisationsentwickler:inn
- en. mit Pascal A. Miserez\, Certified VSM Trainer Ungewissheit\, Volatilit
- ät und Komplexität nehmen weiterhin zu. Und damit die Anforderungen an w
- irkungsvolle Führung und Steuerung. Das dreitägige Seminar zum zertifizi
- erten VSM Coach (Metaphorum) bietet eine umfassende Einführung \nLanguage
- : Not specified\nLanguage requirements: Not specified\nInterpretation: Not
-  specified\nAccess: See organiser\nhttps://metaphorum.org/event/zertifizie
- rter-vsm-coach-2026-09\nNo longer found in the latest source listing\; con
- firmation needed.\nThis event could not be rechecked on the latest collect
- ion. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:Zürich\, Switzerland
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://metaphorum.org/event/zertifizierter-vsm-coach-2026-09
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ISSS Board of Directors meeting
-DTSTART:20260911T200000Z
-DTSTAMP:20261210T195326Z
-UID:03c306f9fde126bcae14d368@systemsmap.antlerboy.com
-SEQUENCE:118
-CATEGORIES:Systems thinking
-DESCRIPTION:International Society for the Systems Sciences (ISSS)\nPublish
- ed on the official ISSS events page. Check registration and participation 
- requirements with ISSS.\nLanguage: Not specified\nLanguage requirements: N
- ot specified\nInterpretation: Not specified\nAccess: Registration required
- \; ISSS membership rules apply\nhttps://wiki.lab.isss.org/events\nEnd time
-  not published.
-LAST-MODIFIED:20261210T195326Z
-LOCATION:Online
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://wiki.lab.isss.org/events
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:IAS + CSH Connection Workshop
 DTSTART:20260914T090000Z
 DTEND:20260916T170000Z
@@ -126,16 +81,16 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 1
 DTSTART:20260915T083000Z
 DTEND:20260915T113000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:4e7b926f96306901c1d0da21@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -268,16 +223,16 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 2
 DTSTART:20260916T083000Z
 DTEND:20260916T113000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:0df209cfb40823db80b351a7@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -426,9 +381,9 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ISSS Annual General Meeting
 DTSTART:20260918T200000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:a1f3b2af02e11db18a32b82e@systemsmap.antlerboy.com
-SEQUENCE:118
+SEQUENCE:119
 CATEGORIES:Systems thinking
 DESCRIPTION:International Society for the Systems Sciences (ISSS)\nPublish
  ed on the official ISSS events page. Check registration and participation 
@@ -436,7 +391,7 @@ DESCRIPTION:International Society for the Systems Sciences (ISSS)\nPublish
  ot specified\nInterpretation: Not specified\nAccess: Registration required
  \; ISSS membership rules apply\nhttps://wiki.lab.isss.org/events\nEnd time
   not published.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -533,9 +488,9 @@ BEGIN:VEVENT
 SUMMARY:Making relational\, place-based public services ordinary
 DTSTART:20260921T124500Z
 DTEND:20260921T141500Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:8c00d12aaf979855624fa772@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:SCiO / SysPrac26\nBenjamin Taylor's workshop at SysPrac26. Con
  ference booking required.\nLanguage: Not specified\nLanguage requirements:
@@ -543,7 +498,7 @@ DESCRIPTION:SCiO / SysPrac26\nBenjamin Taylor's workshop at SysPrac26. Con
  s://www.systemspractice.org/Schedule26\nPresenter withdrew from the confer
  ence session\; organiser's follow-up offers separate online workshops. Che
  cked 7 October 2026.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:LR4\, Vincent Building\, Cranfield University\, United Kingdom
 STATUS:CANCELLED
 TRANSP:TRANSPARENT
@@ -628,16 +583,16 @@ BEGIN:VEVENT
 SUMMARY:Exploring the role of the Knowledge Weaver
 DTSTART:20260922T120000Z
 DTEND:20260922T130000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:e4ccdfd6cb1fb968ada0d1b3@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:Q Network Weaving group / COPE Scotland\nA conversation with J
  une Holley about knowledge weaving and collective learning in health and c
  are.\nLanguage: Not specified\nLanguage requirements: Not specified\nInter
  pretation: Not specified\nAccess: See organiser\nhttps://q.thenhsalliance.
  org/get-involved/events/exploring-the-role-of-the-knowledge-weaver
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -674,16 +629,16 @@ BEGIN:VEVENT
 SUMMARY:Leading with Learning � session 1
 DTSTART:20260923T083000Z
 DTEND:20260923T113000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:2c6644602391deac77173c72@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/leading-with-learning/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -693,9 +648,9 @@ BEGIN:VEVENT
 SUMMARY:Participatory design principles to heal\, not hinder
 DTSTART:20260923T111500Z
 DTEND:20260923T120000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:8b4d4021180540e2e6cf7947@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services
 DESCRIPTION:Service Design in Government\nJodie Chan and Sarah Hancock on 
  psychologically informed participatory design. Conference booking required
@@ -703,7 +658,7 @@ DESCRIPTION:Service Design in Government\nJodie Chan and Sarah Hancock on
  tation: Not specified\nAccess: See organiser\nhttps://govservicedesign.net
  /programme/participatory-design-principles-heal-not-hinder-importance-psyc
  hologically-informed
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:John McIntyre Conference Centre\, Edinburgh\, United Kingdom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -811,16 +766,16 @@ BEGIN:VEVENT
 SUMMARY:Who gets to decide? Sharing power in public services
 DTSTART:20260924T101500Z
 DTEND:20260924T114500Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:db751f022c1f33a84adaa953@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services
 DESCRIPTION:Service Design in Government\nSophie Horrocks\, Helix Centre. 
  Conference workshop on sharing decision-making power\; conference booking 
  required.\nLanguage: Not specified\nLanguage requirements: Not specified\n
  Interpretation: Not specified\nAccess: See organiser\nhttps://govservicede
  sign.net/programme/who-gets-decide-sharing-power-public-services
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:John McIntyre Conference Centre\, Edinburgh\, United Kingdom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -831,9 +786,9 @@ BEGIN:VEVENT
 SUMMARY:Fire and Ice: The Conception\, Birth and Infancy of Cybernetics.
 DTSTART:20260924T120000Z
 DTEND:20260924T140000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:79561815b13dfb8aa2a33fdb@systemsmap.antlerboy.com
-SEQUENCE:128
+SEQUENCE:129
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:Digital Futures\, University of Manchester\nThe opening semina
  r in the nine-part 'Meat the Machine' series on the history of cybernetics
@@ -842,7 +797,7 @@ DESCRIPTION:Digital Futures\, University of Manchester\nThe opening semina
  ess: General public welcome\; registration required\nhttps://events.manche
  ster.ac.uk/event/event:r2y-ms8q8jbe-n4ev9n/fire-and-ice-the-conception-bir
  th-and-infancy-of-cybernetics
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:University of Manchester\, Manchester\, United Kingdom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -924,7 +879,9 @@ DESCRIPTION:Sociocracy For All\n<p>This class is a potent combination of s
  s. Register here</p>\\n\nLanguage: Not specified\nLanguage requirements: N
  ot specified\nInterpretation: Not specified\nAccess: See organiser\nhttps:
  //www.sociocracyforall.org/event/facilitation-practice-6-sessions-septembe
- r-2026/
+ r-2026/\nNo longer found in the latest source listing\; confirmation neede
+ d.\nThis event could not be rechecked on the latest collection. Confirm wi
+ th the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:Location not published
 STATUS:CONFIRMED
@@ -936,9 +893,9 @@ BEGIN:VEVENT
 SUMMARY:SPROCKET Systems Practice Seminar 1: Choice and Choosables
 DTSTART:20260925T090000Z
 DTEND:20260925T100000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:541a60db34040c11df667d76@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Systems thinking
 DESCRIPTION:UCL SPROCKET\nJeremy Hilton explores making choices and unders
  tanding different perspectives in innovation.\nLanguage: Not specified\nLa
@@ -946,7 +903,7 @@ DESCRIPTION:UCL SPROCKET\nJeremy Hilton explores making choices and unders
   Open to all\; registration required\nhttps://www.ucl.ac.uk/mathematical-p
  hysical-sciences/events/2026/sep/sprocket-systems-practice-seminar-1-choic
  e-and-choosables
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1010,9 +967,9 @@ BEGIN:VEVENT
 SUMMARY:Designing AI's Boundaries: Respecting Human Agency
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260930
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:53fe868f7f0be1ba79b3dafe@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Complexity,Cybernetics,Systemic design
 DESCRIPTION:World Design Cities Conference / SUES and Tongji University\nD
  ialogue event chaired by Michael Lissack\, with remote participation descr
@@ -1021,7 +978,7 @@ DESCRIPTION:World Design Cities Conference / SUES and Tongji University\nD
  age requirements: Not specified\nInterpretation: Not specified\nAccess: Se
  e organiser\nhttps://alwaysquestion.ai/\nDate-only listing\; check the org
  aniser for session times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Shanghai\, China
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1031,9 +988,9 @@ BEGIN:VEVENT
 SUMMARY:RSD15: Mapping Inclusive Learning: Pre-K to HE
 DTSTART:20260928T150000Z
 DTEND:20260928T160000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:161d0319dc2bbfa5b0d3a661@systemsmap.antlerboy.com
-SEQUENCE:99
+SEQUENCE:100
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ssion in the RSD15 Communication Perspectives hub. Listed contributors: Ma
@@ -1044,7 +1001,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  : Not specified\nAccess: Registration through the organiser's Zoom event p
  age\nhttps://events.zoom.us/ev/Avz8lNCiH3NBw-EJbAEc9XTHcaVfk3_BgFs9GAl8IG1
  558rJOmfX~Ar1jNoZLQXdODdV70tNswR8vSqW21K7vF5ufO-vZ3kqQUvwJR0RxDujL4A
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1139,9 +1096,9 @@ SUMMARY:RSD15 Communications Perspectives: Coordinated Management of Meani
  ng
 DTSTART:20260929T153000Z
 DTEND:20260930T000000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:55230e3a3adac1c04b3eefd2@systemsmap.antlerboy.com
-SEQUENCE:100
+SEQUENCE:101
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:CMM Institute / Relating Systems Thinking and Design\nSeventee
  n half-hour sessions exploring Coordinated Management of Meaning across fi
@@ -1152,7 +1109,7 @@ DESCRIPTION:CMM Institute / Relating Systems Thinking and Design\nSeventee
  schedule: https://events\nLanguage: Not specified\nLanguage requirements: 
  Not specified\nInterpretation: Not specified\nAccess: Registration via the
   organiser's event page\nhttps://rsdsymposium.org/rsd15-cmmi/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1210,9 +1167,9 @@ SUMMARY:RSD15: SystemicStories AI: An AI-enabled systemic design atlas for
   Singapore's health & care sector
 DTSTART:20260930T070000Z
 DTEND:20260930T090000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:5b0a5f27d08fd0d9ccb716ec@systemsmap.antlerboy.com
-SEQUENCE:99
+SEQUENCE:100
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ssion in the RSD15 Communication Perspectives hub. Listed contributors: Ye
@@ -1223,7 +1180,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  : Not specified\nAccess: Registration through the organiser's Zoom event p
  age\nhttps://events.zoom.us/ev/Avz8lNCiH3NBw-EJbAEc9XTHcaVfk3_BgFs9GAl8IG1
  558rJOmfX~Ar1jNoZLQXdODdV70tNswR8vSqW21K7vF5ufO-vZ3kqQUvwJR0RxDujL4A
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1235,9 +1192,9 @@ SUMMARY:RSD15: Mind the Gap: Transitions between systems and getting lost
  in the void
 DTSTART:20260930T140000Z
 DTEND:20260930T160000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:a343a1cced48ec66eeac78c2@systemsmap.antlerboy.com
-SEQUENCE:97
+SEQUENCE:98
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ssion in the RSD15 Communication Perspectives hub. Listed contributors: Ma
@@ -1248,7 +1205,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  : Registration through the organiser's Zoom event page\nhttps://events.zoo
  m.us/ev/Avz8lNCiH3NBw-EJbAEc9XTHcaVfk3_BgFs9GAl8IG1558rJOmfX~Ar1jNoZLQXdOD
  dV70tNswR8vSqW21K7vF5ufO-vZ3kqQUvwJR0RxDujL4A
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1280,9 +1237,9 @@ SUMMARY:RSD15: Fieldkeeper's Log: entry [number]-exploring relational tech
  nologies through dramaturgy\, poetics\, and metaphor
 DTSTART:20260930T160000Z
 DTEND:20260930T180000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:994bbbc560923c11e3acb383@systemsmap.antlerboy.com
-SEQUENCE:97
+SEQUENCE:98
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ssion in the RSD15 Communication Perspectives hub. Listed contributors: Wi
@@ -1293,7 +1250,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  niser's Zoom event page\nhttps://events.zoom.us/ev/Avz8lNCiH3NBw-EJbAEc9XT
  HcaVfk3_BgFs9GAl8IG1558rJOmfX~Ar1jNoZLQXdODdV70tNswR8vSqW21K7vF5ufO-vZ3kqQ
  UvwJR0RxDujL4A
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1304,16 +1261,16 @@ BEGIN:VEVENT
 SUMMARY:Systemic consulting: helping without taking over
 DTSTART:20260930T111500Z
 DTEND:20260930T124500Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:3059d51c802280a2cf5f9dff@systemsmap.antlerboy.com
-SEQUENCE:80
+SEQUENCE:81
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:Benjamin P Taylor\nSession has taken place\; organiser's page 
  links the guide and session account.\nLanguage: English\nLanguage requirem
  ents: Not specified\nInterpretation: Not specified\nAccess: Registration r
  equired\nhttps://antlerboy.com/sysprac26/\nOrganiser page checked 7 Octobe
  r 2026. Separate from the cancelled conference appearance.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1324,9 +1281,9 @@ SUMMARY:RSD15: All Tomorrow's Policies: Methods for Dual-Timeframe Policy
  Innovation
 DTSTART:20260930T210000Z
 DTEND:20260930T223000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:d74cfd32e1c60bf309d98a0a@systemsmap.antlerboy.com
-SEQUENCE:97
+SEQUENCE:98
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ssion in the RSD15 Communication Perspectives hub. Listed contributors: Ch
@@ -1337,7 +1294,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ion through the organiser's Zoom event page\nhttps://events.zoom.us/ev/Avz
  8lNCiH3NBw-EJbAEc9XTHcaVfk3_BgFs9GAl8IG1558rJOmfX~Ar1jNoZLQXdODdV70tNswR8v
  SqW21K7vF5ufO-vZ3kqQUvwJR0RxDujL4A
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1534,9 +1491,9 @@ BEGIN:VEVENT
 SUMMARY:RSD15: Mapping the Under-Visible
 DTSTART:20261005T150000Z
 DTEND:20261005T160000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:590eeff22495248f1eab437f@systemsmap.antlerboy.com
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  g or workshop session in the published RSD15 Streaming Knowledge programme
@@ -1549,7 +1506,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  T6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA\nOfficial programme
   checked 2 December 2026. This is a programme listing\, not proof of atten
  dance or recording availability.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1582,16 +1539,16 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 3
 DTSTART:20261006T083000Z
 DTEND:20261006T113000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:27ef6321e5a0a805c80342b2@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1673,9 +1630,9 @@ BEGIN:VEVENT
 SUMMARY:RSD15: Shades of Metadesign: Diversity and coherence in emergence
 DTSTART:20261007T100000Z
 DTEND:20261007T113000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:1aaa464fcb3790f5da9f9360@systemsmap.antlerboy.com
-SEQUENCE:98
+SEQUENCE:99
 CATEGORIES:Complexity,Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ssion in the RSD15 Streaming Knowledge programme. Listed contributors: Mat
@@ -1688,7 +1645,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  QGXyaqccCA\nEarlier programme listing: this session was not shown in the f
  inal organiser session list checked on 2 December 2026. Its earlier time h
  as not been reconfirmed\; no cancellation or replacement is inferred.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1726,9 +1683,9 @@ BEGIN:VEVENT
 SUMMARY:RSD15: CMM Office Hours
 DTSTART:20261007T160000Z
 DTEND:20261007T170000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:7637781ec999a366aac88dd3@systemsmap.antlerboy.com
-SEQUENCE:97
+SEQUENCE:98
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ssion in the RSD15 Streaming Knowledge programme. Listed contributors: Abb
@@ -1739,7 +1696,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ser's Zoom event page\nhttps://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQx
  YaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukT
  lDQGXyaqccCA
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1750,16 +1707,16 @@ BEGIN:VEVENT
 SUMMARY:Leading with Learning � session 2
 DTSTART:20261007T083000Z
 DTEND:20261007T113000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:ea4027a061514d8c4dadc838@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/leading-with-learning/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1769,16 +1726,16 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 4
 DTSTART:20261007T083000Z
 DTEND:20261007T113000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:df002fc665aa7ccc34ed74ab@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1813,9 +1770,9 @@ BEGIN:VEVENT
 SUMMARY:RSD15: Interactive: Symbiotic Design Framework
 DTSTART:20261007T130000Z
 DTEND:20261007T140000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:3a427c9e0e89d178c76ac9ef@systemsmap.antlerboy.com
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  g or workshop session in the published RSD15 Streaming Knowledge programme
@@ -1827,7 +1784,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA\nOffi
  cial programme checked 2 December 2026. This is a programme listing\, not 
  proof of attendance or recording availability.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2011,16 +1968,16 @@ BEGIN:VEVENT
 SUMMARY:Making relational\, place-based public services ordinary
 DTSTART:20261008T113000Z
 DTEND:20261008T130000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:404260241b69921dac1f85d6@systemsmap.antlerboy.com
-SEQUENCE:80
+SEQUENCE:81
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:Benjamin P Taylor\nBenjamin P Taylor's replacement online work
  shop\; registration through the organiser's page.\nLanguage: English\nLang
  uage requirements: Not specified\nInterpretation: Not specified\nAccess: R
  egistration required\nhttps://antlerboy.com/sysprac26/\nOrganiser page che
  cked 7 October 2026. Separate from the cancelled conference appearance.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2049,9 +2006,9 @@ SUMMARY:RSD15: KAIZO FUTURES: Pluralistic Speculations through Collaborati
  ve Digital Kitbashing
 DTSTART:20261009T120000Z
 DTEND:20261009T140000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:baa9e776b3d29ac3f7cfdfa3@systemsmap.antlerboy.com
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  g or workshop session in the published RSD15 Streaming Knowledge programme
@@ -2064,7 +2021,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  mtEFsynXLVcvT57PukTlDQGXyaqccCA\nOfficial programme checked 2 December 202
  6. This is a programme listing\, not proof of attendance or recording avai
  lability.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2076,9 +2033,9 @@ SUMMARY:RSD15: Shifting Systems Awareness: Inner Work and Human Skills for
   Authentic Engagement
 DTSTART:20261009T130000Z
 DTEND:20261009T150000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:09426768fac377fa9b3c4358@systemsmap.antlerboy.com
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  g or workshop session in the published RSD15 Streaming Knowledge programme
@@ -2090,7 +2047,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  Gd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQG
  XyaqccCA\nOfficial programme checked 2 December 2026. This is a programme 
  listing\, not proof of attendance or recording availability.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2102,9 +2059,9 @@ SUMMARY:RSD15: A Quest for Roots: Pluralising Processes of Deep Scaling fo
  r Regenerative Sustainability – lecture
 DTSTART:20261009T140000Z
 DTEND:20261009T150000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:99ef05df209f91fe27efeaf2@systemsmap.antlerboy.com
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  g or workshop session in the published RSD15 Streaming Knowledge programme
@@ -2116,7 +2073,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  xYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57Puk
  TlDQGXyaqccCA\nOfficial programme checked 2 December 2026. This is a progr
  amme listing\, not proof of attendance or recording availability.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2151,9 +2108,9 @@ SUMMARY:RSD15: A Quest for Roots: Pluralising Processes of Deep Scaling fo
  r Regenerative Sustainability – discussion
 DTSTART:20261009T150000Z
 DTEND:20261009T160000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:fccc57e42ab608ea260e9bc8@systemsmap.antlerboy.com
-SEQUENCE:9
+SEQUENCE:10
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  g or workshop session in the published RSD15 Streaming Knowledge programme
@@ -2165,7 +2122,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately timed mappin
  xYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57Puk
  TlDQGXyaqccCA\nOfficial programme checked 2 December 2026. This is a progr
  amme listing\, not proof of attendance or recording availability.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2645,9 +2602,9 @@ BEGIN:VEVENT
 SUMMARY:Ashby\, Fuzzy\, and Me
 DTSTART:20261015T160000Z
 DTEND:20261015T180000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:e86c94bf15bd90e1ab47f5ac@systemsmap.antlerboy.com
-SEQUENCE:70
+SEQUENCE:71
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:The Cybernetics Society (CybSoc)\nDr Steve Morlidge examines w
  hy matching regulatory variety is necessary but insufficient\, considering
@@ -2657,7 +2614,7 @@ DESCRIPTION:The Cybernetics Society (CybSoc)\nDr Steve Morlidge examines w
  m.us/meeting/register/P2vyZNSyQ4KAsPhCcICcbg\nDate\, time\, speaker\, and 
  Zoom registration checked against the organiser's event page on 15 October
   2026.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online via Zoom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2857,9 +2814,9 @@ SUMMARY:Bernhard Sterchi - Complexity Theory and Neo-Kantian Theory of Sci
  ence
 DTSTART:20261020T160000Z
 DTEND:20261020T180000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:713d6c13ee642d282c8f0e07@systemsmap.antlerboy.com
-SEQUENCE:63
+SEQUENCE:64
 CATEGORIES:Complexity,Cybernetics,Systems thinking
 DESCRIPTION:The Complexity Lounge\nAn online talk comparing complexity the
  ory with Neo-Kantian approaches to scientific explanation\, followed by di
@@ -2869,7 +2826,7 @@ DESCRIPTION:The Complexity Lounge\nAn online talk comparing complexity the
  event\nhttps://www.meetup.com/complexitylounge/events/316861213/\nOrganise
  r JSON-LD checked 18 October 2026: 12:00-14:00 -04:00\, equivalent to 17:0
  0-19:00 Europe/London.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2928,16 +2885,16 @@ BEGIN:VEVENT
 SUMMARY:Leading with Learning � session 3
 DTSTART:20261021T083000Z
 DTEND:20261021T113000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:81f69c86530c1e56426a9ffa@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/leading-with-learning/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3017,9 +2974,9 @@ SUMMARY:Method Showcase: Logosofia\, Software for Collective Inquiry and D
  ecision-Making
 DTSTART:20261021T223000Z
 DTEND:20261022T001500Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:cdf675220425a68c547b6750@systemsmap.antlerboy.com
-SEQUENCE:79
+SEQUENCE:80
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:Systems Thinking Ontario\nPeter Jones presents Logosofia for s
  tructured collective inquiry\; Su Lynn Myat discusses a participatory tech
@@ -3029,7 +2986,7 @@ DESCRIPTION:Systems Thinking Ontario\nPeter Jones presents Logosofia for s
  ents/method-showcase-logosofia-tu5ovo\nChecked 7 October 2026: organiser p
  rose gives 21 October\, 18:30-20:15 local time\; structured dates are 22:3
  0-00:15 UTC. The UTC date crossing is preserved.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:OCAD University\, 205 Richmond St W\, Room 115\, Toronto\, Canada
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3186,9 +3143,9 @@ BEGIN:VEVENT
 SUMMARY:Mind the System 2026 — Evento Nazionale AISE
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261029
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:3fdee112247ab6f335871aa7@systemsmap.antlerboy.com
-SEQUENCE:62
+SEQUENCE:63
 CATEGORIES:Systems thinking
 DESCRIPTION:AISE / INCOSE Italy\nAISE national systems engineering event o
  n human factors as a core systems engineering discipline.\nLanguage: Not s
@@ -3199,7 +3156,7 @@ DESCRIPTION:AISE / INCOSE Italy\nAISE national systems engineering event o
   envelopes\; dates only are exported.\nOfficial organiser page and locatio
  n checked 18 October 2026.\nDate-only listing\; check the organiser for se
  ssion times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Salone delle Colonne\, Piazza Guglielmo Marconi 26/C\, EUR\, Rome
  \, Italy
 STATUS:CONFIRMED
@@ -3476,16 +3433,16 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 5
 DTSTART:20261103T093000Z
 DTEND:20261103T123000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:a62f61c2b48e0ec75c97329f@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3602,16 +3559,16 @@ BEGIN:VEVENT
 SUMMARY:Leading with Learning � session 4
 DTSTART:20261104T093000Z
 DTEND:20261104T123000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:a036d2c3c5cc49a4e03bb29e@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/leading-with-learning/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3621,16 +3578,16 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 6
 DTSTART:20261104T093000Z
 DTEND:20261104T123000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:633dab02a32699e1cc0fd2eb@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3666,9 +3623,9 @@ BEGIN:VEVENT
 SUMMARY:Beer's Pedagogy: Lessons from the Concordia University Lectures
 DTSTART:20261104T170000Z
 DTEND:20261104T183000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:d712cf5af68cb1fe2529b149@systemsmap.antlerboy.com
-SEQUENCE:40
+SEQUENCE:41
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:Metaphorum\nMarc-André Pigeon examines Stafford Beer's teachi
  ng through recordings of his Concordia University lectures. This webinar w
@@ -3679,7 +3636,7 @@ DESCRIPTION:Metaphorum\nMarc-André Pigeon examines Stafford Beer's teachi
  ober-December 2026 newsletter confirms the speaker\, title and 4 November 
  date. The submitted organiser announcement supplies 17:00-18:30 GMT on Zoo
  m. Retained as a past event\; no new date inferred.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online (Zoom)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3834,9 +3791,9 @@ SUMMARY:A relational services journey: the Surrey System Conveners team’
  s story
 DTSTART:20261109T130000Z
 DTEND:20261109T140000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:5a800207061101c6668e19c9@systemsmap.antlerboy.com
-SEQUENCE:45
+SEQUENCE:46
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:Systems Convening community / Matthew Mezey\nLiz Williams shar
  es Surrey’s NHS/local-authority System Convening team’s experience. Ma
@@ -3848,7 +3805,7 @@ DESCRIPTION:Systems Convening community / Matthew Mezey\nLiz Williams shar
  gistration and full community invitation checked 2 November 2026. Calendar
   entry covers the main hour\; staying until 15:00 GMT for the community-of
  -practice discussion is optional.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online (Zoom)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4036,9 +3993,9 @@ BEGIN:VEVENT
 SUMMARY:The Dutch Systems Engineering Days 2026
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261114
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:9dadb04025a3a5ad21f2fe39@systemsmap.antlerboy.com
-SEQUENCE:62
+SEQUENCE:63
 CATEGORIES:Systems thinking
 DESCRIPTION:INCOSE Netherlands\nA two-day systems engineering programme ma
  rking thirty years of INCOSE in the Netherlands.\nLanguage: Not specified
@@ -4049,7 +4006,7 @@ DESCRIPTION:INCOSE Netherlands\nA two-day systems engineering programme ma
  ning activities\; dates only are exported.\nOfficial organiser page and lo
  cation checked 18 October 2026.\nDate-only listing\; check the organiser f
  or session times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Van der Valk Eindhoven-Best\, Eindhovenseweg Zuid 144\, 5683 PX B
  est\, Netherlands
 STATUS:CONFIRMED
@@ -4060,9 +4017,9 @@ BEGIN:VEVENT
 SUMMARY:2026 NE INCOSE Annual Fall Workshop — AI for SE Workflows
 DTSTART:20261112T130000Z
 DTEND:20261112T210000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:b90a2d6ef45daf0d4531b3eb@systemsmap.antlerboy.com
-SEQUENCE:62
+SEQUENCE:63
 CATEGORIES:Systems thinking
 DESCRIPTION:INCOSE New England Chapter\nA chapter workshop on AI for syste
  ms engineering workflows\, hosted at Worcester Polytechnic Institute.\nLan
@@ -4072,7 +4029,7 @@ DESCRIPTION:INCOSE New England Chapter\nA chapter workshop on AI for syste
  The canonical chapter page explicitly states 08:00–16:00 EST. This takes
   precedence over conflicting EDT/UTC labels on the global listing.\nOffici
  al organiser page and location checked 18 October 2026.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Higgins House at Worcester Polytechnic Institute\, 100 Institute 
  Road\, Worcester\, Massachusetts 01609\, United States
 STATUS:CONFIRMED
@@ -4266,9 +4223,9 @@ BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - November 2026
 DTSTART:20261116T183000Z
 DTEND:20261116T210000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:76da874472c5593ae9184169@systemsmap.antlerboy.com
-SEQUENCE:35
+SEQUENCE:36
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  ion for systems practitioners and others. See the organiser’s page for c
@@ -4277,7 +4234,7 @@ DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  tps://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november
  -2026\nManually checked against the SCiO event page on 30 October 2026. Ch
  eck the organiser for later changes.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4288,9 +4245,9 @@ BEGIN:VEVENT
 SUMMARY:Tag des Systems Engineering 2026 — TdSE
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261121
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:d590981531b1d2be8fc24c1f@systemsmap.antlerboy.com
-SEQUENCE:62
+SEQUENCE:63
 CATEGORIES:Systems thinking
 DESCRIPTION:GfSE / INCOSE Germany\nThe German systems engineering gatherin
  g includes tutorials on 17 and 20 November and the main conference on 18
@@ -4302,7 +4259,7 @@ DESCRIPTION:GfSE / INCOSE Germany\nThe German systems engineering gatherin
  ganiser page and location checked 18 October 2026.\nVenue reference: https
  ://tdse.org/informationen/allgemeines.html\nDate-only listing\; check the 
  organiser for session times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Kongress Dortmund\, Strobelallee 45\, 44139 Dortmund\, Germany
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4367,9 +4324,9 @@ BEGIN:VEVENT
 SUMMARY:Pratiche di complessità - Lab con Luca Ferri
 DTSTART:20261117T163000Z
 DTEND:20261117T183000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:216378575b2bb595eb4ff76f@systemsmap.antlerboy.com
-SEQUENCE:45
+SEQUENCE:46
 CATEGORIES:Complexity
 DESCRIPTION:Complexity Institute\, in collaboration with Nested srl Societ
  à Benefit\nSbaglia di più\, sbaglia meglio: l’etica dell’errore nell
@@ -4385,7 +4342,7 @@ DESCRIPTION:Complexity Institute\, in collaboration with Nested srl Societ
  cked 2 November 2026: both display 16:30–18:30 GMT\, equivalent to 17:30
  –19:30 Europe/Rome. Public event visibility does not remove the stated C
  ommunity-membership restriction.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4420,16 +4377,16 @@ BEGIN:VEVENT
 SUMMARY:Leading with Learning � session 5
 DTSTART:20261118T093000Z
 DTEND:20261118T123000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:0e34140cb434858ca2cc25e9@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/leading-with-learning/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4506,9 +4463,9 @@ BEGIN:VEVENT
 SUMMARY:Systems of Traditional Knowledge\, Pluriversal Design
 DTSTART:20261118T233000Z
 DTEND:20261119T011500Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:ac6423f888de3c2478eae5c7@systemsmap.antlerboy.com
-SEQUENCE:34
+SEQUENCE:35
 CATEGORIES:Systemic design,Systems thinking
 DESCRIPTION:Systems Thinking Ontario\nHerman Piʻikea Clark explores Makaw
  alu and cognitive justice\; Roberto Pires discusses design\, anticipation
@@ -4521,7 +4478,7 @@ DESCRIPTION:Systems Thinking Ontario\nHerman Piʻikea Clark explores Makaw
  nto time is 18:30–20:15 EST on 18 November\; UK time is 23:30 GMT on 18 
  November to 01:15 GMT on 19 November.\nCost is not stated on the accessibl
  e event pages\; check registration.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:OCAD University\, 205 Richmond Street West\, Room 115\, Toronto\,
   Canada
 STATUS:CONFIRMED
@@ -4858,9 +4815,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Change in Practice: Lessons from the Field
 DTSTART:20261123T120000Z
 DTEND:20261123T130000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:52762ac25488d4e00a349ad5@systemsmap.antlerboy.com
-SEQUENCE:41
+SEQUENCE:42
 CATEGORIES:Complexity,System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  en) and Cuauhtémoc León (CEGAM) discuss systems change practice in Indon
@@ -4874,7 +4831,7 @@ DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  ation of the page is restricted by robots.txt\; check with the organiser b
  efore attending. New York time on 23 November is EST (UTC-05:00)\, equival
  ent to 12:00-13:00 UTC.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4934,9 +4891,9 @@ BEGIN:VEVENT
 SUMMARY:Annual Systems Engineering Conference 2026 — ASEC
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261126
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:952bd21415eebf2c2fc17aff@systemsmap.antlerboy.com
-SEQUENCE:62
+SEQUENCE:63
 CATEGORIES:Systems thinking
 DESCRIPTION:Institute for Systems Engineering (IfSE)\nThe UK Annual System
  s Engineering Conference explores the theme Purposeful Transformation.\nLa
@@ -4948,7 +4905,7 @@ DESCRIPTION:Institute for Systems Engineering (IfSE)\nThe UK Annual System
  page and location checked 18 October 2026.\nVenue reference: https://www.a
  sec2026.org.uk/Pages/Standard/General_Information/Venue\nDate-only listing
  \; check the organiser for session times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Telford International Centre\, International Way\, Telford TF3 4J
  H\, United Kingdom
 STATUS:CONFIRMED
@@ -5008,16 +4965,16 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 7
 DTSTART:20261125T093000Z
 DTEND:20261125T123000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:a22486a9dbb015ee640a4e8a@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5316,16 +5273,16 @@ BEGIN:VEVENT
 SUMMARY:Leading with Learning � session 6
 DTSTART:20261202T093000Z
 DTEND:20261202T123000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:ee91b2a9fcce228d13d506bb@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/leading-with-learning/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5442,7 +5399,9 @@ DESCRIPTION:Metaphorum\nIn this VSM Course [ 4 (5-hour) days]\, you’ll l
  systemic methodology – the Self-Transformation Methodology’.\nLanguage
  : Not specified\nLanguage requirements: Not specified\nInterpretation: Not
   specified\nAccess: See organiser\nhttps://metaphorum.org/event/the-viable
- -system-model-theory-and-application
+ -system-model-theory-and-application\nNo longer found in the latest source
+  listing\; confirmation needed.\nThis event could not be rechecked on the 
+ latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261003T095602Z
 LOCATION:Location not published
 STATUS:CONFIRMED
@@ -5587,8 +5546,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nSémina
  oires à travers la France pour t\nLanguage: Not specified\nLanguage requi
  rements: Not specified\nInterpretation: Not specified\nAccess: See organis
  er\nhttps://iscpif.fr/evenements/seminaire-annuel-du-projet-parici-en-bio/
- \nSource could not be fully rechecked.\nThis event could not be rechecked 
- on the latest collection. Confirm with the organiser.
+ \nSource could not be fully rechecked.\nNo longer found in the latest sour
+ ce listing\; confirmation needed.\nThis event could not be rechecked on th
+ e latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -5608,9 +5568,10 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nCette j
  efinitions porté par Vincenzo De Risi (CNRS)\nLanguage: Not specified\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   See organiser\nhttps://iscpif.fr/evenements/journee-detudes-principes-de-
- la-demonstration-au-moyen-age/\nSource could not be fully rechecked.\nThis
-  event could not be rechecked on the latest collection. Confirm with the o
- rganiser.
+ la-demonstration-au-moyen-age/\nSource could not be fully rechecked.\nNo l
+ onger found in the latest source listing\; confirmation needed.\nThis even
+ t could not be rechecked on the latest collection. Confirm with the organi
+ ser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -5656,9 +5617,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO UK\n\nLanguage: English\nLanguage requirements: Not speci
  fied\nInterpretation: Not specified\nAccess: Members only\nhttps://www.sys
  temspractice.org/events/scio-uk-virtual-development-event-december-2026\nN
- o longer found in the latest source listing\; confirmation needed.\nThis e
- vent could not be rechecked on the latest collection. Confirm with the org
- aniser.
+ o longer found in the latest source listing\; confirmation needed.\nSource
+  could not be fully rechecked.\nThis event could not be rechecked on the l
+ atest collection. Confirm with the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:Online event
 STATUS:CONFIRMED
@@ -5678,8 +5639,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nConseil
   des partenaires de l’ISC-PIF\nLanguage: Not specified\nLanguage require
  ments: Not specified\nInterpretation: Not specified\nAccess: See organiser
  \nhttps://iscpif.fr/evenements/conseil-des-partenaires-16/\nSource could n
- ot be fully rechecked.\nThis event could not be rechecked on the latest co
- llection. Confirm with the organiser.
+ ot be fully rechecked.\nNo longer found in the latest source listing\; con
+ firmation needed.\nThis event could not be rechecked on the latest collect
+ ion. Confirm with the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -5712,16 +5674,16 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 8
 DTSTART:20261209T093000Z
 DTEND:20261209T123000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:0c81a6c32154049c3fdd2fb4@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5782,8 +5744,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nreunion
   comité pilotage du Metaprogramme INRAE SuMCrop.\nLanguage: Not specified
  \nLanguage requirements: Not specified\nInterpretation: Not specified\nAcc
  ess: See organiser\nhttps://iscpif.fr/evenements/reunion-metaprogramme-inr
- ae-sumcrop-2/\nSource could not be fully rechecked.\nThis event could not 
- be rechecked on the latest collection. Confirm with the organiser.
+ ae-sumcrop-2/\nSource could not be fully rechecked.\nNo longer found in th
+ e latest source listing\; confirmation needed.\nThis event could not be re
+ checked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -5806,7 +5769,9 @@ DESCRIPTION:Complexity Science Hub\nOpportunities and obstacles for collec
  hange the world\; indeed\, it's the only thing that ever has." New technol
  og\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
  etation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/wh
- y-is-collective-action-so-challenging-in-the-modern-world/
+ y-is-collective-action-so-challenging-in-the-modern-world/\nNo longer foun
+ d in the latest source listing\; confirmation needed.\nThis event could no
+ t be rechecked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261206T134231Z
 LOCATION:CSH Salon
 STATUS:CONFIRMED
@@ -5826,9 +5791,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRépét
  ition chorale du CNRS en raison du blocage de l’Université UPC.\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
  ot specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/repetiti
- on-chorale-du-cnrs-5-2/\nSource could not be fully rechecked.\nThis event 
- could not be rechecked on the latest collection. Confirm with the organise
- r.
+ on-chorale-du-cnrs-5-2/\nSource could not be fully rechecked.\nNo longer f
+ ound in the latest source listing\; confirmation needed.\nThis event could
+  not be rechecked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -5867,20 +5832,18 @@ BEGIN:VEVENT
 SUMMARY:Connections: A Sociocracy and Transformative Communication Webinar
 DTSTART:20261210T200000Z
 DTEND:20261210T213000Z
-DTSTAMP:20261208T154118Z
-UID:0395b545e451022be13c85e1@systemsmap.antlerboy.com
+DTSTAMP:20261211T210427Z
+UID:8da5409d820d976489219dac@systemsmap.antlerboy.com
 SEQUENCE:0
 CATEGORIES:Systems thinking
-DESCRIPTION:Sociocracy For All\nDescription Kelly Leonard and Stefani Dane
- s of Rachel Carson EcoVillage share their community’s practice of “Tra
- nsformative Communication” — blending sociocracy and Non-Violent Commu
- nication to strengthen relationships and support collective action. This w
- ill be an interactive session with hands-on practice Duration and time zon
- e DATE: December 10\, 2026 TIME: 20:00 – 21:30 UTC CHECK YOUR LOCAL TIM
- \nLanguage: Not specified\nLanguage requirements: Not specified\nInterpret
- ation: Not specified\nAccess: See organiser\nhttps://www.sociocracyforall.
- org/event/sociocracy-and-transformative-communication-dec/
-LAST-MODIFIED:20261208T154118Z
+DESCRIPTION:Sociocracy For All\n<p>Kelly Leonard and Stefani Danes of Rach
+ el Carson EcoVillage share their community’s practice of “Transformati
+ ve Communication” — blending sociocracy and Non-Violent Communication 
+ to strengthen relationships and support collective action.</p>\\n\nLanguag
+ e: Not specified\nLanguage requirements: Not specified\nInterpretation: No
+ t specified\nAccess: See organiser\nhttps://www.sociocracyforall.org/event
+ /sociocracy-and-transformative-communication-dec/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Location not published
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5900,8 +5863,9 @@ DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
  y-meeting-december-2025-live-woerden-and-dutch\nTitle year differs from th
  e published date. Check with the organiser.\nNo longer found in the latest
-  source listing\; confirmation needed.\nThis event could not be rechecked 
- on the latest collection. Confirm with the organiser.
+  source listing\; confirmation needed.\nSource could not be fully rechecke
+ d.\nThis event could not be rechecked on the latest collection. Confirm wi
+ th the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -5920,7 +5884,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-december-2026-live-woerden-and-dutch
+ y-meeting-december-2026-live-woerden-and-dutch\nSource could not be fully 
+ rechecked.\nThis event could not be rechecked on the latest collection. Co
+ nfirm with the organiser.
 LAST-MODIFIED:20261130T154605Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -5957,18 +5923,16 @@ BEGIN:VEVENT
 SUMMARY:Préparation projet ERC Synergy
 DTSTART:20261215T070000Z
 DTEND:20261215T160000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:333cdd486d334722a5ab57bf@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
  n de 7 personnes dans le contexte d’un montage de projet ERC Synergy que
   nous déposerons en mai 2027\nLanguage: Not specified\nLanguage requireme
  nts: Not specified\nInterpretation: Not specified\nAccess: See organiser\n
- https://iscpif.fr/evenements/preparation-projet-erc-synergy/\nSource could
-  not be fully rechecked.\nThis event could not be rechecked on the latest 
- collection. Confirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ https://iscpif.fr/evenements/preparation-projet-erc-synergy/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6002,12 +5966,62 @@ URL:https://systemdynamics.org/event/using-laboratory-experiments-to-study
  -decision-making-in-dynamic-systems/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Hypercyclicity in production networks
+DTSTART:20261215T113000Z
+DTEND:20261215T120000Z
+DTSTAMP:20261211T210427Z
+UID:5a425fc8b661b5d0e590d564@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nIn elementary catalytic reaction syste
+ ms closed directed loops are the minimal self-sustaining structures\; many
+  food webs are stable with few loops. Their role in production networks is
+  unknown. We ask how much value circulates through cycles of firms and ind
+ ustries\, whether cycles form cycles of cycles\, and whether a firm's cycl
+ ic position goes with its impact\, growth\, exit and its partners' reco\nL
+ anguage: Not specified\nLanguage requirements: Not specified\nInterpretati
+ on: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/hypercy
+ clicity-in-production-networks/
+LAST-MODIFIED:20261211T210427Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/hypercyclicity-in-production-networks/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:(Lack of) Collective action against science funding cuts in the U.
+ S.
+DTSTART:20261215T120000Z
+DTEND:20261215T123000Z
+DTSTAMP:20261211T210427Z
+UID:a9fa83cbe72d3ca6ede08e84@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nSince March 2025\, US scientists have 
+ been experiencing unprecedented funding cuts\, with thousands of grants di
+ srupted or terminated\, new funding significantly limited\, thousands of p
+ eople losing their jobs\, and active changes in or deletions of public res
+ ources of scientific evidence. However\, the response of the scientific co
+ mmunity\, in particular in terms of organized\, collective action\, has so
+  \nLanguage: Not specified\nLanguage requirements: Not specified\nInterpre
+ tation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/col
+ lective-action-against-science-funding-cuts-in-the-us/
+LAST-MODIFIED:20261211T210427Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/collective-action-against-science-funding-cut
+ s-in-the-us/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Workflow4metabolomics: coreteam days
 DTSTART:20261215T110000Z
 DTEND:20261217T110000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:26add3bbfb68620e9ed8691e@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nworkflo
  w4metabolomics est une instance web dédiée au traitement des données de
@@ -6016,10 +6030,8 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nworkflo
  ée écoulée et établir la feuille de retour de l’année suivante\nLan
  guage: Not specified\nLanguage requirements: Not specified\nInterpretation
  : Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/workf
- low4metabolomics-coreteam-days/\nSource could not be fully rechecked.\nThi
- s event could not be rechecked on the latest collection. Confirm with the 
- organiser.
-LAST-MODIFIED:20261208T154118Z
+ low4metabolomics-coreteam-days/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6029,16 +6041,15 @@ BEGIN:VEVENT
 SUMMARY:formation à la tarification
 DTSTART:20261216T070000Z
 DTEND:20261216T150000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:39fd93113af2214bb16852ec@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/formati
- on-a-la-tarification/\nSource could not be fully rechecked.\nThis event co
- uld not be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ on-a-la-tarification/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6048,17 +6059,15 @@ BEGIN:VEVENT
 SUMMARY:GET-A-PAN: méthodologies pour les graphes de pangénome.
 DTSTART:20261216T080000Z
 DTEND:20261217T160000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:f34ac44023af754f061c6be1@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/get-a-p
- an-methodologies-pour-les-graphes-de-pangenome/\nSource could not be fully
-  rechecked.\nThis event could not be rechecked on the latest collection. C
- onfirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ an-methodologies-pour-les-graphes-de-pangenome/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6141,7 +6150,8 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Finland\n\nLanguage: English\, Finnish\nLanguage requirem
  ents: Not specified\nInterpretation: Not specified\nAccess: All welcome\nh
  ttps://www.systemspractice.org/events/scio-finland-systemic-pre-christmas-
- party
+ party\nSource could not be fully rechecked.\nThis event could not be reche
+ cked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:Espoo\, Finland
 STATUS:CONFIRMED
@@ -6160,7 +6170,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-0
+ ntervisie-critical-systems-heuristics-0\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:Mechelen\, Belgium
 STATUS:CONFIRMED
@@ -6180,7 +6192,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Polska\n\nGeographic focus: Poland\nLanguage: Polish\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  All welcome\nhttps://www.systemspractice.org/events/systemowy-krajobraz-pr
- aktyk-co-nas-laczy-co-nas-rozni-czesc-2
+ aktyk-co-nas-laczy-co-nas-rozni-czesc-2\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:Online event
 STATUS:CONFIRMED
@@ -6192,18 +6206,16 @@ BEGIN:VEVENT
 SUMMARY:Répétition chorale du CNRS 3
 DTSTART:20261217T163000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:cd634e8a01813fc7dd22e10d@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRépét
  ition chorale du CNRS en raison du blocage de l’Université UPC.\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
  ot specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/repetiti
- on-chorale-du-cnrs-5-2-2/\nSource could not be fully rechecked.\nThis even
- t could not be rechecked on the latest collection. Confirm with the organi
- ser.
-LAST-MODIFIED:20261208T154118Z
+ on-chorale-du-cnrs-5-2-2/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6221,6 +6233,8 @@ DESCRIPTION:SCiO DACH\n\nGeographic focus: Germany\, Austria\, Switzerland
  \, DACH\nLanguage: German\nLanguage requirements: Not specified\nInterpret
  ation: Not specified\nAccess: Members only + Guests\nhttps://www.systemspr
  actice.org/events/kybernetik-stammtisch-jahresabschluss-offene-beitrage-1
+ \nSource could not be fully rechecked.\nThis event could not be rechecked 
+ on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:Online event
 STATUS:CONFIRMED
@@ -6255,16 +6269,15 @@ BEGIN:VEVENT
 SUMMARY:Indisponible
 DTSTART:20261221T060000Z
 DTEND:20261231T150000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:7c27495246e9680df1046a17@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/indispo
- nible-7/\nSource could not be fully rechecked.\nThis event could not be re
- checked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ nible-7/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6274,16 +6287,15 @@ BEGIN:VEVENT
 SUMMARY:Férié
 DTSTART:20261225T060000Z
 DTEND:20261225T150000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:b5bd99f5b3a159721202c733@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/ferie-1
- 1/\nSource could not be fully rechecked.\nThis event could not be rechecke
- d on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ 1/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6424,20 +6436,47 @@ BEGIN:VEVENT
 SUMMARY:Relational Leadership � session 9
 DTSTART:20270113T093000Z
 DTEND:20270113T123000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:caf49aa274590bf1d9f905bd@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Relational public services,Systems thinking
 DESCRIPTION:ThemPra Social Pedagogy\nApplied learning connected to Human L
  earning Systems and relational public services.\nLanguage: Not specified\n
  Language requirements: Not specified\nInterpretation: Not specified\nAcces
  s: Full-course registration required\nhttps://www.thempra.org.uk/thempra/o
  ur-courses/relational-leadership/
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.thempra.org.uk/thempra/our-courses/relational-leadership/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DIS Lecture : Sociological theory and the problem of subjectivity 
+ in computational social science
+DTSTART:20270114T100000Z
+DTEND:20270114T113000Z
+DTSTAMP:20261211T210427Z
+UID:773c7b477112d6f8b52953da@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Digital Innovation School\nOver the past two decades\, data on
+  human behavior have grown rapidly in volume\, from online activity and mo
+ bility traces to register data covering entire national populations\, whil
+ e methods for text analysis\, network analysis\, and agent-based simulatio
+ n have advanced considerably. Together\, these developments have shaped co
+ mputational social science (CSS)\, a field in which social scientists work
+  a\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
+ etation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/di
+ s-lecture-sociological-theory-and-the-problem-of-subjectivity-in-computati
+ onal-social-science/
+LAST-MODIFIED:20261211T210427Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/dis-lecture-sociological-theory-and-the-probl
+ em-of-subjectivity-in-computational-social-science/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting January 2027 (live WOERDEN and in Dutch)
@@ -6450,7 +6489,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-january-2027-live-woerden-and-dutch
+ y-meeting-january-2027-live-woerden-and-dutch\nSource could not be fully r
+ echecked.\nThis event could not be rechecked on the latest collection. Con
+ firm with the organiser.
 LAST-MODIFIED:20261130T154605Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -6486,7 +6527,9 @@ SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO UK\n\nLanguage: English\nLanguage requirements: Not speci
  fied\nInterpretation: Not specified\nAccess: All welcome\nhttps://www.syst
- emspractice.org/events/scio-uk-virtual-open-meeting-january-2027
+ emspractice.org/events/scio-uk-virtual-open-meeting-january-2027\nSource c
+ ould not be fully rechecked.\nThis event could not be rechecked on the lat
+ est collection. Confirm with the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:Online event
 STATUS:CONFIRMED
@@ -6562,6 +6605,33 @@ URL:https://csh.ac.at/events/wednesday-talk-with-hiroki-sayama-binghamton-
  university/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Human-Nature relations: Towards a comparative understanding of eco
+ systems and their resilience
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261211T210427Z
+UID:6772c0fb52dbb31b68efec42@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nResearch on the complexity of ecosyste
+ ms – systems ecology – is a well-established field with a long history
+ . It has deepened our understanding of the stability\, resilience and tipp
+ ing points of natural ecosystems under environmental stress and change. Le
+ ss well understood are the dynamics of underlying networks at the core of 
+ these systems that become accessible only now with new comprehensive hi\nL
+ anguage: Not specified\nLanguage requirements: Not specified\nInterpretati
+ on: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/human-n
+ ature-relations-towards-a-comparative-understanding-of-ecosystems-and-thei
+ r-resilience/\nDate-only listing\; check the organiser for session times.
+LAST-MODIFIED:20261211T210427Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/human-nature-relations-towards-a-comparative-
+ understanding-of-ecosystems-and-their-resilience/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Dynamics of Sustainability Transitions: Can we go faster\, sho
  uld we slow down?
 DTSTART:20270121T150000Z
@@ -6599,7 +6669,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-1
+ ntervisie-critical-systems-heuristics-1\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
@@ -6662,9 +6734,9 @@ BEGIN:VEVENT
 SUMMARY:INCOSE International Workshop 2027
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270203
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:043f3fc354ac8095f3db9b2c@systemsmap.antlerboy.com
-SEQUENCE:62
+SEQUENCE:63
 CATEGORIES:Systems thinking
 DESCRIPTION:INCOSE\nINCOSE working sessions for systems engineers and work
  ing groups. The organiser distinguishes the workshop from a paper-presenta
@@ -6676,7 +6748,7 @@ DESCRIPTION:INCOSE\nINCOSE working sessions for systems engineers and work
  ticipation are not established.\nOfficial organiser page and location chec
  ked 18 October 2026.\nDate-only listing\; check the organiser for session 
  times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Torrance Marriott Redondo Beach\, 3635 Fashion Way\, Torrance\, C
  alifornia 90503\, United States
 STATUS:CONFIRMED
@@ -6737,9 +6809,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Thinking & Modelling Symposium - Oceania Chapter 2027
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:efc297f629367b9b25ff0780@systemsmap.antlerboy.com
-SEQUENCE:44
+SEQUENCE:45
 CATEGORIES:System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  nnouncement describes a hybrid Systems Thinking & Modelling Symposium at U
@@ -6759,7 +6831,7 @@ DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  g 12 February. Corrected to a date-only 12 February listing\; existing sub
  scription identity retained.\nDate-only listing\; check the organiser for 
  session times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:UNSW Canberra\, Australia / online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6777,7 +6849,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-february-2027-live-woerden-and-dutch
+ y-meeting-february-2027-live-woerden-and-dutch\nSource could not be fully 
+ rechecked.\nThis event could not be rechecked on the latest collection. Co
+ nfirm with the organiser.
 LAST-MODIFIED:20261130T154605Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -6813,7 +6887,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-3
+ ntervisie-critical-systems-heuristics-3\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
@@ -6881,7 +6957,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-march-2027-live-woerden-and-dutch
+ y-meeting-march-2027-live-woerden-and-dutch\nSource could not be fully rec
+ hecked.\nThis event could not be rechecked on the latest collection. Confi
+ rm with the organiser.
 LAST-MODIFIED:20261130T154605Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -6963,7 +7041,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-4
+ ntervisie-critical-systems-heuristics-4\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
@@ -7008,7 +7088,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-april-2027-live-woerden-and-dutch
+ y-meeting-april-2027-live-woerden-and-dutch\nSource could not be fully rec
+ hecked.\nThis event could not be rechecked on the latest collection. Confi
+ rm with the organiser.
 LAST-MODIFIED:20261130T154605Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -7020,9 +7102,9 @@ BEGIN:VEVENT
 SUMMARY:Conference on Systems Engineering Research 2027 — CSER
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:976fd7f0f7d7a4c40be2d4bb@systemsmap.antlerboy.com
-SEQUENCE:62
+SEQUENCE:63
 CATEGORIES:Systems thinking
 DESCRIPTION:INCOSE / Conference on Systems Engineering Research\nA confere
  nce for systems engineering research\, bringing together researchers\, pra
@@ -7033,7 +7115,7 @@ DESCRIPTION:INCOSE / Conference on Systems Engineering Research\nA confere
  Coming Soon\; daily session times and remote participation are not establi
  shed.\nOfficial organiser page and location checked 18 October 2026.\nDate
  -only listing\; check the organiser for session times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Von Braun Center\, 700 Monroe St SW\, Huntsville\, Alabama 35801
  \, United States
 STATUS:CONFIRMED
@@ -7121,7 +7203,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-may-2027-live-woerden-and-dutch
+ y-meeting-may-2027-live-woerden-and-dutch\nSource could not be fully reche
+ cked.\nThis event could not be rechecked on the latest collection. Confirm
+  with the organiser.
 LAST-MODIFIED:20261130T154605Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -7184,7 +7268,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-5
+ ntervisie-critical-systems-heuristics-5\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261129T133357Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
@@ -7245,7 +7331,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-june-2027-live-woerden-and-dutch
+ y-meeting-june-2027-live-woerden-and-dutch\nSource could not be fully rech
+ ecked.\nThis event could not be rechecked on the latest collection. Confir
+ m with the organiser.
 LAST-MODIFIED:20261130T154605Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -7285,9 +7373,9 @@ BEGIN:VEVENT
 SUMMARY:WOSC Congress: Addressing Planetary Challenges
 DTSTART:20270616T070000Z
 DTEND:20270618T140000Z
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:99998e0fda728e162d4a9f6c@systemsmap.antlerboy.com
-SEQUENCE:119
+SEQUENCE:120
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:World Organisation of Systems and Cybernetics (WOSC)\n\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
@@ -7295,7 +7383,7 @@ DESCRIPTION:World Organisation of Systems and Cybernetics (WOSC)\n\nLangua
  wosc-congress-2026-addressing-planetary-challenges\nThe page title and URL
   retain 2026\, but its current Time & Location explicitly gives 16-18 June
   2027. Confirm this discrepancy with WOSC before booking.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Ekonomsko-poslovna fakulteta UM\, Razlagova ulica 20\, Maribor\, 
  Slovenia
 STATUS:CONFIRMED
@@ -7402,9 +7490,9 @@ BEGIN:VEVENT
 SUMMARY:INCOSE International Symposium 2027
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270723
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:d1eb6db9a8d7b5ee53e28f80@systemsmap.antlerboy.com
-SEQUENCE:62
+SEQUENCE:63
 CATEGORIES:Complexity,Systems thinking
 DESCRIPTION:INCOSE\nThe 37th INCOSE International Symposium\, with the ann
  ounced theme Architecting Intelligence: Engineering Complex Systems.\nLang
@@ -7415,7 +7503,7 @@ DESCRIPTION:INCOSE\nThe 37th INCOSE International Symposium\, with the ann
  rked Coming Soon\; daily session times and remote participation are not es
  tablished.\nOfficial organiser page and location checked 18 October 2026.
  \nDate-only listing\; check the organiser for session times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Omni Shoreham Hotel\, 2500 Calvert St NW\, Washington\, DC 20008
  \, United States
 STATUS:CONFIRMED
@@ -7507,9 +7595,9 @@ SUMMARY:FedCSIS 2027 - 22nd Conference on Computer Science and Intelligenc
  e Systems
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261210T195326Z
+DTSTAMP:20261211T210427Z
 UID:6aba9fcce7ff77aec21b3232@systemsmap.antlerboy.com
-SEQUENCE:39
+SEQUENCE:40
 CATEGORIES:Systems thinking
 DESCRIPTION:FedCSIS\nA research and practice conference on computer scienc
  e and intelligence systems. Thematic-session proposals are due 1 December 
@@ -7522,7 +7610,7 @@ DESCRIPTION:FedCSIS\nA research and practice conference on computer scienc
  ession times\, fees and registration availability are not established. Ven
  ue: https://2027.fedcsis.org/venue \; call: https://2027.fedcsis.org/node/
  74\nDate-only listing\; check the organiser for session times.
-LAST-MODIFIED:20261210T195326Z
+LAST-MODIFIED:20261211T210427Z
 LOCATION:Centrum Konferencyjne PPNT Gdynia\, Gdynia\, Poland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

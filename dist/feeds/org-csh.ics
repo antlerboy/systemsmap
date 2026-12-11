@@ -1143,7 +1143,9 @@ DESCRIPTION:Complexity Science Hub\nOpportunities and obstacles for collec
  hange the world\; indeed\, it's the only thing that ever has." New technol
  og\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
  etation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/wh
- y-is-collective-action-so-challenging-in-the-modern-world/
+ y-is-collective-action-so-challenging-in-the-modern-world/\nNo longer foun
+ d in the latest source listing\; confirmation needed.\nThis event could no
+ t be rechecked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261206T134231Z
 LOCATION:CSH Salon
 STATUS:CONFIRMED
@@ -1180,6 +1182,83 @@ URL:https://csh.ac.at/events/public-panel-collective-action-in-the-modern-
  world-opportunities-and-obstacles-for-collective-action-in-the-age-of-ai/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Hypercyclicity in production networks
+DTSTART:20261215T113000Z
+DTEND:20261215T120000Z
+DTSTAMP:20261211T210427Z
+UID:5a425fc8b661b5d0e590d564@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nIn elementary catalytic reaction syste
+ ms closed directed loops are the minimal self-sustaining structures\; many
+  food webs are stable with few loops. Their role in production networks is
+  unknown. We ask how much value circulates through cycles of firms and ind
+ ustries\, whether cycles form cycles of cycles\, and whether a firm's cycl
+ ic position goes with its impact\, growth\, exit and its partners' reco\nL
+ anguage: Not specified\nLanguage requirements: Not specified\nInterpretati
+ on: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/hypercy
+ clicity-in-production-networks/
+LAST-MODIFIED:20261211T210427Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/hypercyclicity-in-production-networks/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:(Lack of) Collective action against science funding cuts in the U.
+ S.
+DTSTART:20261215T120000Z
+DTEND:20261215T123000Z
+DTSTAMP:20261211T210427Z
+UID:a9fa83cbe72d3ca6ede08e84@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nSince March 2025\, US scientists have 
+ been experiencing unprecedented funding cuts\, with thousands of grants di
+ srupted or terminated\, new funding significantly limited\, thousands of p
+ eople losing their jobs\, and active changes in or deletions of public res
+ ources of scientific evidence. However\, the response of the scientific co
+ mmunity\, in particular in terms of organized\, collective action\, has so
+  \nLanguage: Not specified\nLanguage requirements: Not specified\nInterpre
+ tation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/col
+ lective-action-against-science-funding-cuts-in-the-us/
+LAST-MODIFIED:20261211T210427Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/collective-action-against-science-funding-cut
+ s-in-the-us/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DIS Lecture : Sociological theory and the problem of subjectivity 
+ in computational social science
+DTSTART:20270114T100000Z
+DTEND:20270114T113000Z
+DTSTAMP:20261211T210427Z
+UID:773c7b477112d6f8b52953da@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Digital Innovation School\nOver the past two decades\, data on
+  human behavior have grown rapidly in volume\, from online activity and mo
+ bility traces to register data covering entire national populations\, whil
+ e methods for text analysis\, network analysis\, and agent-based simulatio
+ n have advanced considerably. Together\, these developments have shaped co
+ mputational social science (CSS)\, a field in which social scientists work
+  a\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
+ etation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/di
+ s-lecture-sociological-theory-and-the-problem-of-subjectivity-in-computati
+ onal-social-science/
+LAST-MODIFIED:20261211T210427Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/dis-lecture-sociological-theory-and-the-probl
+ em-of-subjectivity-in-computational-social-science/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:WEdnesday TALK – with Hiroki Sayama (Binghamton University)
 DTSTART:20270120T140000Z
 DTEND:20270120T150000Z
@@ -1203,6 +1282,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://csh.ac.at/events/wednesday-talk-with-hiroki-sayama-binghamton-
  university/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Human-Nature relations: Towards a comparative understanding of eco
+ systems and their resilience
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261211T210427Z
+UID:6772c0fb52dbb31b68efec42@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nResearch on the complexity of ecosyste
+ ms – systems ecology – is a well-established field with a long history
+ . It has deepened our understanding of the stability\, resilience and tipp
+ ing points of natural ecosystems under environmental stress and change. Le
+ ss well understood are the dynamics of underlying networks at the core of 
+ these systems that become accessible only now with new comprehensive hi\nL
+ anguage: Not specified\nLanguage requirements: Not specified\nInterpretati
+ on: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/human-n
+ ature-relations-towards-a-comparative-understanding-of-ecosystems-and-thei
+ r-resilience/\nDate-only listing\; check the organiser for session times.
+LAST-MODIFIED:20261211T210427Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/human-nature-relations-towards-a-comparative-
+ understanding-of-ecosystems-and-their-resilience/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Winter School 2027

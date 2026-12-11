@@ -832,8 +832,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nSémina
  oires à travers la France pour t\nLanguage: Not specified\nLanguage requi
  rements: Not specified\nInterpretation: Not specified\nAccess: See organis
  er\nhttps://iscpif.fr/evenements/seminaire-annuel-du-projet-parici-en-bio/
- \nSource could not be fully rechecked.\nThis event could not be rechecked 
- on the latest collection. Confirm with the organiser.
+ \nSource could not be fully rechecked.\nNo longer found in the latest sour
+ ce listing\; confirmation needed.\nThis event could not be rechecked on th
+ e latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -853,9 +854,10 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nCette j
  efinitions porté par Vincenzo De Risi (CNRS)\nLanguage: Not specified\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   See organiser\nhttps://iscpif.fr/evenements/journee-detudes-principes-de-
- la-demonstration-au-moyen-age/\nSource could not be fully rechecked.\nThis
-  event could not be rechecked on the latest collection. Confirm with the o
- rganiser.
+ la-demonstration-au-moyen-age/\nSource could not be fully rechecked.\nNo l
+ onger found in the latest source listing\; confirmation needed.\nThis even
+ t could not be rechecked on the latest collection. Confirm with the organi
+ ser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -875,8 +877,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nConseil
   des partenaires de l’ISC-PIF\nLanguage: Not specified\nLanguage require
  ments: Not specified\nInterpretation: Not specified\nAccess: See organiser
  \nhttps://iscpif.fr/evenements/conseil-des-partenaires-16/\nSource could n
- ot be fully rechecked.\nThis event could not be rechecked on the latest co
- llection. Confirm with the organiser.
+ ot be fully rechecked.\nNo longer found in the latest source listing\; con
+ firmation needed.\nThis event could not be rechecked on the latest collect
+ ion. Confirm with the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -895,8 +898,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nreunion
   comité pilotage du Metaprogramme INRAE SuMCrop.\nLanguage: Not specified
  \nLanguage requirements: Not specified\nInterpretation: Not specified\nAcc
  ess: See organiser\nhttps://iscpif.fr/evenements/reunion-metaprogramme-inr
- ae-sumcrop-2/\nSource could not be fully rechecked.\nThis event could not 
- be rechecked on the latest collection. Confirm with the organiser.
+ ae-sumcrop-2/\nSource could not be fully rechecked.\nNo longer found in th
+ e latest source listing\; confirmation needed.\nThis event could not be re
+ checked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -915,9 +919,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRépét
  ition chorale du CNRS en raison du blocage de l’Université UPC.\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
  ot specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/repetiti
- on-chorale-du-cnrs-5-2/\nSource could not be fully rechecked.\nThis event 
- could not be rechecked on the latest collection. Confirm with the organise
- r.
+ on-chorale-du-cnrs-5-2/\nSource could not be fully rechecked.\nNo longer f
+ ound in the latest source listing\; confirmation needed.\nThis event could
+  not be rechecked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261208T154118Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -928,18 +932,16 @@ BEGIN:VEVENT
 SUMMARY:Préparation projet ERC Synergy
 DTSTART:20261215T070000Z
 DTEND:20261215T160000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:333cdd486d334722a5ab57bf@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
  n de 7 personnes dans le contexte d’un montage de projet ERC Synergy que
   nous déposerons en mai 2027\nLanguage: Not specified\nLanguage requireme
  nts: Not specified\nInterpretation: Not specified\nAccess: See organiser\n
- https://iscpif.fr/evenements/preparation-projet-erc-synergy/\nSource could
-  not be fully rechecked.\nThis event could not be rechecked on the latest 
- collection. Confirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ https://iscpif.fr/evenements/preparation-projet-erc-synergy/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -949,9 +951,9 @@ BEGIN:VEVENT
 SUMMARY:Workflow4metabolomics: coreteam days
 DTSTART:20261215T110000Z
 DTEND:20261217T110000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:26add3bbfb68620e9ed8691e@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nworkflo
  w4metabolomics est une instance web dédiée au traitement des données de
@@ -960,10 +962,8 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nworkflo
  ée écoulée et établir la feuille de retour de l’année suivante\nLan
  guage: Not specified\nLanguage requirements: Not specified\nInterpretation
  : Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/workf
- low4metabolomics-coreteam-days/\nSource could not be fully rechecked.\nThi
- s event could not be rechecked on the latest collection. Confirm with the 
- organiser.
-LAST-MODIFIED:20261208T154118Z
+ low4metabolomics-coreteam-days/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -973,16 +973,15 @@ BEGIN:VEVENT
 SUMMARY:formation à la tarification
 DTSTART:20261216T070000Z
 DTEND:20261216T150000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:39fd93113af2214bb16852ec@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/formati
- on-a-la-tarification/\nSource could not be fully rechecked.\nThis event co
- uld not be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ on-a-la-tarification/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -992,17 +991,15 @@ BEGIN:VEVENT
 SUMMARY:GET-A-PAN: méthodologies pour les graphes de pangénome.
 DTSTART:20261216T080000Z
 DTEND:20261217T160000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:f34ac44023af754f061c6be1@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/get-a-p
- an-methodologies-pour-les-graphes-de-pangenome/\nSource could not be fully
-  rechecked.\nThis event could not be rechecked on the latest collection. C
- onfirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ an-methodologies-pour-les-graphes-de-pangenome/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1013,18 +1010,16 @@ BEGIN:VEVENT
 SUMMARY:Répétition chorale du CNRS 3
 DTSTART:20261217T163000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:cd634e8a01813fc7dd22e10d@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRépét
  ition chorale du CNRS en raison du blocage de l’Université UPC.\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
  ot specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/repetiti
- on-chorale-du-cnrs-5-2-2/\nSource could not be fully rechecked.\nThis even
- t could not be rechecked on the latest collection. Confirm with the organi
- ser.
-LAST-MODIFIED:20261208T154118Z
+ on-chorale-du-cnrs-5-2-2/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1034,16 +1029,15 @@ BEGIN:VEVENT
 SUMMARY:Indisponible
 DTSTART:20261221T060000Z
 DTEND:20261231T150000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:7c27495246e9680df1046a17@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/indispo
- nible-7/\nSource could not be fully rechecked.\nThis event could not be re
- checked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ nible-7/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1053,16 +1047,15 @@ BEGIN:VEVENT
 SUMMARY:Férié
 DTSTART:20261225T060000Z
 DTEND:20261225T150000Z
-DTSTAMP:20261208T154118Z
+DTSTAMP:20261211T210427Z
 UID:b5bd99f5b3a159721202c733@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/ferie-1
- 1/\nSource could not be fully rechecked.\nThis event could not be rechecke
- d on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261208T154118Z
+ 1/
+LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
