@@ -6,7 +6,7 @@
   const labels = {'systems':'Systems thinking','cybernetics':'Cybernetics','complexity':'Complexity','system-dynamics':'System dynamics','systemic-design':'Systemic design','relational-public-services':'Relational public services'};
   const formats = {'online':'Online','in-person':'In person','hybrid':'Hybrid','unknown':'Format not specified'};
   const localZone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
-  const dataBase = location.hostname==='antlerboy.github.io' ? './' : 'https://raw.githubusercontent.com/antlerboy/systemsmap/main/dist/';
+  const dataBase = ['antlerboy.github.io','localhost','127.0.0.1','[::1]'].includes(location.hostname) ? './' : 'https://raw.githubusercontent.com/antlerboy/systemsmap/main/dist/';
   let events=[], sourceData=[], feeds=[], filtered=[], limit=30, map, pins, selectedId=null;
   const countryPoints=new Map();
   const regionPoints={'DACH':[48,10],'Europe':[54,15],'Asia-Pacific':[15,125],'Africa':[2,20],'North America':[42,-100],'South America':[-18,-60],'Latin America':[-10,-65],'Middle East':[28,44],'Oceania':[-25,140],'Caribbean':[18,-72]};
@@ -25,7 +25,7 @@
     if(!e.calendarEligible)return e.start.replace('T',' ')+' · Time zone not published';
     const time=formatter(e,{hour:'2-digit',minute:'2-digit',timeZoneName:'short'}).format(start);
     const end=e.end?new Date(e.end):null;
-    if(end&&e.end.slice(0,10)!==e.start.slice(0,10))return `${day}, ${time} - ${formatter(e,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZoneName:'short'}).format(end)}`;
+    if(end&&formatter(e,{year:'numeric',month:'2-digit',day:'2-digit'}).format(end)!==formatter(e,{year:'numeric',month:'2-digit',day:'2-digit'}).format(start))return `${day}, ${time} - ${formatter(e,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZoneName:'short'}).format(end)}`;
     return `${day} · ${time}${end?' - '+formatter(e,{hour:'2-digit',minute:'2-digit'}).format(end):''}`;
   }
   function badge(e){return `<div class="badges"><span class="badge ${esc(e.format)}">${formats[e.format]||'Not specified'}</span>${e.status==='cancelled'?'<span class="badge warning">Cancelled</span>':''}${e.stale?'<span class="badge warning">Needs rechecking</span>':''}${e.notes.some(n=>n.includes('Title year'))?'<span class="badge warning">Check published date</span>':''}</div>`;}
@@ -46,6 +46,8 @@
     $('#category-title').textContent=$('#topics input:checked').value==='relational-public-services'?'Relational public services':'systems | cybernetics | complexity events';
     $('#results').innerHTML=filtered.length?filtered.slice(0,limit).map(card).join(''):'<div class="empty"><strong>No events match these filters.</strong><p>Try a wider date range, another subject, or fewer filters. The sources register shows where coverage is still incomplete.</p><button class="secondary" data-reset>Clear filters</button></div>';
     $('#more').textContent=`Show more (${Math.min(limit,filtered.length)} of ${filtered.length} shown)`;$('#more').hidden=filtered.length<=limit;$('#export').disabled=!filtered.some(e=>e.calendarEligible);
+    const eligible=filtered.filter(e=>e.calendarEligible).length, omitted=filtered.length-eligible;
+    $('#export-status').textContent=filtered.length ? `${eligible} of ${filtered.length} events can be downloaded.${omitted?' '+omitted+' excluded because their time zone is not published.':''}` : 'No events to download.';
     renderPins();saveFilters();
   }
   function saveFilters(){const p=new URLSearchParams();for(const key of ['q','period','org','format','country','language']){const v=$('#'+key).value;if(v&&!(key==='period'&&v==='upcoming'))p.set(key,v);}const t=$('#topics input:checked').value;if(t)p.set('topic',t);history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+location.hash);}
@@ -79,17 +81,32 @@
     renderPins();$('#reset-map').addEventListener('click',()=>map.setView([23,8],2));
   }
   function openEvent(id){const e=events.find(x=>x.id===id);if(!e)return;selectedId=id;
-    $('#detail-content').innerHTML=`<p class="eyebrow">${esc(e.organiser)}</p><h2>${esc(e.title)}</h2>${badge(e)}<p>${esc(when(e))}</p><dl><dt>Where</dt><dd>${esc(place(e))}${e.locationPrecision==='city'?'<br><small>Map pin is approximate, at city level.</small>':''}</dd>${focus(e).length?`<dt>Geographic focus</dt><dd>${esc(focus(e).join(', '))}<br><small>Focus does not imply an access restriction.</small></dd>`:''}<dt>Language</dt><dd>${esc(e.language)}</dd><dt>Language requirements</dt><dd>${esc(e.languageRequirement||'Not specified by the organiser')}</dd><dt>Interpretation</dt><dd>${esc(e.interpretation||'Not specified by the organiser')}</dd><dt>Cost</dt><dd>${esc(e.price)}</dd><dt>Access</dt><dd>${esc(e.access)}</dd></dl>${e.description?`<p>${esc(e.description)}</p>`:''}${e.notes.length?`<p class="event-meta">${e.notes.map(esc).join('<br>')}</p>`:''}<p class="event-meta">Last found: ${esc(new Date(e.lastSeen).toLocaleDateString('en-GB'))}${e.stale?' · Latest recheck incomplete':''}</p><div class="detail-buttons"><a class="button" href="${safe(e.url)}" target="_blank" rel="noopener">Event details / booking</a>${e.calendarEligible?`<button class="secondary" data-download="${esc(e.id)}">Add to calendar</button>`:''}</div><p class="event-meta">Sources: ${e.sources.map(s=>`<a target="_blank" rel="noopener" href="${safe(s.url)}">${esc(s.name)}</a>`).join(', ')}</p><a class="event-meta" href="https://github.com/antlerboy/systemsmap/issues/new?title=${encodeURIComponent('Correction: '+e.title)}&body=${encodeURIComponent('Event: '+e.url+'\n\nCorrection and evidence:\n')}">Report a correction</a>`;
+    $('#detail-content').innerHTML=`<p class="eyebrow">${esc(e.organiser)}</p><h2>${esc(e.title)}</h2>${badge(e)}<p>${esc(when(e))}</p><dl><dt>Where</dt><dd>${esc(place(e))}${e.locationPrecision==='city'?'<br><small>Map pin is approximate, at city level.</small>':''}</dd>${focus(e).length?`<dt>Geographic focus</dt><dd>${esc(focus(e).join(', '))}<br><small>Focus does not imply an access restriction.</small></dd>`:''}<dt>Language</dt><dd>${esc(e.language)}</dd><dt>Language requirements</dt><dd>${esc(e.languageRequirement||'Not specified by the organiser')}</dd><dt>Interpretation</dt><dd>${esc(e.interpretation||'Not specified by the organiser')}</dd><dt>Cost</dt><dd>${esc(e.price)}</dd><dt>Access</dt><dd>${esc(e.access)}</dd></dl>${e.description?`<p>${esc(e.description)}</p>`:''}${e.notes.length?`<p class="event-meta">${e.notes.map(esc).join('<br>')}</p>`:''}<p class="event-meta">Last found: ${esc(new Date(e.lastSeen).toLocaleDateString('en-GB'))}${e.stale?' · Latest recheck incomplete':''}</p><div class="detail-buttons"><a class="button" href="${safe(e.url)}" target="_blank" rel="noopener">Event details / booking</a>${e.calendarEligible?`<button class="secondary" aria-describedby="detail-export-status" data-download="${esc(e.id)}">Add to calendar</button>`:''}</div><p id="detail-export-status" class="event-meta" role="status" aria-live="polite"></p><p class="event-meta">Sources: ${e.sources.map(s=>`<a target="_blank" rel="noopener" href="${safe(s.url)}">${esc(s.name)}</a>`).join(', ')}</p><a class="event-meta" href="https://github.com/antlerboy/systemsmap/issues/new?title=${encodeURIComponent('Correction: '+e.title)}&body=${encodeURIComponent('Event: '+e.url+'\n\nCorrection and evidence:\n')}">Report a correction</a>`;
     $('#detail').showModal();
   }
-  const icEsc=s=>String(s??'').replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
+  const icEsc=s=>String(s??'').replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
   function fold(s){const enc=new TextEncoder();let lines=[],line='';for(const ch of s){if(enc.encode(line+ch).length>74){lines.push(line);line=' '+ch;}else line+=ch;}return lines.concat(line).join('\r\n');}
   function ics(es){let a=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Systems Events Map//EN','CALSCALE:GREGORIAN'];for(const e of es.filter(x=>x.calendarEligible)){
-    a.push('BEGIN:VEVENT','UID:'+e.id+'@systemsmap.antlerboy.com','DTSTAMP:'+new Date(e.updatedAt).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),'SEQUENCE:'+e.sequence,'SUMMARY:'+icEsc(e.title));
+    a.push('BEGIN:VEVENT','UID:'+e.id+'@systemsmap.antlerboy.com','DTSTAMP:'+new Date(e.updatedAt).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),'LAST-MODIFIED:'+new Date(e.updatedAt).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),'SEQUENCE:'+e.sequence,'SUMMARY:'+icEsc(e.title));
     for(const [k,f] of [['start','DTSTART'],['end','DTEND']])if(e[k])a.push(f+(e.allDay?';VALUE=DATE:':':')+(e.allDay?e[k].replace(/-/g,''):new Date(e[k]).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')));
     a.push('URL:'+e.url,'LOCATION:'+icEsc(e.location),'DESCRIPTION:'+icEsc(e.organiser+'\n'+(focus(e).length?'Geographic focus: '+focus(e).join(', ')+'\n':'')+'Language: '+e.language+'\nLanguage requirements: '+(e.languageRequirement||'Not specified')+'\nInterpretation: '+(e.interpretation||'Not specified')+'\nAccess: '+e.access+'\n'+e.url+'\n'+e.notes.join('\n')),'STATUS:'+(e.status==='cancelled'?'CANCELLED':'CONFIRMED'),'TRANSP:TRANSPARENT','END:VEVENT');
   }return a.concat('END:VCALENDAR').map(fold).join('\r\n')+'\r\n';}
-  function download(es){const blob=new Blob([ics(es)],{type:'text/calendar;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='systems-events.ics';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  function exportStatus(message){
+    $('#export-status').textContent=message;
+    const detailStatus=$('#detail-export-status');
+    if($('#detail').open&&detailStatus)detailStatus.textContent=message;
+  }
+  function download(es){
+    const included=es.filter(e=>e.calendarEligible);
+    if(!included.length){exportStatus('No events with published time zones to download.');return;}
+    let url;
+    try{
+      const blob=new Blob([ics(included)],{type:'text/calendar;charset=utf-8'}),a=document.createElement('a');
+      url=URL.createObjectURL(blob);a.href=url;a.download='systems-events.ics';a.click();
+      exportStatus(`Download started for ${included.length} event${included.length===1?'':'s'}.${es.length>included.length?' '+(es.length-included.length)+' excluded because their time zone is not published.':''}`);
+    }catch{exportStatus('The download could not start. Try again, or use a calendar subscription below.');}
+    finally{if(url)setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  }
   function updateFeed(){const url=new URL(dataBase+'feeds/'+$('#feed').value+'.ics',location.href).href;$('#feed-url').textContent=url;$('#feed-url').href=url;$('#webcal-feed').href=url.replace(/^https?:/,'webcal:');$('#google-feed').href='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(url.replace(/^https?:/,'webcal:'));$('#copy-status').textContent='';}
   async function load(){
     try{
