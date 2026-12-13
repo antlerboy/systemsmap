@@ -132,9 +132,9 @@ BEGIN:VEVENT
 SUMMARY:Fire and Ice: The Conception\, Birth and Infancy of Cybernetics.
 DTSTART:20260924T120000Z
 DTEND:20260924T140000Z
-DTSTAMP:20261212T195049Z
+DTSTAMP:20261213T191524Z
 UID:79561815b13dfb8aa2a33fdb@systemsmap.antlerboy.com
-SEQUENCE:130
+SEQUENCE:131
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:Digital Futures\, University of Manchester\nThe opening semina
  r in the nine-part 'Meat the Machine' series on the history of cybernetics
@@ -143,7 +143,7 @@ DESCRIPTION:Digital Futures\, University of Manchester\nThe opening semina
  ess: General public welcome\; registration required\nhttps://events.manche
  ster.ac.uk/event/event:r2y-ms8q8jbe-n4ev9n/fire-and-ice-the-conception-bir
  th-and-infancy-of-cybernetics
-LAST-MODIFIED:20261212T195049Z
+LAST-MODIFIED:20261213T191524Z
 LOCATION:University of Manchester\, Manchester\, United Kingdom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -154,9 +154,9 @@ BEGIN:VEVENT
 SUMMARY:Designing AI's Boundaries: Respecting Human Agency
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260930
-DTSTAMP:20261212T195049Z
+DTSTAMP:20261213T191524Z
 UID:53fe868f7f0be1ba79b3dafe@systemsmap.antlerboy.com
-SEQUENCE:121
+SEQUENCE:122
 CATEGORIES:Complexity,Cybernetics,Systemic design
 DESCRIPTION:World Design Cities Conference / SUES and Tongji University\nD
  ialogue event chaired by Michael Lissack\, with remote participation descr
@@ -165,7 +165,7 @@ DESCRIPTION:World Design Cities Conference / SUES and Tongji University\nD
  age requirements: Not specified\nInterpretation: Not specified\nAccess: Se
  e organiser\nhttps://alwaysquestion.ai/\nDate-only listing\; check the org
  aniser for session times.
-LAST-MODIFIED:20261212T195049Z
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Shanghai\, China
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -302,9 +302,9 @@ BEGIN:VEVENT
 SUMMARY:Ashby\, Fuzzy\, and Me
 DTSTART:20261015T160000Z
 DTEND:20261015T180000Z
-DTSTAMP:20261212T195049Z
+DTSTAMP:20261213T191524Z
 UID:e86c94bf15bd90e1ab47f5ac@systemsmap.antlerboy.com
-SEQUENCE:72
+SEQUENCE:73
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:The Cybernetics Society (CybSoc)\nDr Steve Morlidge examines w
  hy matching regulatory variety is necessary but insufficient\, considering
@@ -314,7 +314,7 @@ DESCRIPTION:The Cybernetics Society (CybSoc)\nDr Steve Morlidge examines w
  m.us/meeting/register/P2vyZNSyQ4KAsPhCcICcbg\nDate\, time\, speaker\, and 
  Zoom registration checked against the organiser's event page on 15 October
   2026.
-LAST-MODIFIED:20261212T195049Z
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Online via Zoom
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -432,9 +432,9 @@ SUMMARY:Bernhard Sterchi - Complexity Theory and Neo-Kantian Theory of Sci
  ence
 DTSTART:20261020T160000Z
 DTEND:20261020T180000Z
-DTSTAMP:20261212T195049Z
+DTSTAMP:20261213T191524Z
 UID:713d6c13ee642d282c8f0e07@systemsmap.antlerboy.com
-SEQUENCE:65
+SEQUENCE:66
 CATEGORIES:Complexity,Cybernetics,Systems thinking
 DESCRIPTION:The Complexity Lounge\nAn online talk comparing complexity the
  ory with Neo-Kantian approaches to scientific explanation\, followed by di
@@ -444,7 +444,7 @@ DESCRIPTION:The Complexity Lounge\nAn online talk comparing complexity the
  event\nhttps://www.meetup.com/complexitylounge/events/316861213/\nOrganise
  r JSON-LD checked 18 October 2026: 12:00-14:00 -04:00\, equivalent to 17:0
  0-19:00 Europe/London.
-LAST-MODIFIED:20261212T195049Z
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -521,9 +521,9 @@ BEGIN:VEVENT
 SUMMARY:Beer's Pedagogy: Lessons from the Concordia University Lectures
 DTSTART:20261104T170000Z
 DTEND:20261104T183000Z
-DTSTAMP:20261212T195049Z
+DTSTAMP:20261213T191524Z
 UID:d712cf5af68cb1fe2529b149@systemsmap.antlerboy.com
-SEQUENCE:42
+SEQUENCE:43
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:Metaphorum\nMarc-André Pigeon examines Stafford Beer's teachi
  ng through recordings of his Concordia University lectures. This webinar w
@@ -534,7 +534,7 @@ DESCRIPTION:Metaphorum\nMarc-André Pigeon examines Stafford Beer's teachi
  ober-December 2026 newsletter confirms the speaker\, title and 4 November 
  date. The submitted organiser announcement supplies 17:00-18:30 GMT on Zoo
  m. Retained as a past event\; no new date inferred.
-LAST-MODIFIED:20261212T195049Z
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Online (Zoom)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -632,9 +632,9 @@ BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - November 2026
 DTSTART:20261116T183000Z
 DTEND:20261116T210000Z
-DTSTAMP:20261212T195049Z
+DTSTAMP:20261213T191524Z
 UID:76da874472c5593ae9184169@systemsmap.antlerboy.com
-SEQUENCE:37
+SEQUENCE:38
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  ion for systems practitioners and others. See the organiser’s page for c
@@ -643,7 +643,7 @@ DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  tps://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november
  -2026\nManually checked against the SCiO event page on 30 October 2026. Ch
  eck the organiser for later changes.
-LAST-MODIFIED:20261212T195049Z
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1006,8 +1006,9 @@ DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
  y-meeting-december-2026-live-woerden-and-dutch\nSource could not be fully 
- rechecked.\nThis event could not be rechecked on the latest collection. Co
- nfirm with the organiser.
+ rechecked.\nNo longer found in the latest source listing\; confirmation ne
+ eded.\nThis event could not be rechecked on the latest collection. Confirm
+  with the organiser.
 LAST-MODIFIED:20261130T154605Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -1036,16 +1037,15 @@ BEGIN:VEVENT
 SUMMARY:SCiO Finland Systemic Pre-Christmas Party
 DTSTART:20261217T170000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:8c5a0678d2616af11cb9a70d@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Finland\n\nLanguage: English\, Finnish\nLanguage requirem
  ents: Not specified\nInterpretation: Not specified\nAccess: All welcome\nh
  ttps://www.systemspractice.org/events/scio-finland-systemic-pre-christmas-
- party\nSource could not be fully rechecked.\nThis event could not be reche
- cked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261129T133357Z
+ party
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Espoo\, Finland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1056,17 +1056,15 @@ BEGIN:VEVENT
 SUMMARY:Deep Dive Intervisie: Critical Systems Heuristics
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:a48deb0769c42fcaa1cbdc3b@systemsmap.antlerboy.com
-SEQUENCE:14
+SEQUENCE:15
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-0\nSource could not be fully recheck
- ed.\nThis event could not be rechecked on the latest collection. Confirm w
- ith the organiser.
-LAST-MODIFIED:20261129T133357Z
+ ntervisie-critical-systems-heuristics-0
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Mechelen\, Belgium
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1078,17 +1076,15 @@ SUMMARY:Systemowy krajobraz praktyk – co nas łączy\, co nas różni? -
   Część 2
 DTSTART:20261217T170000Z
 DTEND:20261217T183000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:50855fe91479f70cfed64456@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Polska\n\nGeographic focus: Poland\nLanguage: Polish\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  All welcome\nhttps://www.systemspractice.org/events/systemowy-krajobraz-pr
- aktyk-co-nas-laczy-co-nas-rozni-czesc-2\nSource could not be fully recheck
- ed.\nThis event could not be rechecked on the latest collection. Confirm w
- ith the organiser.
-LAST-MODIFIED:20261129T133357Z
+ aktyk-co-nas-laczy-co-nas-rozni-czesc-2
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1099,17 +1095,15 @@ BEGIN:VEVENT
 SUMMARY:Kybernetik-Stammtisch - Jahresabschluss - offene Beiträge
 DTSTART:20261217T180000Z
 DTEND:20261217T193000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:1a0badea163b9e590bf3ffa3@systemsmap.antlerboy.com
-SEQUENCE:11
+SEQUENCE:12
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO DACH\n\nGeographic focus: Germany\, Austria\, Switzerland
  \, DACH\nLanguage: German\nLanguage requirements: Not specified\nInterpret
  ation: Not specified\nAccess: Members only + Guests\nhttps://www.systemspr
  actice.org/events/kybernetik-stammtisch-jahresabschluss-offene-beitrage-1
- \nSource could not be fully rechecked.\nThis event could not be rechecked 
- on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261129T133357Z
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1143,17 +1137,15 @@ BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting January 2027 (live WOERDEN and in Dutch)
 DTSTART:20270115T113000Z
 DTEND:20270115T150000Z
-DTSTAMP:20261130T154605Z
+DTSTAMP:20261213T191524Z
 UID:c9d599a823c77845d2ab14c9@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-january-2027-live-woerden-and-dutch\nSource could not be fully r
- echecked.\nThis event could not be rechecked on the latest collection. Con
- firm with the organiser.
-LAST-MODIFIED:20261130T154605Z
+ y-meeting-january-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1164,16 +1156,14 @@ BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - January 2027
 DTSTART:20270118T183000Z
 DTEND:20270118T210000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:3ba4b6e7432a5cc34e37d1d4@systemsmap.antlerboy.com
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO UK\n\nLanguage: English\nLanguage requirements: Not speci
  fied\nInterpretation: Not specified\nAccess: All welcome\nhttps://www.syst
- emspractice.org/events/scio-uk-virtual-open-meeting-january-2027\nSource c
- ould not be fully rechecked.\nThis event could not be rechecked on the lat
- est collection. Confirm with the organiser.
-LAST-MODIFIED:20261129T133357Z
+ emspractice.org/events/scio-uk-virtual-open-meeting-january-2027
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1201,17 +1191,15 @@ BEGIN:VEVENT
 SUMMARY:Deep Dive Intervisie: Critical Systems Heuristics
 DTSTART:20270121T170000Z
 DTEND:20270121T190000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:6d4ee2410e6cd5ea0561b8c7@systemsmap.antlerboy.com
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-1\nSource could not be fully recheck
- ed.\nThis event could not be rechecked on the latest collection. Confirm w
- ith the organiser.
-LAST-MODIFIED:20261129T133357Z
+ ntervisie-critical-systems-heuristics-1
+LAST-MODIFIED:20261213T191524Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1273,17 +1261,15 @@ BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting February 2027 (live WOERDEN and in Dutch)
 DTSTART:20270212T113000Z
 DTEND:20270212T150000Z
-DTSTAMP:20261130T154605Z
+DTSTAMP:20261213T191524Z
 UID:d0a74be484dd11a42d162b7d@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-february-2027-live-woerden-and-dutch\nSource could not be fully 
- rechecked.\nThis event could not be rechecked on the latest collection. Co
- nfirm with the organiser.
-LAST-MODIFIED:20261130T154605Z
+ y-meeting-february-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1311,17 +1297,15 @@ BEGIN:VEVENT
 SUMMARY:Deep Dive Intervisie: Critical Systems Heuristics
 DTSTART:20270218T170000Z
 DTEND:20270218T190000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:b4274dd5f114f839848e70ee@systemsmap.antlerboy.com
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-3\nSource could not be fully recheck
- ed.\nThis event could not be rechecked on the latest collection. Confirm w
- ith the organiser.
-LAST-MODIFIED:20261129T133357Z
+ ntervisie-critical-systems-heuristics-3
+LAST-MODIFIED:20261213T191524Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1332,17 +1316,15 @@ BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting March 2027 (live WOERDEN and in Dutch)
 DTSTART:20270312T113000Z
 DTEND:20270312T150000Z
-DTSTAMP:20261130T154605Z
+DTSTAMP:20261213T191524Z
 UID:886fa62901e8054f940d697e@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-march-2027-live-woerden-and-dutch\nSource could not be fully rec
- hecked.\nThis event could not be rechecked on the latest collection. Confi
- rm with the organiser.
-LAST-MODIFIED:20261130T154605Z
+ y-meeting-march-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1395,17 +1377,15 @@ BEGIN:VEVENT
 SUMMARY:Deep Dive Intervisie: Critical Systems Heuristics
 DTSTART:20270318T170000Z
 DTEND:20270318T190000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:71bffb597c7ac4b49224cacf@systemsmap.antlerboy.com
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-4\nSource could not be fully recheck
- ed.\nThis event could not be rechecked on the latest collection. Confirm w
- ith the organiser.
-LAST-MODIFIED:20261129T133357Z
+ ntervisie-critical-systems-heuristics-4
+LAST-MODIFIED:20261213T191524Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1416,17 +1396,15 @@ BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting April 2027 (live WOERDEN and in Dutch)
 DTSTART:20270409T103000Z
 DTEND:20270409T140000Z
-DTSTAMP:20261130T154605Z
+DTSTAMP:20261213T191524Z
 UID:67dd75e0a573c173326b4a28@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-april-2027-live-woerden-and-dutch\nSource could not be fully rec
- hecked.\nThis event could not be rechecked on the latest collection. Confi
- rm with the organiser.
-LAST-MODIFIED:20261130T154605Z
+ y-meeting-april-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1454,17 +1432,15 @@ BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting May 2027 (live WOERDEN and in Dutch)
 DTSTART:20270507T103000Z
 DTEND:20270507T140000Z
-DTSTAMP:20261130T154605Z
+DTSTAMP:20261213T191524Z
 UID:38515c02708825b0561fcd24@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-may-2027-live-woerden-and-dutch\nSource could not be fully reche
- cked.\nThis event could not be rechecked on the latest collection. Confirm
-  with the organiser.
-LAST-MODIFIED:20261130T154605Z
+ y-meeting-may-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1492,17 +1468,15 @@ BEGIN:VEVENT
 SUMMARY:Deep Dive Intervisie: Critical Systems Heuristics
 DTSTART:20270520T160000Z
 DTEND:20270520T180000Z
-DTSTAMP:20261129T133357Z
+DTSTAMP:20261213T191524Z
 UID:a625dfec133b92f5abdc8e12@systemsmap.antlerboy.com
-SEQUENCE:13
+SEQUENCE:14
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-5\nSource could not be fully recheck
- ed.\nThis event could not be rechecked on the latest collection. Confirm w
- ith the organiser.
-LAST-MODIFIED:20261129T133357Z
+ ntervisie-critical-systems-heuristics-5
+LAST-MODIFIED:20261213T191524Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1513,17 +1487,15 @@ BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting June 2027 (live WOERDEN and in Dutch)
 DTSTART:20270604T103000Z
 DTEND:20270604T140000Z
-DTSTAMP:20261130T154605Z
+DTSTAMP:20261213T191524Z
 UID:6ddacc9697abac76c3a56325@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-june-2027-live-woerden-and-dutch\nSource could not be fully rech
- ecked.\nThis event could not be rechecked on the latest collection. Confir
- m with the organiser.
-LAST-MODIFIED:20261130T154605Z
+ y-meeting-june-2027-live-woerden-and-dutch
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1534,9 +1506,9 @@ BEGIN:VEVENT
 SUMMARY:WOSC Congress: Addressing Planetary Challenges
 DTSTART:20270616T070000Z
 DTEND:20270618T140000Z
-DTSTAMP:20261212T195049Z
+DTSTAMP:20261213T191524Z
 UID:99998e0fda728e162d4a9f6c@systemsmap.antlerboy.com
-SEQUENCE:121
+SEQUENCE:122
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:World Organisation of Systems and Cybernetics (WOSC)\n\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
@@ -1544,7 +1516,7 @@ DESCRIPTION:World Organisation of Systems and Cybernetics (WOSC)\n\nLangua
  wosc-congress-2026-addressing-planetary-challenges\nThe page title and URL
   retain 2026\, but its current Time & Location explicitly gives 16-18 June
   2027. Confirm this discrepancy with WOSC before booking.
-LAST-MODIFIED:20261212T195049Z
+LAST-MODIFIED:20261213T191524Z
 LOCATION:Ekonomsko-poslovna fakulteta UM\, Razlagova ulica 20\, Maribor\, 
  Slovenia
 STATUS:CONFIRMED
