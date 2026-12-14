@@ -8,9 +8,9 @@ X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
 SUMMARY:ISSS Annual General Meeting
 DTSTART:20260918T200000Z
-DTSTAMP:20261213T191524Z
+DTSTAMP:20261214T211220Z
 UID:a1f3b2af02e11db18a32b82e@systemsmap.antlerboy.com
-SEQUENCE:121
+SEQUENCE:122
 CATEGORIES:Systems thinking
 DESCRIPTION:International Society for the Systems Sciences (ISSS)\nPublish
  ed on the official ISSS events page. Check registration and participation 
@@ -18,7 +18,7 @@ DESCRIPTION:International Society for the Systems Sciences (ISSS)\nPublish
  ot specified\nInterpretation: Not specified\nAccess: Registration required
  \; ISSS membership rules apply\nhttps://wiki.lab.isss.org/events\nEnd time
   not published.
-LAST-MODIFIED:20261213T191524Z
+LAST-MODIFIED:20261214T211220Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

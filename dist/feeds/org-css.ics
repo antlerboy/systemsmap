@@ -152,6 +152,25 @@ TRANSP:TRANSPARENT
 URL:https://cssociety.org/event/8d8fa1dd-bb50-40f5-b856-0624fc61c8fc/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Summer School on Complex Systems (31 May - 4 June 2027): "From the
+  individual behaviour to collective dynamics\, from particles to agents"
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270605
+DTSTAMP:20261214T211220Z
+UID:8a4c0c3db7bf53b5bcd282ec@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complex Systems Society\n\nLanguage: Not specified\nLanguage r
+ equirements: Not specified\nInterpretation: Not specified\nAccess: See org
+ aniser\nhttps://cssociety.org/event/2443de27-30ce-40b5-829c-007439a06699/
+ \nDate-only listing\; check the organiser for session times.
+LAST-MODIFIED:20261214T211220Z
+LOCATION:France\, Peyresq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://cssociety.org/event/2443de27-30ce-40b5-829c-007439a06699/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Latin American Conference on Complex Networks (LANET 2027)
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270731

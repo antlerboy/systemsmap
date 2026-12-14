@@ -1232,6 +1232,30 @@ URL:https://csh.ac.at/events/collective-action-against-science-funding-cut
  s-in-the-us/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:WEdnesday TALK – with Elisa Omodei (Central European University)
+DTSTART:20270113T140000Z
+DTEND:20270113T150000Z
+DTSTAMP:20261214T211220Z
+UID:b3fcb0a14c33a0a8fba5766b@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nWhat platforms don't show: Linking sur
+ veys and donated digital traces to study political polarization and misinf
+ ormation online Research on online engagement has mostly relied on visible
+  traces available through platform APIs. It has neglected invisible traces
+  and the characteristics of the people behind them. I will present two stu
+ dies that address these gaps. Both link survey responses with digi\nLangua
+ ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
+ ot specified\nAccess: See organiser\nhttps://csh.ac.at/events/wednesday-ta
+ lk-with-elisa-omodei/
+LAST-MODIFIED:20261214T211220Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/wednesday-talk-with-elisa-omodei/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:DIS Lecture : Sociological theory and the problem of subjectivity 
  in computational social science
 DTSTART:20270114T100000Z
