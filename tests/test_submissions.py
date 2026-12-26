@@ -1,5 +1,6 @@
 import sys,json,unittest,tempfile
 from pathlib import Path
+from datetime import datetime, timezone
 from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import collect,extract_submission,accept_submission
@@ -7,6 +8,16 @@ from bs4 import BeautifulSoup
 from icalendar import Calendar
 SOURCE={'id':'scio','name':'SCiO','topics':['systems']}
 class SubmissionTests(unittest.TestCase):
+    def setUp(self):
+        # Historical fixtures must not expire as the production window advances.
+        for name, value in (
+            ('WINDOW_START', datetime(2026, 1, 1, tzinfo=timezone.utc)),
+            ('WINDOW_END', datetime(2027, 1, 1, tzinfo=timezone.utc)),
+        ):
+            p = patch.object(collect, name, value)
+            p.start()
+            self.addCleanup(p.stop)
+
     def test_polish_online_focus_keeps_access_and_no_venue(self):
         e=collect.normalise(dict(title='Polish systems meeting',start='2026-09-15T18:00:00+02:00',location='Online',country='Poland',language='Polish',access='All welcome'),SOURCE,'https://example.org/event')
         self.assertEqual(e['audienceCountries'],['Poland']);self.assertEqual(e['country'],'');self.assertIsNone(e['latitude']);self.assertEqual(e['language'],'Polish');self.assertEqual(e['access'],'All welcome')
