@@ -6,426 +6,12 @@ X-WR-CALNAME:Complexity
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:IAS + CSH Connection Workshop
-DTSTART:20260914T090000Z
-DTEND:20260916T170000Z
-DTSTAMP:20260909T085810Z
-UID:b17a1c7d3facba5840dc0ce2@systemsmap.antlerboy.com
-SEQUENCE:3
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nThe IAS-CSH Connection Workshop will b
- ring together around 20 researchers from the Institute for Analytical Soci
- ology\, Linköping University\, Sweden\, and the Complexity Science Hub fo
- r an intensive 2.5-day exchange. The workshop will create a focused settin
- g for presenting ongoing work\, identifying shared questions\, and develop
- ing concrete ideas for future collaboration. We will discuss the many po\n
- Language: Not specified\nLanguage requirements: Not specified\nInterpretat
- ion: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/ias-cs
- h-connection-workshop/\nNo longer found in the latest source listing\; con
- firmation needed.\nThis event could not be rechecked on the latest collect
- ion. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:CSH Salon
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/ias-csh-connection-workshop/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Formation Gestion de données de phenotypage
-DTSTART:20260915T060000Z
-DTEND:20260915T140000Z
-DTSTAMP:20260909T085810Z
-UID:eb2d0279e9c15b722b8806c3@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nL’inf
- rastructure nationale de recherche Phenome-Emphasis met à disposition son
-  expertise et propose une formation d’une journée dédiée au partage\,
-  à la structuration et à la réutilisation des données de phénotypage 
- des plantes. Pourquoi cette formation ? Les industriels du végétal\, de 
- l’agro-technologie et de la recherche expriment un besoin croissant de f
- iabiliser\, valoriser et sécuriser leurs fl\nLanguage: Not specified\nLan
- guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
- See organiser\nhttps://iscpif.fr/evenements/formation-gestion-de-donnees-d
- e-phenotypage/\nNo longer found in the latest source listing\; confirmatio
- n needed.\nSource could not be fully rechecked.\nThis event could not be r
- echecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://iscpif.fr/evenements/formation-gestion-de-donnees-de-phenotypa
- ge/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Implementing the Self-Managing Enterprise with Agentic AI
-DTSTART:20260915T150000Z
-DTEND:20260915T160000Z
-DTSTAMP:20260910T090026Z
-UID:3d26efdeef08948099e11d13@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nTuesday\, September 15 at 11 am New Y
- ork | 4 pm London | 11 pm Beijing This session builds on the June 2026 web
- inar “Agentic AI and the Self-Managing Enterprise” which showed how we
-  – and AI agents – make decisions through policies that try to close a
-  gap between a current state of the system and a target for that state. Ov
- erview This webinar goes on to explain the mechanisms by which collaborati
- on\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
- etation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org/
- event/implementing-the-self-managing-enterprise-with-agentic-ai/\nNo longe
- r found in the latest source listing\; confirmation needed.\nSource could 
- not be fully rechecked.\nThis event could not be rechecked on the latest c
- ollection. Confirm with the organiser.
-LAST-MODIFIED:20260910T090026Z
-LOCATION:https://us02web.zoom.us/j/87049920798
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/implementing-the-self-managing-enterp
- rise-with-agentic-ai/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Control Theory for Causal Discovery
-DTSTART:20260915T123000Z
-DTEND:20260915T130000Z
-DTSTAMP:20260912T084157Z
-UID:bca188d816e919ebfe60b3f2@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nCausal discovery from observational da
- ta remains a challenge in the study of the physics of complex systems\, wh
- ere causal relationships must be inferred without controlled interventions
-  or prior knowledge of the underlying mechanisms. A major obstacle is the 
- presence of hidden common causes\, which can induce statistical dependenci
- es between variables and thereby confound causal claims.Here\, we dis\nLan
- guage: Not specified\nLanguage requirements: Not specified\nInterpretation
- : Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/control-t
- heory-for-causal-discovery/\nNo longer found in the latest source listing
- \; confirmation needed.\nThis event could not be rechecked on the latest c
- ollection. Confirm with the organiser.
-LAST-MODIFIED:20260912T084157Z
-LOCATION:Library Metternichgasse 8\, 1030 Vienna
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/control-theory-for-causal-discovery/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Conseil d'Administration de l AFSCET
-DTSTART:20260916T050000Z
-DTEND:20260916T140000Z
-DTSTAMP:20260909T085810Z
-UID:62db5db07e0233109879489b@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nConseil
-  d’administration de l AFSCET Discussion des futures orientations de l a
- ssociation\nLanguage: Not specified\nLanguage requirements: Not specified
- \nInterpretation: Not specified\nAccess: See organiser\nhttps://iscpif.fr/
- evenements/conseil-dadministration-de-l-afscet/\nNo longer found in the la
- test source listing\; confirmation needed.\nSource could not be fully rech
- ecked.\nThis event could not be rechecked on the latest collection. Confir
- m with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://iscpif.fr/evenements/conseil-dadministration-de-l-afscet/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WEdnesday SALON – AI and the End of Work (Again)
-DTSTART:20260916T180000Z
-DTEND:20260916T200000Z
-DTSTAMP:20260909T085810Z
-UID:95ae062dbc349d5afed89226@systemsmap.antlerboy.com
-SEQUENCE:3
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nFrom the dawn of mechanization to the 
- rise of AI\, machines have taken over task after human task – transformi
- ng work\, making us richer\, and testing our ability to adapt. Is this tim
- e different? For as long as we have built machines\, we have built them to
-  take over human work. Work did not end. It was transformed: what we do\, 
- how it is organized\, and where it happens. Collectively\, this made us ri
- c\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpre
- tation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/wed
- nesday-salon-with-ljubica-nedelkoska/\nNo longer found in the latest sourc
- e listing\; confirmation needed.\nThis event could not be rechecked on the
-  latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:CSH Salon
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/wednesday-salon-with-ljubica-nedelkoska/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Journée de rentrée
-DTSTART:20260918T060000Z
-DTEND:20260918T140000Z
-DTSTAMP:20260909T085810Z
-UID:93403190c4cbaf025caf7d7e@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nLa jour
- née de rentrée est l’occasion pour l’ensemble des membres du laborat
- oire de présenter leurs travaux de recherche et de renforcer la dynamique
-  scientifique collective. Il y aura notamment la présentation des nouveau
- x membres du laboratoire\, des collaborations scientifiques et des nouveau
- x séminaires. La journée s’achève par une conférence d’un.e invit
- é.e extérieur. https://sphere.cnrs.fr\nLanguage: Not specified\nLanguage
-  requirements: Not specified\nInterpretation: Not specified\nAccess: See o
- rganiser\nhttps://iscpif.fr/evenements/journee-de-rentree/\nNo longer foun
- d in the latest source listing\; confirmation needed.\nSource could not be
-  fully rechecked.\nThis event could not be rechecked on the latest collect
- ion. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://iscpif.fr/evenements/journee-de-rentree/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DIS master class : Non-additive Entropies
-DTSTART;VALUE=DATE:20260921
-DTEND;VALUE=DATE:20260922
-DTSTAMP:20260909T085810Z
-UID:09e84a88633cc0ce8b94238e@systemsmap.antlerboy.com
-SEQUENCE:3
-CATEGORIES:Complexity
-DESCRIPTION:Digital Innovation School\nStatistical Mechanics for Complex S
- ystems Boltzmann-Gibbs (BG) statistical mechanics constitutes\, together w
- ith Newtonian mechanics\, Einstein relativity (special and general)\, quan
- tum mechanics\, and Maxwell electromagnetism\, a pillar of contemporary th
- eoretical physics. It is grounded on the Boltzmann-Gibbs-von Neumann-Shann
- on entropic functional S_BG\, which is additive. This magnificent theory p
- r\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpre
- tation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/dis
- -master-class-nonadditive-entropies/\nDate-only listing\; check the organi
- ser for session times.\nNo longer found in the latest source listing\; con
- firmation needed.\nThis event could not be rechecked on the latest collect
- ion. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
- \, 1030 Vienna
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/dis-master-class-nonadditive-entropies/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SysPrac26 – The Systems Thinking Practitioners Conference
-DTSTART:20260921T060000Z
-DTEND:20260922T150000Z
-DTSTAMP:20261201T225117Z
-UID:4d6727709c3d174e0fafefbd@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Systems thinking,Cybernetics,Complexity
-DESCRIPTION:SCiO\nSysPrac26 – The Systems Thinking Practitioner Conferen
- ce will take place on 21st & 22nd September 2026 in Cranfield As the chall
- enges facing organisations\, communities and society become increasingly i
- nterconnected and complex\, […]\nLanguage: Not specified\nLanguage requi
- rements: Not specified\nInterpretation: Not specified\nAccess: See organis
- er\nhttps://ifsr.org/event/sysprac26-the-systems-thinking-practitioners-co
- nference/
-LAST-MODIFIED:20261201T225117Z
-LOCATION:Location not published
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://ifsr.org/event/sysprac26-the-systems-thinking-practitioners-co
- nference/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PostDoc Appreciation Week Austria (PAW) – Data Visualization Cra
- sh Course
-DTSTART:20260921T140000Z
-DTEND:20260921T163000Z
-DTSTAMP:20260909T085810Z
-UID:016075e54cdd3fb89fb95e0c@systemsmap.antlerboy.com
-SEQUENCE:3
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nThis Crash Course on Data Visualizatio
- n offers Postdocs the opportunity to learn about communication and visuali
- zation strategies for data-driven scientific findings\, and to get creativ
- e and explore different ways of visualizing data. Examples of data visuali
- zations from CSH can be viewed here: https://csh.ac.at/visuals/ This cours
- e is led by data visualization expert Liuhuaying Yang\, recipient of\nLang
- uage: Not specified\nLanguage requirements: Not specified\nInterpretation:
-  Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/postdoc-ap
- preciation-week-austria-paw-data-visualization-crash-course/\nNo longer fo
- und in the latest source listing\; confirmation needed.\nThis event could 
- not be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:CSH Salon
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/postdoc-appreciation-week-austria-paw-data-vi
- sualization-crash-course/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Two Routes to Silicon Sampling
-DTSTART:20260923T150000Z
-DTEND:20260923T160000Z
-DTSTAMP:20260915T092934Z
-UID:ae50d44021739e27d1ec20b6@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nLarge language models are increasingly
-  used as substitutes for human participants. I distinguish two routes to s
- uch silicon samples: foundation models fine-tuned on behavioral data\, and
-  off-the-shelf models steered by persona prompts. On the first route\, I d
- iscuss Centaur\, a language model fine-tuned on human choices from many be
- havioral experiments\, which predicts decisions better than establishe\nLa
- nguage: Not specified\nLanguage requirements: Not specified\nInterpretatio
- n: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/two-rout
- es-to-silicon-sampling/\nNo longer found in the latest source listing\; co
- nfirmation needed.\nThis event could not be rechecked on the latest collec
- tion. Confirm with the organiser.
-LAST-MODIFIED:20260915T092934Z
-LOCATION:CSH Salon
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/two-routes-to-silicon-sampling/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TwinFarms : comité de suivi à 18 mois
-DTSTART:20260924T060000Z
-DTEND:20260924T150000Z
-DTSTAMP:20260909T085810Z
-UID:4ea7881787bfa0b2c8810aab@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nTwinFar
- ms : déployer des jumeaux numériques pour favoriser l’innovation agro
- écologique. Projet du PEPR Agroécologie et Numérique\, comité de suivi
-  à 18 mois\nLanguage: Not specified\nLanguage requirements: Not specified
- \nInterpretation: Not specified\nAccess: See organiser\nhttps://iscpif.fr/
- evenements/twinfarms-comite-de-suivi-a-18-mois/\nNo longer found in the la
- test source listing\; confirmation needed.\nSource could not be fully rech
- ecked.\nThis event could not be rechecked on the latest collection. Confir
- m with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://iscpif.fr/evenements/twinfarms-comite-de-suivi-a-18-mois/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Réunion plénière finale du projet système complexe BEECOME2
-DTSTART:20260924T063000Z
-DTEND:20260924T143000Z
-DTSTAMP:20260909T085810Z
-UID:468e7de53a14c5ab0ca80ccf@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRestitu
- tion des résultats du projet BEECOME2 sur la modélisation des trajectoir
- es de transition\nLanguage: Not specified\nLanguage requirements: Not spec
- ified\nInterpretation: Not specified\nAccess: See organiser\nhttps://iscpi
- f.fr/evenements/reunion-pleniere-finale-du-projet-systeme-complexe-beecome
- 2/\nNo longer found in the latest source listing\; confirmation needed.\nS
- ource could not be fully rechecked.\nThis event could not be rechecked on 
- the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://iscpif.fr/evenements/reunion-pleniere-finale-du-projet-systeme
- -complexe-beecome2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Systems Thinking in K-12 Education: Experiences from South Korea\,
-  Taiwan\, and Türkiye (Asia–Pacific)
-DTSTART:20260924T040000Z
-DTEND:20260924T050000Z
-DTSTAMP:20260914T095825Z
-UID:0eda91c0791479dd9570878c@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nDear Colleagues\, We are excited to i
- nvite you to our free webinars\, Systems Thinking in K-12 Education: Exper
- iences from South Korea\, Taiwan\, and Türkiye\, on Thursday\, September 
- 24\, at 1:00 p.m. New York (EDT) and Friday\, September 25\, at 1:00 p.m. 
- South Korea. The Pre-College Special Interest Group invites you to a speci
- alized webinar exploring how systems thinking (ST) and system dynamics (SD
- ) c\nLanguage: Not specified\nLanguage requirements: Not specified\nInterp
- retation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org
- /event/systems-thinking-in-k-12-education-experiences-from-south-korea-tai
- wan-and-turkiye-asia-pacific/\nNo longer found in the latest source listin
- g\; confirmation needed.\nSource could not be fully rechecked.\nThis event
-  could not be rechecked on the latest collection. Confirm with the organis
- er.
-LAST-MODIFIED:20260914T095825Z
-LOCATION:https://systemdynamics.org/event/systems-thinking-in-k-12-educati
- on-experiences-from-south-korea-taiwan-and-turkiye-asia-pacific/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/systems-thinking-in-k-12-education-ex
- periences-from-south-korea-taiwan-and-turkiye-asia-pacific/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Systems Thinking in K-12 Education: Experiences from South Korea\,
-  Taiwan\, and Türkiye (Africa\, Americas & Europe)
-DTSTART:20260924T170000Z
-DTEND:20260924T180000Z
-DTSTAMP:20260914T095825Z
-UID:a1368fde28cae177ecddcd31@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nDear Colleagues\, We are excited to i
- nvite you to our free webinars\, Systems Thinking in K-12 Education: Exper
- iences from South Korea\, Taiwan\, and Türkiye\, on Thursday\, September 
- 24\, at 1:00 p.m. New York (EDT) and Friday\, September 25\, at 1:00 p.m. 
- South Korea. The Pre-College Special Interest Group invites you to a speci
- alized webinar exploring how systems thinking (ST) and system dynamics (SD
- ) c\nLanguage: Not specified\nLanguage requirements: Not specified\nInterp
- retation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org
- /event/systems-thinking-in-k-12-education-experiences-from-south-korea-tai
- wan-and-turkiye-africa-americas-europe/\nNo longer found in the latest sou
- rce listing\; confirmation needed.\nSource could not be fully rechecked.\n
- This event could not be rechecked on the latest collection. Confirm with t
- he organiser.
-LAST-MODIFIED:20260914T095825Z
-LOCATION:https://systemdynamics.org/event/systems-thinking-in-k-12-educati
- on-experiences-from-south-korea-taiwan-and-turkiye-africa-americas-europe/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/systems-thinking-in-k-12-education-ex
- periences-from-south-korea-taiwan-and-turkiye-africa-americas-europe/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Systems Thinking in K-12 Education: Experiences from South Korea\,
-  Taiwan\, and Türkiye (Asia–Pacific)
-DTSTART:20260925T040000Z
-DTEND:20260925T050000Z
-DTSTAMP:20260925T071905Z
-UID:51fb976b6340e13ab82eba5a@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nDear Colleagues\, We are excited to i
- nvite you to our free webinars\, Systems Thinking in K-12 Education: Exper
- iences from South Korea\, Taiwan\, and Türkiye\, on Thursday\, September 
- 24\, at 1:00 p.m. New York (EDT) and Friday\, September 25\, at 1:00 p.m. 
- South Korea. The Pre-College Special Interest Group invites you to a speci
- alized webinar exploring how systems thinking (ST) and system dynamics (SD
- ) c\nLanguage: Not specified\nLanguage requirements: Not specified\nInterp
- retation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org
- /event/systems-thinking-in-k-12-education-experiences-from-south-korea-tai
- wan-and-turkiye-asia-pacific/\nNo longer found in the latest source listin
- g\; confirmation needed.\nSource could not be fully rechecked.\nThis event
-  could not be rechecked on the latest collection. Confirm with the organis
- er.
-LAST-MODIFIED:20260925T071905Z
-LOCATION:https://systemdynamics.org/event/systems-thinking-in-k-12-educati
- on-experiences-from-south-korea-taiwan-and-turkiye-asia-pacific/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/systems-thinking-in-k-12-education-ex
- periences-from-south-korea-taiwan-and-turkiye-asia-pacific/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Designing AI's Boundaries: Respecting Human Agency
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260930
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:53fe868f7f0be1ba79b3dafe@systemsmap.antlerboy.com
-SEQUENCE:123
+SEQUENCE:124
 CATEGORIES:Complexity,Cybernetics,Systemic design
 DESCRIPTION:World Design Cities Conference / SUES and Tongji University\nD
  ialogue event chaired by Michael Lissack\, with remote participation descr
@@ -434,7 +20,7 @@ DESCRIPTION:World Design Cities Conference / SUES and Tongji University\nD
  age requirements: Not specified\nInterpretation: Not specified\nAccess: Se
  e organiser\nhttps://alwaysquestion.ai/\nDate-only listing\; check the org
  aniser for session times.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Shanghai\, China
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -742,9 +328,9 @@ BEGIN:VEVENT
 SUMMARY:RSD15: Shades of Metadesign: Diversity and coherence in emergence
 DTSTART:20261007T100000Z
 DTEND:20261007T113000Z
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:1aaa464fcb3790f5da9f9360@systemsmap.antlerboy.com
-SEQUENCE:102
+SEQUENCE:103
 CATEGORIES:Complexity,Systemic design,Systems thinking
 DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  ssion in the RSD15 Streaming Knowledge programme. Listed contributors: Mat
@@ -757,7 +343,7 @@ DESCRIPTION:RSD15 / Systemic Design Association\nA separately scheduled se
  QGXyaqccCA\nEarlier programme listing: this session was not shown in the f
  inal organiser session list checked on 2 December 2026. Its earlier time h
  as not been reconfirmed\; no cancellation or replacement is inferred.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1295,9 +881,9 @@ SUMMARY:Bernhard Sterchi - Complexity Theory and Neo-Kantian Theory of Sci
  ence
 DTSTART:20261020T160000Z
 DTEND:20261020T180000Z
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:713d6c13ee642d282c8f0e07@systemsmap.antlerboy.com
-SEQUENCE:67
+SEQUENCE:68
 CATEGORIES:Complexity,Cybernetics,Systems thinking
 DESCRIPTION:The Complexity Lounge\nAn online talk comparing complexity the
  ory with Neo-Kantian approaches to scientific explanation\, followed by di
@@ -1307,7 +893,7 @@ DESCRIPTION:The Complexity Lounge\nAn online talk comparing complexity the
  event\nhttps://www.meetup.com/complexitylounge/events/316861213/\nOrganise
  r JSON-LD checked 18 October 2026: 12:00-14:00 -04:00\, equivalent to 17:0
  0-19:00 Europe/London.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2030,9 +1616,9 @@ BEGIN:VEVENT
 SUMMARY:Pratiche di complessità - Lab con Luca Ferri
 DTSTART:20261117T163000Z
 DTEND:20261117T183000Z
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:216378575b2bb595eb4ff76f@systemsmap.antlerboy.com
-SEQUENCE:49
+SEQUENCE:50
 CATEGORIES:Complexity
 DESCRIPTION:Complexity Institute\, in collaboration with Nested srl Societ
  à Benefit\nSbaglia di più\, sbaglia meglio: l’etica dell’errore nell
@@ -2048,7 +1634,7 @@ DESCRIPTION:Complexity Institute\, in collaboration with Nested srl Societ
  cked 2 November 2026: both display 16:30–18:30 GMT\, equivalent to 17:30
  –19:30 Europe/Rome. Public event visibility does not remove the stated C
  ommunity-membership restriction.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2215,9 +1801,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Change in Practice: Lessons from the Field
 DTSTART:20261123T120000Z
 DTEND:20261123T130000Z
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:52762ac25488d4e00a349ad5@systemsmap.antlerboy.com
-SEQUENCE:45
+SEQUENCE:46
 CATEGORIES:Complexity,System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  en) and Cuauhtémoc León (CEGAM) discuss systems change practice in Indon
@@ -2231,7 +1817,7 @@ DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  ation of the page is restricted by robots.txt\; check with the organiser b
  efore attending. New York time on 23 November is EST (UTC-05:00)\, equival
  ent to 12:00-13:00 UTC.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2867,8 +2453,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
   nous déposerons en mai 2027\nLanguage: Not specified\nLanguage requireme
  nts: Not specified\nInterpretation: Not specified\nAccess: See organiser\n
  https://iscpif.fr/evenements/preparation-projet-erc-synergy/\nSource could
-  not be fully rechecked.\nThis event could not be rechecked on the latest 
- collection. Confirm with the organiser.
+  not be fully rechecked.\nNo longer found in the latest source listing\; c
+ onfirmation needed.\nThis event could not be rechecked on the latest colle
+ ction. Confirm with the organiser.
 LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -2891,7 +2478,9 @@ DESCRIPTION:Complexity Science Hub\nIn elementary catalytic reaction syste
  ic position goes with its impact\, growth\, exit and its partners' reco\nL
  anguage: Not specified\nLanguage requirements: Not specified\nInterpretati
  on: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/hypercy
- clicity-in-production-networks/
+ clicity-in-production-networks/\nNo longer found in the latest source list
+ ing\; confirmation needed.\nThis event could not be rechecked on the lates
+ t collection. Confirm with the organiser.
 LAST-MODIFIED:20261211T210427Z
 LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
  \, 1030 Vienna
@@ -2916,7 +2505,9 @@ DESCRIPTION:Complexity Science Hub\nSince March 2025\, US scientists have
  mmunity\, in particular in terms of organized\, collective action\, has so
   \nLanguage: Not specified\nLanguage requirements: Not specified\nInterpre
  tation: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/col
- lective-action-against-science-funding-cuts-in-the-us/
+ lective-action-against-science-funding-cuts-in-the-us/\nNo longer found in
+  the latest source listing\; confirmation needed.\nThis event could not be
+  rechecked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261211T210427Z
 LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
  \, 1030 Vienna
@@ -2940,9 +2531,10 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nworkflo
  ée écoulée et établir la feuille de retour de l’année suivante\nLan
  guage: Not specified\nLanguage requirements: Not specified\nInterpretation
  : Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/workf
- low4metabolomics-coreteam-days/\nSource could not be fully rechecked.\nThi
- s event could not be rechecked on the latest collection. Confirm with the 
- organiser.
+ low4metabolomics-coreteam-days/\nSource could not be fully rechecked.\nNo 
+ longer found in the latest source listing\; confirmation needed.\nThis eve
+ nt could not be rechecked on the latest collection. Confirm with the organ
+ iser.
 LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -2960,8 +2552,9 @@ CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/formati
- on-a-la-tarification/\nSource could not be fully rechecked.\nThis event co
- uld not be rechecked on the latest collection. Confirm with the organiser.
+ on-a-la-tarification/\nSource could not be fully rechecked.\nNo longer fou
+ nd in the latest source listing\; confirmation needed.\nThis event could n
+ ot be rechecked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -2980,8 +2573,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/get-a-p
  an-methodologies-pour-les-graphes-de-pangenome/\nSource could not be fully
-  rechecked.\nThis event could not be rechecked on the latest collection. C
- onfirm with the organiser.
+  rechecked.\nNo longer found in the latest source listing\; confirmation n
+ eeded.\nThis event could not be rechecked on the latest collection. Confir
+ m with the organiser.
 LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -3001,9 +2595,9 @@ DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRépét
  ition chorale du CNRS en raison du blocage de l’Université UPC.\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
  ot specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/repetiti
- on-chorale-du-cnrs-5-2-2/\nSource could not be fully rechecked.\nThis even
- t could not be rechecked on the latest collection. Confirm with the organi
- ser.
+ on-chorale-du-cnrs-5-2-2/\nSource could not be fully rechecked.\nNo longer
+  found in the latest source listing\; confirmation needed.\nThis event cou
+ ld not be rechecked on the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -3014,16 +2608,15 @@ BEGIN:VEVENT
 SUMMARY:Indisponible
 DTSTART:20261221T060000Z
 DTEND:20261231T150000Z
-DTSTAMP:20261211T210427Z
+DTSTAMP:20261226T180111Z
 UID:7c27495246e9680df1046a17@systemsmap.antlerboy.com
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/indispo
- nible-7/\nSource could not be fully rechecked.\nThis event could not be re
- checked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261211T210427Z
+ nible-7/
+LAST-MODIFIED:20261226T180111Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3040,8 +2633,9 @@ CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/ferie-1
- 1/\nSource could not be fully rechecked.\nThis event could not be rechecke
- d on the latest collection. Confirm with the organiser.
+ 1/\nSource could not be fully rechecked.\nNo longer found in the latest so
+ urce listing\; confirmation needed.\nThis event could not be rechecked on 
+ the latest collection. Confirm with the organiser.
 LAST-MODIFIED:20261211T210427Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -3170,6 +2764,30 @@ URL:https://csh.ac.at/events/wednesday-talk-with-hiroki-sayama-binghamton-
  university/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:WEdnesday SALON – Why knowledge is hard to buy
+DTSTART:20270120T170000Z
+DTEND:20270120T182000Z
+DTSTAMP:20261226T180111Z
+UID:1efde7338e4b16b431b8da64@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Complexity Science Hub\nEfforts to create innovation districts
+  often start with enthusiasm and end in disappointment. Can this be explai
+ ned by principles that govern how fast knowledge grows\, decays\, and move
+ s?More info coming soon...About César HidalgoCésar Hidalgo is a professo
+ r at the Toulouse School of Economics and leads the Center for Collective 
+ Learning (CCL) in Toulouse and at Corvinus University of Budapest. Pri\nLa
+ nguage: Not specified\nLanguage requirements: Not specified\nInterpretatio
+ n: Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/wednesda
+ y-salon-why-knowledge-is-hard-to-buy/
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
+ \, 1030 Vienna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://csh.ac.at/events/wednesday-salon-why-knowledge-is-hard-to-buy/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Human-Nature relations: Towards a comparative understanding of eco
  systems and their resilience
 DTSTART;VALUE=DATE:20270121
@@ -3223,6 +2841,33 @@ TRANSP:TRANSPARENT
 URL:https://teamup.com/ksok8ra1xif3viq4no/events/2195686600
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:11th Business Systems Laboratory International Symposium: The end 
+ of “One World”: Systemic Consequences of De-Globalization
+DTSTART:20270127T120000Z
+DTEND:20270129T170000Z
+DTSTAMP:20261226T180111Z
+UID:ce5c96bde1a4f4fb0ea8e03d@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity,Cybernetics,Systems thinking
+DESCRIPTION:International Federation for Systems Research (IFSR)\nThe Busi
+ ness Systems Laboratory International Symposia aim to address the major ec
+ onomic\, social\, technological\, environmental\, and geopolitical challen
+ ges of our time from a systemic perspective\, shedding light on the comple
+ x interactions among natural\, social\, economic\, political\, and technol
+ ogical systems. These criticalities and opportunities are explored through
+  cutting-edge research and prac\nLanguage: Not specified\nLanguage require
+ ments: Not specified\nInterpretation: Not specified\nAccess: See organiser
+ \nhttps://ifsr.org/event/11th-business-systems-laboratory-international-sy
+ mposium-the-end-of-one-world-systemic-consequences-of-de-globalization/
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Università di Napoli “Federico II”\, via Partenope\, 36\, Na
+ poli\, Italy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://ifsr.org/event/11th-business-systems-laboratory-international-
+ symposium-the-end-of-one-world-systemic-consequences-of-de-globalization/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Academy (Level 1\, two cohorts for all time zones)
 DTSTART:20270210T130000Z
 DTEND:20270714T210000Z
@@ -3268,6 +2913,30 @@ TRANSP:TRANSPARENT
 URL:https://csh.ac.at/events/winter-school-2027/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Certified VSM Coach • April 6th\, 13th\, 20th and 27th 2027
+DTSTART:20270406T120000Z
+DTEND:20270427T170000Z
+DTSTAMP:20261226T180111Z
+UID:863c5329c0564f7e884ab74d@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics,Complexity
+DESCRIPTION:Metaphorum\n‘The Viable System Model: Theory and Application
+ ’ In four online days of five hours you learn the Viable System Model\, 
+ one of the most widely used systemic approaches to management\, pioneered 
+ by Stafford Beer. Theory comes alive through practical examples of managin
+ g complexity in organisations\, and you learn to put it into practice with
+  a systemic method\, the Self-Transformation Methodology. Afte\nLanguage: 
+ Not specified\nLanguage requirements: Not specified\nInterpretation: Not s
+ pecified\nAccess: See organiser\nhttps://metaphorum.org/event/certified-vs
+ m-coach-april-6th-13th-20th-and-27th-2027
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Online
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://metaphorum.org/event/certified-vsm-coach-april-6th-13th-20th-a
+ nd-27th-2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:MACMAS 2027\, 25–28 May 2027\, Granada\, Spain
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270529
@@ -3308,9 +2977,9 @@ BEGIN:VEVENT
 SUMMARY:INCOSE International Symposium 2027
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270723
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:d1eb6db9a8d7b5ee53e28f80@systemsmap.antlerboy.com
-SEQUENCE:66
+SEQUENCE:67
 CATEGORIES:Complexity,Systems thinking
 DESCRIPTION:INCOSE\nThe 37th INCOSE International Symposium\, with the ann
  ounced theme Architecting Intelligence: Engineering Complex Systems.\nLang
@@ -3321,7 +2990,7 @@ DESCRIPTION:INCOSE\nThe 37th INCOSE International Symposium\, with the ann
  rked Coming Soon\; daily session times and remote participation are not es
  tablished.\nOfficial organiser page and location checked 18 October 2026.
  \nDate-only listing\; check the organiser for session times.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Omni Shoreham Hotel\, 2500 Calvert St NW\, Washington\, DC 20008
  \, United States
 STATUS:CONFIRMED

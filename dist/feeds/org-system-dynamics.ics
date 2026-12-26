@@ -6,224 +6,6 @@ X-WR-CALNAME:System Dynamics Society
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Implementing the Self-Managing Enterprise with Agentic AI
-DTSTART:20260915T150000Z
-DTEND:20260915T160000Z
-DTSTAMP:20260910T090026Z
-UID:3d26efdeef08948099e11d13@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nTuesday\, September 15 at 11 am New Y
- ork | 4 pm London | 11 pm Beijing This session builds on the June 2026 web
- inar “Agentic AI and the Self-Managing Enterprise” which showed how we
-  – and AI agents – make decisions through policies that try to close a
-  gap between a current state of the system and a target for that state. Ov
- erview This webinar goes on to explain the mechanisms by which collaborati
- on\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
- etation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org/
- event/implementing-the-self-managing-enterprise-with-agentic-ai/\nNo longe
- r found in the latest source listing\; confirmation needed.\nSource could 
- not be fully rechecked.\nThis event could not be rechecked on the latest c
- ollection. Confirm with the organiser.
-LAST-MODIFIED:20260910T090026Z
-LOCATION:https://us02web.zoom.us/j/87049920798
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/implementing-the-self-managing-enterp
- rise-with-agentic-ai/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:2026 Conference Proceedings Submission Deadline
-DTSTART:20260916T035900Z
-DTEND:20260916T035900Z
-DTSTAMP:20260916T092203Z
-UID:f719a70d157505fe8bf92c3f@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:System dynamics
-DESCRIPTION:System Dynamics Society\nLast day for authors to update submis
- sion information and upload files for the Conference Proceedings. These ma
- terials will be permanently and publicly available online after the close 
- of the conference. Poster\, parallel\, and plenary presenters are encourag
- ed to submit an extended abstract (or slides\, for practitioner applicatio
- ns) in lieu of the full paper for the […]\nLanguage: Not specified\nLang
- uage requirements: Not specified\nInterpretation: Not specified\nAccess: S
- ee organiser\nhttps://systemdynamics.org/event/2026-conference-proceedings
- -submission-deadline/\nNo longer found in the latest source listing\; conf
- irmation needed.\nSource could not be fully rechecked.\nThis event could n
- ot be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260916T092203Z
-LOCATION:Location not published
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/2026-conference-proceedings-submissio
- n-deadline/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Economics SIG Online Seminar
-DTSTART:20260916T150000Z
-DTEND:20260916T160000Z
-DTSTAMP:20260917T093127Z
-UID:425f98bd40b41459a0be854f@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:System dynamics
-DESCRIPTION:Economics SIG of the System Dynamics Society\nEconomics SIG On
- line Seminar Presenter: Prof.Khalid Saeed (Worchester Polytechnic Institut
- e) Date and Time: Wednesday\, September 16\, 11 AM (New York Time) Title: 
- “An operational theory of firm inspired by Forrester’s Industrial Dyna
- mics”\nLanguage: Not specified\nLanguage requirements: Not specified\nIn
- terpretation: Not specified\nAccess: See organiser\nhttps://systemdynamics
- .org/event/economics-sig-online-seminar/\nNo longer found in the latest so
- urce listing\; confirmation needed.\nSource could not be fully rechecked.
- \nThis event could not be rechecked on the latest collection. Confirm with
-  the organiser.
-LAST-MODIFIED:20260917T093127Z
-LOCATION:Online
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/economics-sig-online-seminar/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SDS Policy Council Meeting (September 2026)
-DTSTART:20260917T150000Z
-DTEND:20260917T163000Z
-DTSTAMP:20260918T090403Z
-UID:e20c4a4e6ea2f12e1ad85f15@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:System dynamics
-DESCRIPTION:System Dynamics Society\nMonthly meetings of the Policy Counci
- l occur on the 3rd Thursday of the month with the exception of conference 
- month and holiday weeks. All Society members are welcome to attend. Login 
- to access the zoom link which will be displayed here to members 15 minutes
-  prior to the start of the meeting.\nLanguage: Not specified\nLanguage req
- uirements: Not specified\nInterpretation: Not specified\nAccess: See organ
- iser\nhttps://systemdynamics.org/event/sds-policy-council-meeting-septembe
- r-2026/\nNo longer found in the latest source listing\; confirmation neede
- d.\nSource could not be fully rechecked.\nThis event could not be rechecke
- d on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260918T090403Z
-LOCATION:Online
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/sds-policy-council-meeting-september-
- 2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Health Policy SIG Annual Membership Meeting
-DTSTART:20260924T150000Z
-DTEND:20260924T160000Z
-DTSTAMP:20260914T095825Z
-UID:95b7102ec7faf38f4577c24a@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:System dynamics
-DESCRIPTION:System Dynamics Society\nJoin the System Dynamics Society’s 
- Health Policy SIG for our annual membership meeting. We’ll share updates
- \, welcome new and returning members\, and discuss priorities\, ideas\, an
- d activities for the year ahead. All members and anyone interested in heal
- th-related system dynamics are welcome.\nLanguage: Not specified\nLanguage
-  requirements: Not specified\nInterpretation: Not specified\nAccess: See o
- rganiser\nhttps://systemdynamics.org/event/health-policy-sig-annual-member
- ship-meeting/\nNo longer found in the latest source listing\; confirmation
-  needed.\nSource could not be fully rechecked.\nThis event could not be re
- checked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260914T095825Z
-LOCATION:https://systemdynamics.org/event/health-policy-sig-annual-members
- hip-meeting/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/health-policy-sig-annual-membership-m
- eeting/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Systems Thinking in K-12 Education: Experiences from South Korea\,
-  Taiwan\, and Türkiye (Asia–Pacific)
-DTSTART:20260924T040000Z
-DTEND:20260924T050000Z
-DTSTAMP:20260914T095825Z
-UID:0eda91c0791479dd9570878c@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nDear Colleagues\, We are excited to i
- nvite you to our free webinars\, Systems Thinking in K-12 Education: Exper
- iences from South Korea\, Taiwan\, and Türkiye\, on Thursday\, September 
- 24\, at 1:00 p.m. New York (EDT) and Friday\, September 25\, at 1:00 p.m. 
- South Korea. The Pre-College Special Interest Group invites you to a speci
- alized webinar exploring how systems thinking (ST) and system dynamics (SD
- ) c\nLanguage: Not specified\nLanguage requirements: Not specified\nInterp
- retation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org
- /event/systems-thinking-in-k-12-education-experiences-from-south-korea-tai
- wan-and-turkiye-asia-pacific/\nNo longer found in the latest source listin
- g\; confirmation needed.\nSource could not be fully rechecked.\nThis event
-  could not be rechecked on the latest collection. Confirm with the organis
- er.
-LAST-MODIFIED:20260914T095825Z
-LOCATION:https://systemdynamics.org/event/systems-thinking-in-k-12-educati
- on-experiences-from-south-korea-taiwan-and-turkiye-asia-pacific/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/systems-thinking-in-k-12-education-ex
- periences-from-south-korea-taiwan-and-turkiye-asia-pacific/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Systems Thinking in K-12 Education: Experiences from South Korea\,
-  Taiwan\, and Türkiye (Africa\, Americas & Europe)
-DTSTART:20260924T170000Z
-DTEND:20260924T180000Z
-DTSTAMP:20260914T095825Z
-UID:a1368fde28cae177ecddcd31@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nDear Colleagues\, We are excited to i
- nvite you to our free webinars\, Systems Thinking in K-12 Education: Exper
- iences from South Korea\, Taiwan\, and Türkiye\, on Thursday\, September 
- 24\, at 1:00 p.m. New York (EDT) and Friday\, September 25\, at 1:00 p.m. 
- South Korea. The Pre-College Special Interest Group invites you to a speci
- alized webinar exploring how systems thinking (ST) and system dynamics (SD
- ) c\nLanguage: Not specified\nLanguage requirements: Not specified\nInterp
- retation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org
- /event/systems-thinking-in-k-12-education-experiences-from-south-korea-tai
- wan-and-turkiye-africa-americas-europe/\nNo longer found in the latest sou
- rce listing\; confirmation needed.\nSource could not be fully rechecked.\n
- This event could not be rechecked on the latest collection. Confirm with t
- he organiser.
-LAST-MODIFIED:20260914T095825Z
-LOCATION:https://systemdynamics.org/event/systems-thinking-in-k-12-educati
- on-experiences-from-south-korea-taiwan-and-turkiye-africa-americas-europe/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/systems-thinking-in-k-12-education-ex
- periences-from-south-korea-taiwan-and-turkiye-africa-americas-europe/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Systems Thinking in K-12 Education: Experiences from South Korea\,
-  Taiwan\, and Türkiye (Asia–Pacific)
-DTSTART:20260925T040000Z
-DTEND:20260925T050000Z
-DTSTAMP:20260925T071905Z
-UID:51fb976b6340e13ab82eba5a@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nDear Colleagues\, We are excited to i
- nvite you to our free webinars\, Systems Thinking in K-12 Education: Exper
- iences from South Korea\, Taiwan\, and Türkiye\, on Thursday\, September 
- 24\, at 1:00 p.m. New York (EDT) and Friday\, September 25\, at 1:00 p.m. 
- South Korea. The Pre-College Special Interest Group invites you to a speci
- alized webinar exploring how systems thinking (ST) and system dynamics (SD
- ) c\nLanguage: Not specified\nLanguage requirements: Not specified\nInterp
- retation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org
- /event/systems-thinking-in-k-12-education-experiences-from-south-korea-tai
- wan-and-turkiye-asia-pacific/\nNo longer found in the latest source listin
- g\; confirmation needed.\nSource could not be fully rechecked.\nThis event
-  could not be rechecked on the latest collection. Confirm with the organis
- er.
-LAST-MODIFIED:20260925T071905Z
-LOCATION:https://systemdynamics.org/event/systems-thinking-in-k-12-educati
- on-experiences-from-south-korea-taiwan-and-turkiye-asia-pacific/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/systems-thinking-in-k-12-education-ex
- periences-from-south-korea-taiwan-and-turkiye-asia-pacific/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:From Bees to Feedback Loops: Building Systems Literacy from Childh
  ood to Leadership
 DTSTART:20260929T150000Z
@@ -1017,9 +799,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Change in Practice: Lessons from the Field
 DTSTART:20261123T120000Z
 DTEND:20261123T130000Z
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:52762ac25488d4e00a349ad5@systemsmap.antlerboy.com
-SEQUENCE:45
+SEQUENCE:46
 CATEGORIES:Complexity,System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  en) and Cuauhtémoc León (CEGAM) discuss systems change practice in Indon
@@ -1033,7 +815,7 @@ DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  ation of the page is restricted by robots.txt\; check with the organiser b
  efore attending. New York time on 23 November is EST (UTC-05:00)\, equival
  ent to 12:00-13:00 UTC.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1390,9 +1172,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Thinking & Modelling Symposium - Oceania Chapter 2027
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:efc297f629367b9b25ff0780@systemsmap.antlerboy.com
-SEQUENCE:48
+SEQUENCE:49
 CATEGORIES:System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  nnouncement describes a hybrid Systems Thinking & Modelling Symposium at U
@@ -1412,7 +1194,7 @@ DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  g 12 February. Corrected to a date-only 12 February listing\; existing sub
  scription identity retained.\nDate-only listing\; check the organiser for 
  session times.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:UNSW Canberra\, Australia / online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -5,24 +5,4 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Q Community: health and care improvement
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
-BEGIN:VEVENT
-SUMMARY:Exploring the role of the Knowledge Weaver
-DTSTART:20260922T120000Z
-DTEND:20260922T130000Z
-DTSTAMP:20261214T211220Z
-UID:e4ccdfd6cb1fb968ada0d1b3@systemsmap.antlerboy.com
-SEQUENCE:123
-CATEGORIES:Relational public services,Systems thinking
-DESCRIPTION:Q Network Weaving group / COPE Scotland\nA conversation with J
- une Holley about knowledge weaving and collective learning in health and c
- are.\nLanguage: Not specified\nLanguage requirements: Not specified\nInter
- pretation: Not specified\nAccess: See organiser\nhttps://q.thenhsalliance.
- org/get-involved/events/exploring-the-role-of-the-knowledge-weaver
-LAST-MODIFIED:20261214T211220Z
-LOCATION:Online
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://q.thenhsalliance.org/get-involved/events/exploring-the-role-of
- -the-knowledge-weaver
-END:VEVENT
 END:VCALENDAR

@@ -7,46 +7,6 @@ REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
 SUMMARY:VSM-AI Special Integration Group
-DTSTART:20260916T160000Z
-DTEND:20260916T173000Z
-DTSTAMP:20260909T082311Z
-UID:58a77b114bca7c845fe99b64@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Cybernetics,Systems thinking
-DESCRIPTION:Metaphorum\n\nLanguage: Not specified\nLanguage requirements: 
- Not specified\nInterpretation: Not specified\nAccess: See organiser\nhttps
- ://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
-LAST-MODIFIED:20260909T082311Z
-LOCATION:Location not published
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:100 Years of Stafford Beer: Celebrating his Life\, his Legacy and 
- Beyond
-DTSTART:20260917T070000Z
-DTEND:20260919T140000Z
-DTSTAMP:20261201T225117Z
-UID:e529dc46fad5aa884b1fa9d2@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Systems thinking,Cybernetics
-DESCRIPTION:Metaphorum\nMetaphorum 2026 marks the centenary of Stafford Be
- er with a landmark international gathering dedicated to celebrating his li
- fe\, legacy\, and continuing influence on organisational cybernetics. More
-  than fifty years after […]\nLanguage: Not specified\nLanguage requireme
- nts: Not specified\nInterpretation: Not specified\nAccess: See organiser\n
- https://ifsr.org/event/100-years-of-stafford-beer-celebrating-his-life-his
- -legacy-and-beyond/
-LAST-MODIFIED:20261201T225117Z
-LOCATION:Alliance Manchester Business School\, Manchester\, United Kingdom
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://ifsr.org/event/100-years-of-stafford-beer-celebrating-his-life
- -his-legacy-and-beyond/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VSM-AI Special Integration Group
 DTSTART:20261021T160000Z
 DTEND:20261021T173000Z
 DTSTAMP:20260909T082311Z
@@ -116,9 +76,9 @@ BEGIN:VEVENT
 SUMMARY:Beer's Pedagogy: Lessons from the Concordia University Lectures
 DTSTART:20261104T170000Z
 DTEND:20261104T183000Z
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:d712cf5af68cb1fe2529b149@systemsmap.antlerboy.com
-SEQUENCE:44
+SEQUENCE:45
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:Metaphorum\nMarc-André Pigeon examines Stafford Beer's teachi
  ng through recordings of his Concordia University lectures. This webinar w
@@ -129,7 +89,7 @@ DESCRIPTION:Metaphorum\nMarc-André Pigeon examines Stafford Beer's teachi
  ober-December 2026 newsletter confirms the speaker\, title and 4 November 
  date. The submitted organiser announcement supplies 17:00-18:30 GMT on Zoo
  m. Retained as a past event\; no new date inferred.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Online (Zoom)
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -263,13 +223,12 @@ TRANSP:TRANSPARENT
 URL:https://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Seminar: Zertifizierter VSM Coach • 26.\, 28. und 29. Januar 202
- 7 • Zürich
+SUMMARY:Zertifizierter VSM Coach • 26.\, 28. und 29. Januar 2027
 DTSTART:20270126T080000Z
 DTEND:20270129T180000Z
-DTSTAMP:20261103T120418Z
+DTSTAMP:20261226T180111Z
 UID:7a26e2b56211c76d41c72024@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:Metaphorum\nDie Komplexität wächst – wächst Deine Steueru
  ng mit? Ungewissheit\, Volatilität und Komplexität nehmen weiterhin zu. 
@@ -280,7 +239,7 @@ DESCRIPTION:Metaphorum\nDie Komplexität wächst – wächst Deine Steueru
  guage: Not specified\nLanguage requirements: Not specified\nInterpretation
  : Not specified\nAccess: See organiser\nhttps://metaphorum.org/event/semin
  ar-zertifizierter-vsm-coach-26-28-und-29-januar-2027-zurich
-LAST-MODIFIED:20261103T120418Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Zürich\, Switzerland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -305,13 +264,12 @@ TRANSP:TRANSPARENT
 URL:https://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Seminar: Zertifizierter VSM Coach • 17.\, 18. und 19. März 2027
-  • Zürich
+SUMMARY:Zertifizierter VSM Coach • 17.\, 18. und 19. März 2027
 DTSTART:20270317T080000Z
 DTEND:20270319T180000Z
-DTSTAMP:20261103T120418Z
+DTSTAMP:20261226T180111Z
 UID:cd167e877e3f37b83dce25e2@systemsmap.antlerboy.com
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:Metaphorum\nDie Komplexität wächst – wächst Deine Steueru
  ng mit? Ungewissheit\, Volatilität und Komplexität nehmen weiterhin zu. 
@@ -322,7 +280,7 @@ DESCRIPTION:Metaphorum\nDie Komplexität wächst – wächst Deine Steueru
  guage: Not specified\nLanguage requirements: Not specified\nInterpretation
  : Not specified\nAccess: See organiser\nhttps://metaphorum.org/event/semin
  ar-zertifizierter-vsm-coach-17-18-und-19-marz-2027-zurich
-LAST-MODIFIED:20261103T120418Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Zürich\, Switzerland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -345,6 +303,30 @@ LOCATION:Location not published
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Certified VSM Coach • April 6th\, 13th\, 20th and 27th 2027
+DTSTART:20270406T120000Z
+DTEND:20270427T170000Z
+DTSTAMP:20261226T180111Z
+UID:863c5329c0564f7e884ab74d@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics,Complexity
+DESCRIPTION:Metaphorum\n‘The Viable System Model: Theory and Application
+ ’ In four online days of five hours you learn the Viable System Model\, 
+ one of the most widely used systemic approaches to management\, pioneered 
+ by Stafford Beer. Theory comes alive through practical examples of managin
+ g complexity in organisations\, and you learn to put it into practice with
+  a systemic method\, the Self-Transformation Methodology. Afte\nLanguage: 
+ Not specified\nLanguage requirements: Not specified\nInterpretation: Not s
+ pecified\nAccess: See organiser\nhttps://metaphorum.org/event/certified-vs
+ m-coach-april-6th-13th-20th-and-27th-2027
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Online
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://metaphorum.org/event/certified-vsm-coach-april-6th-13th-20th-a
+ nd-27th-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VSM-AI Special Integration Group
@@ -579,6 +561,23 @@ DESCRIPTION:Metaphorum\n\nLanguage: Not specified\nLanguage requirements:
  Not specified\nInterpretation: Not specified\nAccess: See organiser\nhttps
  ://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
 LAST-MODIFIED:20261115T120227Z
+LOCATION:Location not published
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VSM-AI Special Integration Group
+DTSTART:20280621T160000Z
+DTEND:20280621T173000Z
+DTSTAMP:20261226T180111Z
+UID:6b6f16ca4ade9b46d3e988f2@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Cybernetics,Systems thinking
+DESCRIPTION:Metaphorum\n\nLanguage: Not specified\nLanguage requirements: 
+ Not specified\nInterpretation: Not specified\nAccess: See organiser\nhttps
+ ://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Location not published
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

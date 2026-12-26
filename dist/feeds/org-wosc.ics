@@ -9,9 +9,9 @@ BEGIN:VEVENT
 SUMMARY:WOSC Congress: Addressing Planetary Challenges
 DTSTART:20270616T070000Z
 DTEND:20270618T140000Z
-DTSTAMP:20261214T211220Z
+DTSTAMP:20261226T180111Z
 UID:99998e0fda728e162d4a9f6c@systemsmap.antlerboy.com
-SEQUENCE:123
+SEQUENCE:124
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:World Organisation of Systems and Cybernetics (WOSC)\n\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
@@ -19,12 +19,34 @@ DESCRIPTION:World Organisation of Systems and Cybernetics (WOSC)\n\nLangua
  wosc-congress-2026-addressing-planetary-challenges\nThe page title and URL
   retain 2026\, but its current Time & Location explicitly gives 16-18 June
   2027. Confirm this discrepancy with WOSC before booking.
-LAST-MODIFIED:20261214T211220Z
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Ekonomsko-poslovna fakulteta UM\, Razlagova ulica 20\, Maribor\, 
  Slovenia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.wosc.world/event-details/wosc-congress-2026-addressing-pla
  netary-challenges
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WOSC 20th Congress and IRDO 22nd Conference 2027: Addressing Plane
+ tary Challenges
+DTSTART:20270616T110000Z
+DTEND:20270618T190000Z
+DTSTAMP:20261226T180111Z
+UID:2a8b882d8880cf8253058332@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Cybernetics,Systems thinking
+DESCRIPTION:Cybernetics and Systems Community Calendar\nOur purpose is to 
+ use systems and cybernetic knowledge to guide practical action and improve
+  policy processes. We connect scientific\, administrative and policy persp
+ ectives with the experiences of people\, organisations and communities in 
+ their immediate environments.\nLanguage: Not specified\nLanguage requireme
+ nts: Not specified\nInterpretation: Not specified\nAccess: See organiser\n
+ https://teamup.com/ksok8ra1xif3viq4no/events/2226217565
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Razlagova ulica 20\, 2000 Maribor\, Slovenija
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://teamup.com/ksok8ra1xif3viq4no/events/2226217565
 END:VEVENT
 END:VCALENDAR

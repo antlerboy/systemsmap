@@ -6,24 +6,6 @@ X-WR-CALNAME:American Society for Cybernetics (ASC)
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Speaker Series 7#1: Cyber-Renaissance
-DTSTART:20260920T160000Z
-DTSTAMP:20261025T091351Z
-UID:de1734466a5ee9163041163a@systemsmap.antlerboy.com
-SEQUENCE:3
-CATEGORIES:Cybernetics
-DESCRIPTION:American Society for Cybernetics (ASC)\n\nLanguage: Not specif
- ied\nLanguage requirements: Not specified\nInterpretation: Not specified\n
- Access: See organiser\nhttps://asc-cybernetics.org/initiatives/speaker-ser
- ies-wg/speaker-series-season-71/
-LAST-MODIFIED:20261025T091351Z
-LOCATION:Online
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://asc-cybernetics.org/initiatives/speaker-series-wg/speaker-seri
- es-season-71/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Speaker Series 7#2: Remaking Democracy: Systems Theory for Social 
  Change
 DTSTART:20261018T160000Z
@@ -106,5 +88,29 @@ LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://teamup.com/ksok1qhw323snqy99e/events/2205620523
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Questioning How -We- Technologize (American Society of Cybernetics
+ )
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+DTSTAMP:20261226T180111Z
+UID:82b3a52a4f6ee5589c6cb782@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Cybernetics,Systems thinking
+DESCRIPTION:American Society of Cybernetics\nWho: American Society of Cybe
+ rnetics **Questioning How -We- Technologize** Sunday\, December 20\, 2026 
+ \\| 12:00 PM EST \\| 6:00 PM CET \\| 01:00 AM China (Monday\, December 21
+ \, 2026) Let’s question how we-and-our-technologies evolve and how we mi
+ ght do so differently. Registration: https://us06web.zoom.us/meeting/regis
+ ter/piSWVb9GSV2UlWAzYG487A !https://asc-cybernetics.org/wp-content/uploads
+ /2026/11/Qu\nLanguage: Not specified\nLanguage requirements: Not specified
+ \nInterpretation: Not specified\nAccess: See organiser\nhttps://teamup.com
+ /ksok1qhw323snqy99e/events/2225476854
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Location not published
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://teamup.com/ksok1qhw323snqy99e/events/2225476854
 END:VEVENT
 END:VCALENDAR

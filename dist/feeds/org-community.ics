@@ -6,23 +6,6 @@ X-WR-CALNAME:Cybernetics and Systems Community Calendar
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:VSM-AI Special Integration Group
-DTSTART:20260916T160000Z
-DTEND:20260916T173000Z
-DTSTAMP:20260909T082311Z
-UID:58a77b114bca7c845fe99b64@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Cybernetics,Systems thinking
-DESCRIPTION:Metaphorum\n\nLanguage: Not specified\nLanguage requirements: 
- Not specified\nInterpretation: Not specified\nAccess: See organiser\nhttps
- ://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
-LAST-MODIFIED:20260909T082311Z
-LOCATION:Location not published
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:RSD15: Online paper talks
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261010
@@ -391,6 +374,50 @@ TRANSP:TRANSPARENT
 URL:https://teamup.com/ksok8ra1xif3viq4no/events/2205608576
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Questioning How -We- Technologize (American Society of Cybernetics
+ )
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+DTSTAMP:20261226T180111Z
+UID:82b3a52a4f6ee5589c6cb782@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Cybernetics,Systems thinking
+DESCRIPTION:American Society of Cybernetics\nWho: American Society of Cybe
+ rnetics **Questioning How -We- Technologize** Sunday\, December 20\, 2026 
+ \\| 12:00 PM EST \\| 6:00 PM CET \\| 01:00 AM China (Monday\, December 21
+ \, 2026) Let’s question how we-and-our-technologies evolve and how we mi
+ ght do so differently. Registration: https://us06web.zoom.us/meeting/regis
+ ter/piSWVb9GSV2UlWAzYG487A !https://asc-cybernetics.org/wp-content/uploads
+ /2026/11/Qu\nLanguage: Not specified\nLanguage requirements: Not specified
+ \nInterpretation: Not specified\nAccess: See organiser\nhttps://teamup.com
+ /ksok1qhw323snqy99e/events/2225476854
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Location not published
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://teamup.com/ksok1qhw323snqy99e/events/2225476854
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Critical Realism Philosophy and Cybernetics
+DTSTART:20270113T170000Z
+DTEND:20270113T200000Z
+DTSTAMP:20261226T180111Z
+UID:5f6d327b410c6de20989ecdb@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Cybernetics,Systems thinking
+DESCRIPTION:Cybernetics and Systems Community Calendar\nWednesday 13 Janua
+ ry 2027 · 17:00–19:00 GMT ### Critical Realism Philosophy and Cyberneti
+ cs *Registration opening soon* *https://cybsoc.org/events.html*\nLanguage:
+  Not specified\nLanguage requirements: Not specified\nInterpretation: Not 
+ specified\nAccess: See organiser\nhttps://teamup.com/ksok8ra1xif3viq4no/ev
+ ents/2225487673
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Location not published
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://teamup.com/ksok8ra1xif3viq4no/events/2225487673
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:VSM-AI Special Integration Group
 DTSTART:20270120T170000Z
 DTEND:20270120T183000Z
@@ -517,6 +544,28 @@ LOCATION:Location not published
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WOSC 20th Congress and IRDO 22nd Conference 2027: Addressing Plane
+ tary Challenges
+DTSTART:20270616T110000Z
+DTEND:20270618T190000Z
+DTSTAMP:20261226T180111Z
+UID:2a8b882d8880cf8253058332@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Cybernetics,Systems thinking
+DESCRIPTION:Cybernetics and Systems Community Calendar\nOur purpose is to 
+ use systems and cybernetic knowledge to guide practical action and improve
+  policy processes. We connect scientific\, administrative and policy persp
+ ectives with the experiences of people\, organisations and communities in 
+ their immediate environments.\nLanguage: Not specified\nLanguage requireme
+ nts: Not specified\nInterpretation: Not specified\nAccess: See organiser\n
+ https://teamup.com/ksok8ra1xif3viq4no/events/2226217565
+LAST-MODIFIED:20261226T180111Z
+LOCATION:Razlagova ulica 20\, 2000 Maribor\, Slovenija
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://teamup.com/ksok8ra1xif3viq4no/events/2226217565
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:18th Annual International Religious Tourism and Pilgrimage (IRTP) 
@@ -723,6 +772,23 @@ DESCRIPTION:Metaphorum\n\nLanguage: Not specified\nLanguage requirements:
  Not specified\nInterpretation: Not specified\nAccess: See organiser\nhttps
  ://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
 LAST-MODIFIED:20261115T120227Z
+LOCATION:Location not published
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VSM-AI Special Integration Group
+DTSTART:20280621T160000Z
+DTEND:20280621T173000Z
+DTSTAMP:20261226T180111Z
+UID:6b6f16ca4ade9b46d3e988f2@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Cybernetics,Systems thinking
+DESCRIPTION:Metaphorum\n\nLanguage: Not specified\nLanguage requirements: 
+ Not specified\nInterpretation: Not specified\nAccess: See organiser\nhttps
+ ://ics.teamup.com/feed/ksok8ra1xif3viq4no/0.ics
+LAST-MODIFIED:20261226T180111Z
 LOCATION:Location not published
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
