@@ -6,35 +6,6 @@ X-WR-CALNAME:System Dynamics Society
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:From Bees to Feedback Loops: Building Systems Literacy from Childh
- ood to Leadership
-DTSTART:20260929T150000Z
-DTEND:20260929T160000Z
-DTSTAMP:20260910T090026Z
-UID:f16368538b0244d31dcefb7e@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity,System dynamics
-DESCRIPTION:System Dynamics Society\nSeptember 29\, 2026 at 11 am New York
-  | 4 pm London | 11 pm Beijing | Time Converter From Bees to Feedback Loop
- s: Building Systems Literacy from Childhood to Leadership What if the habi
- ts of mind children develop noticing interconnections\, patterns\, and fee
- dback loops are the same ones adults need to address climate change\, fix 
- broken systems\, and lead through complexity? This interactive seminar m\n
- Language: Not specified\nLanguage requirements: Not specified\nInterpretat
- ion: Not specified\nAccess: See organiser\nhttps://systemdynamics.org/even
- t/from-bees-to-feedback-loops-building-systems-literacy-from-childhood-to-
- leadership/\nNo longer found in the latest source listing\; confirmation n
- eeded.\nSource could not be fully rechecked.\nThis event could not be rech
- ecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260910T090026Z
-LOCATION:https://systemdynamics.org/event/from-bees-to-feedback-loops-buil
- ding-systems-literacy-from-childhood-to-leadership/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/from-bees-to-feedback-loops-building-
- systems-literacy-from-childhood-to-leadership/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Participatory modelling of the WEF nexus through causal loop diagr
  ams in a cassava processing hub in Nigeria
 DTSTART:20261001T140000Z
@@ -799,9 +770,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Change in Practice: Lessons from the Field
 DTSTART:20261123T120000Z
 DTEND:20261123T130000Z
-DTSTAMP:20261228T132513Z
+DTSTAMP:20261229T124904Z
 UID:52762ac25488d4e00a349ad5@systemsmap.antlerboy.com
-SEQUENCE:48
+SEQUENCE:49
 CATEGORIES:Complexity,System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  en) and Cuauhtémoc León (CEGAM) discuss systems change practice in Indon
@@ -815,7 +786,7 @@ DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  ation of the page is restricted by robots.txt\; check with the organiser b
  efore attending. New York time on 23 November is EST (UTC-05:00)\, equival
  ent to 12:00-13:00 UTC.
-LAST-MODIFIED:20261228T132513Z
+LAST-MODIFIED:20261229T124904Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1172,9 +1143,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Thinking & Modelling Symposium - Oceania Chapter 2027
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261228T132513Z
+DTSTAMP:20261229T124904Z
 UID:efc297f629367b9b25ff0780@systemsmap.antlerboy.com
-SEQUENCE:51
+SEQUENCE:52
 CATEGORIES:System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  nnouncement describes a hybrid Systems Thinking & Modelling Symposium at U
@@ -1194,7 +1165,7 @@ DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  g 12 February. Corrected to a date-only 12 February listing\; existing sub
  scription identity retained.\nDate-only listing\; check the organiser for 
  session times.
-LAST-MODIFIED:20261228T132513Z
+LAST-MODIFIED:20261229T124904Z
 LOCATION:UNSW Canberra\, Australia / online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -2,7 +2,7 @@
   {
     "id": "all",
     "name": "All systems, cybernetics, and complexity events",
-    "events": 327
+    "events": 326
   },
   {
     "id": "online",
@@ -17,22 +17,22 @@
   {
     "id": "topic-cybernetics",
     "name": "Cybernetics",
-    "events": 84
+    "events": 85
   },
   {
     "id": "topic-complexity",
     "name": "Complexity",
-    "events": 124
+    "events": 123
   },
   {
     "id": "topic-system-dynamics",
     "name": "System dynamics",
-    "events": 60
+    "events": 59
   },
   {
     "id": "topic-systemic-design",
     "name": "Systemic design",
-    "events": 19
+    "events": 18
   },
   {
     "id": "topic-relational-public-services",
@@ -42,7 +42,7 @@
   {
     "id": "org-scio",
     "name": "SCiO — international chapters",
-    "events": 28
+    "events": 29
   },
   {
     "id": "org-scio-courses",
@@ -87,7 +87,7 @@
   {
     "id": "org-system-dynamics",
     "name": "System Dynamics Society",
-    "events": 60
+    "events": 59
   },
   {
     "id": "org-system-dynamics-linkedin",
@@ -122,7 +122,7 @@
   {
     "id": "org-rsd",
     "name": "Relating Systems Thinking and Design (RSD)",
-    "events": 16
+    "events": 15
   },
   {
     "id": "org-sda",
