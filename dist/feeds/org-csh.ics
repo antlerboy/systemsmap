@@ -6,60 +6,6 @@ X-WR-CALNAME:Complexity Science Hub
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:5th INTERPOL New Technologies Forum (NTF)
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-DTSTAMP:20260909T085810Z
-UID:1c434072ae32f7337c462ab0@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:INTERPOL\, Complexity Science Hub & the Bavarian State Ministr
- y\nINTERPOL Innovation Centre is pleased to announce that the 5th INTERPOL
-  New Technologies Forum (NTF) will be held at the Complexity Science Hub\,
-  Metternichgasse 8\, 1030 in Vienna\, Austria\, on 29 – 30 September 202
- 6\, co-hosted with the Bavarian State Ministry of Justice and the Complexi
- ty Science Hub. The Forum focuses on pragmatic discussions identifying cha
- llenges and working solutions to address\nLanguage: Not specified\nLanguag
- e requirements: Not specified\nInterpretation: Not specified\nAccess: See 
- organiser\nhttps://csh.ac.at/events/5th-interpol-new-technologies-forum-nt
- f/\nDate-only listing\; check the organiser for session times.\nNo longer 
- found in the latest source listing\; confirmation needed.\nThis event coul
- d not be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:Complexity Science Hub Complexity Science Hub\, Metternichgasse 8
- \, 1030 Vienna
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/5th-interpol-new-technologies-forum-ntf/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Spatial Relativity: How Local Selection Shapes Urban Growth Across
-  Scales
-DTSTART:20260930T150000Z
-DTEND:20260930T160000Z
-DTSTAMP:20260929T104630Z
-UID:2d09acbf722efc6cbbdf25f8@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:Complexity
-DESCRIPTION:Complexity Science Hub\nGrowth in human societies is an inhere
- ntly multiscale phenomenon\, emerging from socioeconomic and demographic c
- hanges across nested spatial units. Yet standard macroeconomic indicators 
- obscure these dynamics by averaging over heterogeneity in both place and p
- opulation. This talk introduces a framework based on the Price equation th
- at decomposes aggregate growth exactly into two components: endogen\nLangu
- age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
- Not specified\nAccess: See organiser\nhttps://csh.ac.at/events/spatial-rel
- ativity-how-local-selection-shapes-urban-growth-across-scales/\nNo longer 
- found in the latest source listing\; confirmation needed.\nThis event coul
- d not be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260929T104630Z
-LOCATION:Library Metternichgasse 8\, 1030 Vienna
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://csh.ac.at/events/spatial-relativity-how-local-selection-shapes
- -urban-growth-across-scales/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:From Fear to Forecast: Understanding AI Swarms
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261007

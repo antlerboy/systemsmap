@@ -165,9 +165,9 @@ BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - November 2026
 DTSTART:20261116T183000Z
 DTEND:20261116T210000Z
-DTSTAMP:20261229T124904Z
+DTSTAMP:20261230T120010Z
 UID:76da874472c5593ae9184169@systemsmap.antlerboy.com
-SEQUENCE:43
+SEQUENCE:44
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  ion for systems practitioners and others. See the organiser’s page for c
@@ -176,7 +176,7 @@ DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  tps://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november
  -2026\nManually checked against the SCiO event page on 30 October 2026. Ch
  eck the organiser for later changes.
-LAST-MODIFIED:20261229T124904Z
+LAST-MODIFIED:20261230T120010Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -392,7 +392,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-january-2027-live-woerden-and-dutch
+ y-meeting-january-2027-live-woerden-and-dutch\nSource could not be fully r
+ echecked.\nThis event could not be rechecked on the latest collection. Con
+ firm with the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -410,7 +412,9 @@ SEQUENCE:3
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO UK\n\nLanguage: English\nLanguage requirements: Not speci
  fied\nInterpretation: Not specified\nAccess: All welcome\nhttps://www.syst
- emspractice.org/events/scio-uk-virtual-open-meeting-january-2027
+ emspractice.org/events/scio-uk-virtual-open-meeting-january-2027\nSource c
+ ould not be fully rechecked.\nThis event could not be rechecked on the lat
+ est collection. Confirm with the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:Online event
 STATUS:CONFIRMED
@@ -428,7 +432,9 @@ SEQUENCE:0
 CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO North America\n\nLanguage: English\nLanguage requirements
  : Not specified\nInterpretation: Not specified\nAccess: All welcome\nhttps
- ://www.systemspractice.org/events/scio-north-america-first-step
+ ://www.systemspractice.org/events/scio-north-america-first-step\nSource co
+ uld not be fully rechecked.\nThis event could not be rechecked on the late
+ st collection. Confirm with the organiser.
 LAST-MODIFIED:20261229T124904Z
 LOCATION:Online event
 STATUS:CONFIRMED
@@ -446,7 +452,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-1
+ ntervisie-critical-systems-heuristics-1\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
@@ -465,7 +473,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-february-2027-live-woerden-and-dutch
+ y-meeting-february-2027-live-woerden-and-dutch\nSource could not be fully 
+ rechecked.\nThis event could not be rechecked on the latest collection. Co
+ nfirm with the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -484,7 +494,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-3
+ ntervisie-critical-systems-heuristics-3\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
@@ -503,7 +515,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-march-2027-live-woerden-and-dutch
+ y-meeting-march-2027-live-woerden-and-dutch\nSource could not be fully rec
+ hecked.\nThis event could not be rechecked on the latest collection. Confi
+ rm with the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -522,7 +536,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-4
+ ntervisie-critical-systems-heuristics-4\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
@@ -541,7 +557,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-april-2027-live-woerden-and-dutch
+ y-meeting-april-2027-live-woerden-and-dutch\nSource could not be fully rec
+ hecked.\nThis event could not be rechecked on the latest collection. Confi
+ rm with the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -560,7 +578,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-may-2027-live-woerden-and-dutch
+ y-meeting-may-2027-live-woerden-and-dutch\nSource could not be fully reche
+ cked.\nThis event could not be rechecked on the latest collection. Confirm
+  with the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED
@@ -579,7 +599,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO Belgium\n\nGeographic focus: Belgium\nLanguage: Dutch\nLa
  nguage requirements: Not specified\nInterpretation: Not specified\nAccess:
   Members only + Guests\nhttps://www.systemspractice.org/events/deep-dive-i
- ntervisie-critical-systems-heuristics-5
+ ntervisie-critical-systems-heuristics-5\nSource could not be fully recheck
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:tbc\, Belgium
 STATUS:CONFIRMED
@@ -598,7 +620,9 @@ CATEGORIES:Systems thinking,Cybernetics
 DESCRIPTION:SCiO NL\n\nGeographic focus: Netherlands\nLanguage: Dutch\nLan
  guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
  NL Members + Guests\nhttps://www.systemspractice.org/events/scio-nl-monthl
- y-meeting-june-2027-live-woerden-and-dutch
+ y-meeting-june-2027-live-woerden-and-dutch\nSource could not be fully rech
+ ecked.\nThis event could not be rechecked on the latest collection. Confir
+ m with the organiser.
 LAST-MODIFIED:20261226T180111Z
 LOCATION:Woerden\, Netherlands
 STATUS:CONFIRMED

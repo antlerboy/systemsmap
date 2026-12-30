@@ -6,34 +6,13 @@ X-WR-CALNAME:Systems Community of Inquiry: event discovery
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Designing AI's Boundaries: Respecting Human Agency
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20260930
-DTSTAMP:20261229T124904Z
-UID:53fe868f7f0be1ba79b3dafe@systemsmap.antlerboy.com
-SEQUENCE:127
-CATEGORIES:Complexity,Cybernetics,Systemic design
-DESCRIPTION:World Design Cities Conference / SUES and Tongji University\nD
- ialogue event chaired by Michael Lissack\, with remote participation descr
- ibed by the organiser. Headline dates span 26-29 September\; consult the d
- etailed programme for individual sessions.\nLanguage: Not specified\nLangu
- age requirements: Not specified\nInterpretation: Not specified\nAccess: Se
- e organiser\nhttps://alwaysquestion.ai/\nDate-only listing\; check the org
- aniser for session times.
-LAST-MODIFIED:20261229T124904Z
-LOCATION:Shanghai\, China
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://alwaysquestion.ai/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bernhard Sterchi - Complexity Theory and Neo-Kantian Theory of Sci
  ence
 DTSTART:20261020T160000Z
 DTEND:20261020T180000Z
-DTSTAMP:20261229T124904Z
+DTSTAMP:20261230T120010Z
 UID:713d6c13ee642d282c8f0e07@systemsmap.antlerboy.com
-SEQUENCE:71
+SEQUENCE:72
 CATEGORIES:Complexity,Cybernetics,Systems thinking
 DESCRIPTION:The Complexity Lounge\nAn online talk comparing complexity the
  ory with Neo-Kantian approaches to scientific explanation\, followed by di
@@ -43,7 +22,7 @@ DESCRIPTION:The Complexity Lounge\nAn online talk comparing complexity the
  event\nhttps://www.meetup.com/complexitylounge/events/316861213/\nOrganise
  r JSON-LD checked 18 October 2026: 12:00-14:00 -04:00\, equivalent to 17:0
  0-19:00 Europe/London.
-LAST-MODIFIED:20261229T124904Z
+LAST-MODIFIED:20261230T120010Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -53,9 +32,9 @@ BEGIN:VEVENT
 SUMMARY:WOSC Congress: Addressing Planetary Challenges
 DTSTART:20270616T070000Z
 DTEND:20270618T140000Z
-DTSTAMP:20261229T124904Z
+DTSTAMP:20261230T120010Z
 UID:99998e0fda728e162d4a9f6c@systemsmap.antlerboy.com
-SEQUENCE:127
+SEQUENCE:128
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:World Organisation of Systems and Cybernetics (WOSC)\n\nLangua
  ge: Not specified\nLanguage requirements: Not specified\nInterpretation: N
@@ -63,7 +42,7 @@ DESCRIPTION:World Organisation of Systems and Cybernetics (WOSC)\n\nLangua
  wosc-congress-2026-addressing-planetary-challenges\nThe page title and URL
   retain 2026\, but its current Time & Location explicitly gives 16-18 June
   2027. Confirm this discrepancy with WOSC before booking.
-LAST-MODIFIED:20261229T124904Z
+LAST-MODIFIED:20261230T120010Z
 LOCATION:Ekonomsko-poslovna fakulteta UM\, Razlagova ulica 20\, Maribor\, 
  Slovenia
 STATUS:CONFIRMED

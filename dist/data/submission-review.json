@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T12:49:39+00:00",
+  "checkedAt": "2026-12-30T12:00:41+00:00",
   "submissions": [
     {
       "id": "af54c356-c0b6-4732-bcbe-e868d622e5b2",
@@ -35,7 +35,9 @@
         ]
       },
       "createdAt": "2026-09-07T16:03:40.747Z",
-      "status": "published"
+      "notes": [],
+      "status": "extracted",
+      "checkedAt": "2026-12-30T12:00:41+00:00"
     },
     {
       "id": "0258894e-74cd-44b9-a14c-35f71a99fa01",
