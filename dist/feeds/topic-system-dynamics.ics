@@ -6,37 +6,6 @@ X-WR-CALNAME:System dynamics
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Participatory modelling of the WEF nexus through causal loop diagr
- ams in a cassava processing hub in Nigeria
-DTSTART:20261001T140000Z
-DTEND:20261001T150000Z
-DTSTAMP:20260910T090026Z
-UID:08d1341ffbe9818eb6b62130@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:System dynamics
-DESCRIPTION:System Dynamics Society\nPlease join the Water SIG\, Nigerian 
- Chapter\, Agriculture & Food SIG\, Energy SIG\, and Environment and Natura
- l Resources Management (ENRM) SIG for a 1-hr meeting on Thursday\, October
-  1st @ 10am New York (Time Converter) for Dr. Oluwaseun Tosin Bamigboye’
- s presentation on “Participatory modelling of the WEF nexus through caus
- al loop diagrams in a cassava processing hub in Nigeria.” Short Descript
- ion:\nLanguage: Not specified\nLanguage requirements: Not specified\nInter
- pretation: Not specified\nAccess: See organiser\nhttps://systemdynamics.or
- g/event/participatory-modelling-of-the-wef-nexus-through-causal-loop-diagr
- ams-in-a-cassava-processing-hub-in-nigeria/\nNo longer found in the latest
-  source listing\; confirmation needed.\nSource could not be fully rechecke
- d.\nThis event could not be rechecked on the latest collection. Confirm wi
- th the organiser.
-LAST-MODIFIED:20260910T090026Z
-LOCATION:https://systemdynamics.org/event/participatory-modelling-of-the-w
- ef-nexus-through-causal-loop-diagrams-in-a-cassava-processing-hub-in-niger
- ia/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/participatory-modelling-of-the-wef-ne
- xus-through-causal-loop-diagrams-in-a-cassava-processing-hub-in-nigeria/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MIT System Dynamics Seminar | AI-augmented experiments: More preci
  se causal inference with human subjects
 DTSTART:20261002T160000Z
@@ -770,9 +739,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Change in Practice: Lessons from the Field
 DTSTART:20261123T120000Z
 DTEND:20261123T130000Z
-DTSTAMP:20261230T120010Z
+DTSTAMP:20261231T122957Z
 UID:52762ac25488d4e00a349ad5@systemsmap.antlerboy.com
-SEQUENCE:50
+SEQUENCE:51
 CATEGORIES:Complexity,System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  en) and Cuauhtémoc León (CEGAM) discuss systems change practice in Indon
@@ -786,7 +755,7 @@ DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  ation of the page is restricted by robots.txt\; check with the organiser b
  efore attending. New York time on 23 November is EST (UTC-05:00)\, equival
  ent to 12:00-13:00 UTC.
-LAST-MODIFIED:20261230T120010Z
+LAST-MODIFIED:20261231T122957Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1143,9 +1112,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Thinking & Modelling Symposium - Oceania Chapter 2027
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261230T120010Z
+DTSTAMP:20261231T122957Z
 UID:efc297f629367b9b25ff0780@systemsmap.antlerboy.com
-SEQUENCE:53
+SEQUENCE:54
 CATEGORIES:System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  nnouncement describes a hybrid Systems Thinking & Modelling Symposium at U
@@ -1165,7 +1134,7 @@ DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  g 12 February. Corrected to a date-only 12 February listing\; existing sub
  scription identity retained.\nDate-only listing\; check the organiser for 
  session times.
-LAST-MODIFIED:20261230T120010Z
+LAST-MODIFIED:20261231T122957Z
 LOCATION:UNSW Canberra\, Australia / online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -6,26 +6,6 @@ X-WR-CALNAME:Institut des systèmes complexes Paris Île-de-France
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:CSIIT
-DTSTART:20260930T060000Z
-DTEND:20261001T140000Z
-DTSTAMP:20260909T085810Z
-UID:14c3b3401a97be7701b308eb@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:Complexity
-DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
- n de la CSIIT\nLanguage: Not specified\nLanguage requirements: Not specifi
- ed\nInterpretation: Not specified\nAccess: See organiser\nhttps://iscpif.f
- r/evenements/csiit/\nNo longer found in the latest source listing\; confir
- mation needed.\nSource could not be fully rechecked.\nThis event could not
-  be rechecked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20260909T085810Z
-LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://iscpif.fr/evenements/csiit/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Soutenance de thèse
 DTSTART:20261005T110000Z
 DTEND:20261005T163000Z
@@ -901,16 +881,15 @@ BEGIN:VEVENT
 SUMMARY:Indisponible
 DTSTART:20261221T060000Z
 DTEND:20261231T150000Z
-DTSTAMP:20261226T180111Z
+DTSTAMP:20261231T122957Z
 UID:7c27495246e9680df1046a17@systemsmap.antlerboy.com
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/indispo
- nible-7/\nSource could not be fully rechecked.\nThis event could not be re
- checked on the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261226T180111Z
+ nible-7/
+LAST-MODIFIED:20261231T122957Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
