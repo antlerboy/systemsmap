@@ -888,7 +888,9 @@ CATEGORIES:Complexity
 DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
  age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
  Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/indispo
- nible-7/
+ nible-7/\nNo longer found in the latest source listing\; confirmation need
+ ed.\nThis event could not be rechecked on the latest collection. Confirm w
+ ith the organiser.
 LAST-MODIFIED:20261231T122957Z
 LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
@@ -914,5 +916,349 @@ LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://iscpif.fr/evenements/ferie-11/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Férié
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T125741Z
+UID:f0b6298b0e0ea3cd1c53436d@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
+ age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
+ Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/ferie-1
+ 2/\nDate-only listing\; check the organiser for session times.
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/ferie-12/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Conception d’une nouvelle formation « Introduction à la Gestio
+ n des Données Sensibles : le cas des données du microbiome humain »
+DTSTART:20270113T070000Z
+DTEND:20270113T153000Z
+DTSTAMP:20270101T125741Z
+UID:34e4293aa2ee59d505b2c913@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nC’est
+  un atelier qui réunit l’équipe pédagogique responsable de la formati
+ on Conception d’une nouvelle formation « Introduction à la Gestion des
+  Données Sensibles : le cas des données du microbiome humain » afin de 
+ faire un test en présentiel.\nLanguage: Not specified\nLanguage requireme
+ nts: Not specified\nInterpretation: Not specified\nAccess: See organiser\n
+ https://iscpif.fr/evenements/conception-dune-nouvelle-formation-introducti
+ on-a-la-gestion-des-donnees-sensibles-le-cas-des-donnees-du-microbiome-hum
+ ain/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/conception-dune-nouvelle-formation-introd
+ uction-a-la-gestion-des-donnees-sensibles-le-cas-des-donnees-du-microbiome
+ -humain/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ANSES
+DTSTART:20270115T070000Z
+DTEND:20270115T160000Z
+DTSTAMP:20270101T125741Z
+UID:0cea0b9e5207b2e95c0d4494@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
+ age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
+ Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/anses/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/anses/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Réunion de montage MobiGen shakerspace
+DTSTART:20270118T070000Z
+DTEND:20270118T110000Z
+DTSTAMP:20270101T125741Z
+UID:9ef17dd0783e19d5772de57f@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
+ n de montage d’un projet INRAE sur la génétique de la résistance\nLan
+ guage: Not specified\nLanguage requirements: Not specified\nInterpretation
+ : Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/reuni
+ on-de-montage-mobigen-2/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/reunion-de-montage-mobigen-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Expliquer et explorer avec l'improvisation théâtrale
+DTSTART:20270118T073000Z
+DTEND:20270118T103000Z
+DTSTAMP:20270101T125741Z
+UID:f650d73c036277ad34a761b6@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nCette f
+ ormation vise à donner un premier bagage technique de l’improvisation t
+ héâtrale à des chercheurs\, ingénieurs ou médiateurs scientifiques po
+ ur la vulgarisation scientifique et la recherche opérationnelle.\nLanguag
+ e: Not specified\nLanguage requirements: Not specified\nInterpretation: No
+ t specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/expliquer
+ -et-explorer-avec-limprovisation-theatrale/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/expliquer-et-explorer-avec-limprovisation
+ -theatrale/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Réunion de montage MobiGen
+DTSTART:20270118T110000Z
+DTEND:20270119T153000Z
+DTSTAMP:20270101T125741Z
+UID:aa63bfa6859ced93ab660c7d@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
+ n de montage d’un projet INRAE sur la génétique de la résistance\nLan
+ guage: Not specified\nLanguage requirements: Not specified\nInterpretation
+ : Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/reuni
+ on-de-montage-mobigen/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/reunion-de-montage-mobigen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alliance médias et réseaux sociaux
+DTSTART:20270118T113000Z
+DTEND:20270118T190000Z
+DTSTAMP:20270101T125741Z
+UID:2ced3cd8cb0219ae2186eebc@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\n\nLangu
+ age: Not specified\nLanguage requirements: Not specified\nInterpretation: 
+ Not specified\nAccess: See organiser\nhttps://iscpif.fr/evenements/allianc
+ e-medias-et-reseaux-sociaux/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/alliance-medias-et-reseaux-sociaux/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semaine Européenne de l'Indépendance Numérique
+DTSTART:20270120T060000Z
+DTEND:20270120T150000Z
+DTSTAMP:20270101T125741Z
+UID:02243913156af08784ee4a3c@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nLes ré
+ centes sanctions des États-Unis contre la cour pénale internationale ont
+  démontré l’extrême vulnérabilité des institutions qui se rendent d
+ épendantes de services numériques soumis à une réglementation extra-te
+ rritoriale. De nombreuses institutions\, dont le CNRS\, ont réagi en chan
+ geant leurs pratiques numériques par l’utilisation de services libres o
+ u au minimum soumis aux réglementations eur\nLanguage: Not specified\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ See organiser\nhttps://iscpif.fr/evenements/evenement-isc/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/evenement-isc/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semaine Européenne de l'Indépendance Numérique 2
+DTSTART:20270121T070000Z
+DTEND:20270121T113000Z
+DTSTAMP:20270101T125741Z
+UID:37d96ed0ffaf8d23d29ef3ed@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nLes ré
+ centes sanctions des États-Unis contre la cour pénale internationale ont
+  démontré l’extrême vulnérabilité des institutions qui se rendent d
+ épendantes de services numériques soumis à une réglementation extra-te
+ rritoriale. De nombreuses institutions\, dont le CNRS\, ont réagi en chan
+ geant leurs pratiques numériques par l’utilisation de services libres o
+ u au minimum soumis aux réglementations eur\nLanguage: Not specified\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ See organiser\nhttps://iscpif.fr/evenements/evenement-isc-2/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/evenement-isc-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Assemblée Générale de l'Association AFSCET
+DTSTART:20270121T120000Z
+DTEND:20270121T153000Z
+DTSTAMP:20270101T125741Z
+UID:35f4f595af0adcdf8c305f09@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nL’ass
+ ociation AFSCET s’est fixé pour mission d’être un de ces lieux d’
+ échange où peuvent être confrontés pratiques et enseignements issus d
+ ’horizons divers. Ces échanges sont ancrés dans la systémique\, déma
+ rche de pensée complexe issue de la théorie de l’Information et de la 
+ cybernétique. La systémique privilégie l’approche transdisciplinaire
+ \, comme les sciences de la complexité et celles de la co\nLanguage: Not 
+ specified\nLanguage requirements: Not specified\nInterpretation: Not speci
+ fied\nAccess: See organiser\nhttps://iscpif.fr/evenements/assemblee-genera
+ le-de-lassociation-afscet/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/assemblee-generale-de-lassociation-afscet
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semaine Européenne de l'Indépendance Numérique 2. 5
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DTSTAMP:20270101T125741Z
+UID:8d8b863160e2a8eb1d4c9f31@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nLes ré
+ centes sanctions des États-Unis contre la cour pénale internationale ont
+  démontré l’extrême vulnérabilité des institutions qui se rendent d
+ épendantes de services numériques soumis à une réglementation extra-te
+ rritoriale. De nombreuses institutions\, dont le CNRS\, ont réagi en chan
+ geant leurs pratiques numériques par l’utilisation de services libres o
+ u au minimum soumis aux réglementations eur\nLanguage: Not specified\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ See organiser\nhttps://iscpif.fr/evenements/evenement-isc-2-3/\nDate-only 
+ listing\; check the organiser for session times.
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/evenement-isc-2-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Assemblée générale du projet lauréat GEOSIC du PEPR TRACCS
+DTSTART:20270122T070000Z
+DTEND:20270122T153000Z
+DTSTAMP:20270101T125741Z
+UID:550c423c4b8a9343bd267332@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nIl s’
+ agit de l’AG du projet lauréat GEOSIC du PEPR TRACCS. Le PEPR vise à a
+ méliorer la modélisation climatique et les projections climatiques\, et 
+ développer des services climatiques en France. La recherche dans le PEPR 
+ TRACCS vise\, par exemple\, à mieux décrire le système complexe qu’es
+ t le système climatique et quantifier les incertitudes associées. Le pro
+ jet lauréat GEOSIC se focalise en particul\nLanguage: Not specified\nLang
+ uage requirements: Not specified\nInterpretation: Not specified\nAccess: S
+ ee organiser\nhttps://iscpif.fr/evenements/assemblee-generale-du-projet-la
+ ureat-geosic-du-pepr-traccs/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/assemblee-generale-du-projet-laureat-geos
+ ic-du-pepr-traccs/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semaine Européenne de l'Indépendance Numérique 3
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20270101T125741Z
+UID:3f39033e9daa531de7637eac@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nLes ré
+ centes sanctions des États-Unis contre la cour pénale internationale ont
+  démontré l’extrême vulnérabilité des institutions qui se rendent d
+ épendantes de services numériques soumis à une réglementation extra-te
+ rritoriale. De nombreuses institutions\, dont le CNRS\, ont réagi en chan
+ geant leurs pratiques numériques par l’utilisation de services libres o
+ u au minimum soumis aux réglementations eur\nLanguage: Not specified\nLan
+ guage requirements: Not specified\nInterpretation: Not specified\nAccess: 
+ See organiser\nhttps://iscpif.fr/evenements/evenement-isc-2-2/\nDate-only 
+ listing\; check the organiser for session times.
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/evenement-isc-2-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Journée de stratégie de l'infrastructure France LIfe Imaging
+DTSTART:20270126T063000Z
+DTEND:20270126T153000Z
+DTSTAMP:20270101T125741Z
+UID:c7e4b1f316c883e0c10c5c16@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nL’obj
+ ectif est d’échanger avec les chercheuses et les chercheurs de l’infr
+ astructure de recherche en imagerie biomédicale France Life Imaging\, FLI
+ \, pour dresser les thématiques et les orientation du futur proche pour l
+ ’infrastructure et la stratégie de développement. https://www.franceli
+ feimaging.fr\nLanguage: Not specified\nLanguage requirements: Not specifie
+ d\nInterpretation: Not specified\nAccess: See organiser\nhttps://iscpif.fr
+ /evenements/france-life-imaging/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/france-life-imaging/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comité de Pilotage IBISBA
+DTSTART:20270128T070000Z
+DTEND:20270128T153000Z
+DTSTAMP:20270101T125741Z
+UID:c76db5978964dcd09169efb2@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nLa réu
+ nion est un comité de gouvernance de l’infrastructure européenne IBISB
+ A. Le comité est composé de personnes provenant d’environ 10 pays euro
+ péens.\nLanguage: Not specified\nLanguage requirements: Not specified\nIn
+ terpretation: Not specified\nAccess: See organiser\nhttps://iscpif.fr/even
+ ements/comite-de-pilotage-ibisba/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/comite-de-pilotage-ibisba/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Réunion PEPR LUMA
+DTSTART:20270128T073000Z
+DTEND:20270128T100000Z
+DTSTAMP:20270101T125741Z
+UID:489e627327b63cf809815481@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Complexity
+DESCRIPTION:Institut des systèmes complexes Paris Île-de-France\nRéunio
+ n scientifique dans le cadre du PEPR LUMA sur les interactions lumière-ma
+ tière\, co-piloté par le CEA et le CNRS.\nLanguage: Not specified\nLangu
+ age requirements: Not specified\nInterpretation: Not specified\nAccess: Se
+ e organiser\nhttps://iscpif.fr/evenements/reunion-pepr-luma/
+LAST-MODIFIED:20270101T125741Z
+LOCATION:ISC-PIF\, 113 rue Nationale\, Paris\, Paris\, 75013\, France
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://iscpif.fr/evenements/reunion-pepr-luma/
 END:VEVENT
 END:VCALENDAR

@@ -143,9 +143,9 @@ BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - November 2026
 DTSTART:20261116T183000Z
 DTEND:20261116T210000Z
-DTSTAMP:20261231T122957Z
+DTSTAMP:20270101T125741Z
 UID:76da874472c5593ae9184169@systemsmap.antlerboy.com
-SEQUENCE:45
+SEQUENCE:46
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  ion for systems practitioners and others. See the organiser’s page for c
@@ -154,7 +154,7 @@ DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  tps://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november
  -2026\nManually checked against the SCiO event page on 30 October 2026. Ch
  eck the organiser for later changes.
-LAST-MODIFIED:20261231T122957Z
+LAST-MODIFIED:20270101T125741Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -433,6 +433,24 @@ URL:https://www.systemspractice.org/events/deep-dive-intervisie-critical-s
  ystems-heuristics-1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SCiO UK Virtual Development Event - January 2027
+DTSTART:20270126T130000Z
+DTEND:20270126T150000Z
+DTSTAMP:20270101T125741Z
+UID:b316382ef2211fb9e277b352@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO UK\n\nLanguage: English\nLanguage requirements: Not speci
+ fied\nInterpretation: Not specified\nAccess: Members only\nhttps://www.sys
+ temspractice.org/events/scio-uk-virtual-development-event-january-2027
+LAST-MODIFIED:20270101T125741Z
+LOCATION:Online event
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-uk-virtual-development-eve
+ nt-january-2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting February 2027 (live WOERDEN and in Dutch)
 DTSTART:20270212T113000Z
 DTEND:20270212T150000Z
@@ -469,6 +487,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.systemspractice.org/events/deep-dive-intervisie-critical-s
  ystems-heuristics-3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SCiO UK Virtual Development Event - February 2027
+DTSTART:20270223T133000Z
+DTEND:20270223T153000Z
+DTSTAMP:20270101T125741Z
+UID:752c3033e361deb535f3d161@systemsmap.antlerboy.com
+SEQUENCE:0
+CATEGORIES:Systems thinking,Cybernetics
+DESCRIPTION:SCiO UK\n\nLanguage: English\nLanguage requirements: Not speci
+ fied\nInterpretation: Not specified\nAccess: Members only\nhttps://www.sys
+ temspractice.org/events/scio-uk-virtual-development-event-february-2027
+LAST-MODIFIED:20270101T125741Z
+LOCATION:Online event
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.systemspractice.org/events/scio-uk-virtual-development-eve
+ nt-february-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SCIO-NL monthly meeting March 2027 (live WOERDEN and in Dutch)

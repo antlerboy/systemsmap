@@ -6,64 +6,6 @@ X-WR-CALNAME:System dynamics
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:MIT System Dynamics Seminar | AI-augmented experiments: More preci
- se causal inference with human subjects
-DTSTART:20261002T160000Z
-DTEND:20261002T173000Z
-DTSTAMP:20260926T092514Z
-UID:257db1372adfd69effb697b5@systemsmap.antlerboy.com
-SEQUENCE:0
-CATEGORIES:System dynamics
-DESCRIPTION:System Dynamics Society\nHello\, You are invited to attend the
-  System Dynamics Seminar being held on Friday\, October 2 from 12:00-1:30p
- m ET in the Jay W. Forrester conference room\, E62-450\, or via Zoom: http
- s://mit.zoom.us/j/96064729810 (Password: SDFA26). Our guest speaker will b
- e Austin van Loon\, presenting “AI-augmented experiments: More precise c
- ausal inference with human subjects” (see abstract and brief bio below\;
-  an\nLanguage: Not specified\nLanguage requirements: Not specified\nInterp
- retation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org
- /event/mit-system-dynamics-seminar-ai-augmented-experiments-more-precise-c
- ausal-inference-with-human-subjects/\nNo longer found in the latest source
-  listing\; confirmation needed.\nSource could not be fully rechecked.\nThi
- s event could not be rechecked on the latest collection. Confirm with the 
- organiser.
-LAST-MODIFIED:20260926T092514Z
-LOCATION:Location not published
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/mit-system-dynamics-seminar-ai-augmen
- ted-experiments-more-precise-causal-inference-with-human-subjects/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Transforming Food Systems and Markets. Today's Realities. Tomorrow
- 's Needs.
-DTSTART:20261002T160000Z
-DTEND:20261002T173000Z
-DTSTAMP:20261002T103500Z
-UID:c249e652d60217638a0ffa9e@systemsmap.antlerboy.com
-SEQUENCE:2
-CATEGORIES:System dynamics
-DESCRIPTION:System Dynamics Society\nEvent Website: https://www.mit-alumni
- -systemdynamics.org/transforming-food-systems Today’s food system achiev
- es remarkable scale\, variety\, and convenience—yet nutritious foods can
-  remain less affordable\, accessible\, and appealing\, particularly for lo
- wer-income communities. Why do promising innovations and policies so often
-  fail to produce lasting change? Drawing on research published in Nature C
- om\nLanguage: Not specified\nLanguage requirements: Not specified\nInterpr
- etation: Not specified\nAccess: See organiser\nhttps://systemdynamics.org/
- event/transforming-food-systems-and-markets-todays-realities-tomorrows-nee
- ds/\nNo longer found in the latest source listing\; confirmation needed.\n
- Source could not be fully rechecked.\nThis event could not be rechecked on
-  the latest collection. Confirm with the organiser.
-LAST-MODIFIED:20261002T103500Z
-LOCATION:https://us02web.zoom.us/j/88050863400?pwd=yROebm94EU6qsdgCQ0XKI9D
- ARECaal.1&jst=1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://systemdynamics.org/event/transforming-food-systems-and-markets
- -todays-realities-tomorrows-needs/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Webinar: En-ROADS Climate Workshop
 DTSTART:20261007T070000Z
 DTEND:20261007T080000Z
@@ -739,9 +681,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Change in Practice: Lessons from the Field
 DTSTART:20261123T120000Z
 DTEND:20261123T130000Z
-DTSTAMP:20261231T122957Z
+DTSTAMP:20270101T125741Z
 UID:52762ac25488d4e00a349ad5@systemsmap.antlerboy.com
-SEQUENCE:51
+SEQUENCE:52
 CATEGORIES:Complexity,System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  en) and Cuauhtémoc León (CEGAM) discuss systems change practice in Indon
@@ -755,7 +697,7 @@ DESCRIPTION:System Dynamics Society\nCatharina Any Sulistyowati (KAIL Gard
  ation of the page is restricted by robots.txt\; check with the organiser b
  efore attending. New York time on 23 November is EST (UTC-05:00)\, equival
  ent to 12:00-13:00 UTC.
-LAST-MODIFIED:20261231T122957Z
+LAST-MODIFIED:20270101T125741Z
 LOCATION:Online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1112,9 +1054,9 @@ BEGIN:VEVENT
 SUMMARY:Systems Thinking & Modelling Symposium - Oceania Chapter 2027
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261231T122957Z
+DTSTAMP:20270101T125741Z
 UID:efc297f629367b9b25ff0780@systemsmap.antlerboy.com
-SEQUENCE:54
+SEQUENCE:55
 CATEGORIES:System dynamics,Systems thinking
 DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  nnouncement describes a hybrid Systems Thinking & Modelling Symposium at U
@@ -1134,7 +1076,7 @@ DESCRIPTION:System Dynamics Society Oceania Chapter\nThe Oceania Chapter a
  g 12 February. Corrected to a date-only 12 February listing\; existing sub
  scription identity retained.\nDate-only listing\; check the organiser for 
  session times.
-LAST-MODIFIED:20261231T122957Z
+LAST-MODIFIED:20270101T125741Z
 LOCATION:UNSW Canberra\, Australia / online
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

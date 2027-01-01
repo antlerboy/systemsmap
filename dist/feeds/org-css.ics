@@ -6,24 +6,6 @@ X-WR-CALNAME:Complex Systems Society
 REFRESH-INTERVAL:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-SUMMARY:Complex R.O.M.E. Workshop
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261002
-DTSTAMP:20260906T191842Z
-UID:ef9e42990123cad797391dff@systemsmap.antlerboy.com
-SEQUENCE:1
-CATEGORIES:Complexity
-DESCRIPTION:Complex Systems Society\n\nLanguage: Not specified\nLanguage r
- equirements: Not specified\nInterpretation: Not specified\nAccess: See org
- aniser\nhttps://cssociety.org/event/7fc28031-3253-4626-8492-06700bb5428a/
- \nDate-only listing\; check the organiser for session times.
-LAST-MODIFIED:20260906T191842Z
-LOCATION:None Online Event: Yes
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://cssociety.org/event/7fc28031-3253-4626-8492-06700bb5428a/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CCS 2026
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261017

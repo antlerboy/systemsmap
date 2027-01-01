@@ -2,7 +2,7 @@
   {
     "id": "all",
     "name": "All systems, cybernetics, and complexity events",
-    "events": 315
+    "events": 330
   },
   {
     "id": "online",
@@ -12,22 +12,22 @@
   {
     "id": "topic-systems",
     "name": "Systems thinking",
-    "events": 161
+    "events": 163
   },
   {
     "id": "topic-cybernetics",
     "name": "Cybernetics",
-    "events": 83
+    "events": 85
   },
   {
     "id": "topic-complexity",
     "name": "Complexity",
-    "events": 119
+    "events": 134
   },
   {
     "id": "topic-system-dynamics",
     "name": "System dynamics",
-    "events": 58
+    "events": 56
   },
   {
     "id": "topic-systemic-design",
@@ -42,7 +42,7 @@
   {
     "id": "org-scio",
     "name": "SCiO — international chapters",
-    "events": 28
+    "events": 30
   },
   {
     "id": "org-scio-courses",
@@ -87,7 +87,7 @@
   {
     "id": "org-system-dynamics",
     "name": "System Dynamics Society",
-    "events": 58
+    "events": 56
   },
   {
     "id": "org-system-dynamics-linkedin",
@@ -107,7 +107,7 @@
   {
     "id": "org-css",
     "name": "Complex Systems Society",
-    "events": 11
+    "events": 10
   },
   {
     "id": "org-metaphorum",
@@ -152,7 +152,7 @@
   {
     "id": "org-iscpif",
     "name": "Institut des systèmes complexes Paris Île-de-France",
-    "events": 42
+    "events": 58
   },
   {
     "id": "org-griffith",

@@ -1,167 +1,8 @@
 {
-  "generatedAt": "2026-12-31T12:29:57+00:00",
-  "windowStart": "2026-10-02",
-  "windowEnd": "2028-07-03",
+  "generatedAt": "2027-01-01T12:57:41+00:00",
+  "windowStart": "2026-10-03",
+  "windowEnd": "2028-07-04",
   "events": [
-    {
-      "id": "ef9e42990123cad797391dff",
-      "title": "Complex R.O.M.E. Workshop",
-      "start": "2026-09-30",
-      "end": "2026-10-02",
-      "allDay": true,
-      "timezone": null,
-      "location": "None Online Event: Yes",
-      "country": "",
-      "latitude": null,
-      "longitude": null,
-      "locationPrecision": null,
-      "format": "online",
-      "audienceCountries": [],
-      "audienceRegions": [],
-      "organiser": "Complex Systems Society",
-      "organisationIds": [
-        "css"
-      ],
-      "topics": [
-        "complexity"
-      ],
-      "description": "",
-      "url": "https://cssociety.org/event/7fc28031-3253-4626-8492-06700bb5428a/",
-      "sources": [
-        {
-          "id": "css",
-          "name": "Complex Systems Society",
-          "url": "https://cssociety.org/event/7fc28031-3253-4626-8492-06700bb5428a/"
-        }
-      ],
-      "status": "scheduled",
-      "language": "Not specified",
-      "languageRequirement": "",
-      "interpretation": "",
-      "price": "See organiser",
-      "access": "See organiser",
-      "notes": [
-        "Date-only listing; check the organiser for session times."
-      ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
-      "sourceUid": "https://cssociety.org/event/7fc28031-3253-4626-8492-06700bb5428a/",
-      "recurrenceId": "",
-      "stale": false,
-      "calendarEligible": true,
-      "sequence": 1,
-      "updatedAt": "2026-09-06T19:18:42+00:00",
-      "firstSeen": "2026-09-05T16:50:03+00:00"
-    },
-    {
-      "id": "257db1372adfd69effb697b5",
-      "title": "MIT System Dynamics Seminar | AI-augmented experiments: More precise causal inference with human subjects",
-      "start": "2026-10-02T12:00:00-04:00",
-      "end": "2026-10-02T13:30:00-04:00",
-      "allDay": false,
-      "timezone": "America/New_York",
-      "location": "Location not published",
-      "country": "",
-      "latitude": null,
-      "longitude": null,
-      "locationPrecision": null,
-      "format": "unknown",
-      "audienceCountries": [],
-      "audienceRegions": [],
-      "organiser": "System Dynamics Society",
-      "organisationIds": [
-        "system-dynamics"
-      ],
-      "topics": [
-        "system-dynamics"
-      ],
-      "description": "Hello, You are invited to attend the System Dynamics Seminar being held on Friday, October 2 from 12:00-1:30pm ET in the Jay W. Forrester conference room, E62-450, or via Zoom: https://mit.zoom.us/j/96064729810 (Password: SDFA26). Our guest speaker will be Austin van Loon, presenting “AI-augmented experiments: More precise causal inference with human subjects” (see abstract and brief bio below; an",
-      "url": "https://systemdynamics.org/event/mit-system-dynamics-seminar-ai-augmented-experiments-more-precise-causal-inference-with-human-subjects/",
-      "sources": [
-        {
-          "id": "system-dynamics",
-          "name": "System Dynamics Society",
-          "url": "https://systemdynamics.org/events/list/?ical=1"
-        },
-        {
-          "id": "system-dynamics",
-          "name": "System Dynamics Society",
-          "url": "https://systemdynamics.org/events/"
-        }
-      ],
-      "status": "scheduled",
-      "language": "Not specified",
-      "languageRequirement": "",
-      "interpretation": "",
-      "price": "See organiser",
-      "access": "See organiser",
-      "notes": [
-        "No longer found in the latest source listing; confirmation needed.",
-        "Source could not be fully rechecked."
-      ],
-      "lastSeen": "2026-10-02T10:35:00+00:00",
-      "sourceUid": "10002736-1790942400-1790947800@systemdynamics.org",
-      "recurrenceId": "2026-10-02 12:00:00-04:00",
-      "stale": true,
-      "calendarEligible": true,
-      "sequence": 0,
-      "updatedAt": "2026-09-26T09:25:14+00:00",
-      "firstSeen": "2026-09-26T09:25:14+00:00"
-    },
-    {
-      "id": "c249e652d60217638a0ffa9e",
-      "title": "Transforming Food Systems and Markets. Today's Realities. Tomorrow's Needs.",
-      "start": "2026-10-02T12:00:00-04:00",
-      "end": "2026-10-02T13:30:00-04:00",
-      "allDay": false,
-      "timezone": "America/New_York",
-      "location": "https://us02web.zoom.us/j/88050863400?pwd=yROebm94EU6qsdgCQ0XKI9DARECaal.1&jst=1",
-      "country": "",
-      "latitude": null,
-      "longitude": null,
-      "locationPrecision": null,
-      "format": "online",
-      "audienceCountries": [],
-      "audienceRegions": [],
-      "organiser": "System Dynamics Society",
-      "organisationIds": [
-        "system-dynamics"
-      ],
-      "topics": [
-        "system-dynamics"
-      ],
-      "description": "Event Website: https://www.mit-alumni-systemdynamics.org/transforming-food-systems Today’s food system achieves remarkable scale, variety, and convenience—yet nutritious foods can remain less affordable, accessible, and appealing, particularly for lower-income communities. Why do promising innovations and policies so often fail to produce lasting change? Drawing on research published in Nature Com",
-      "url": "https://systemdynamics.org/event/transforming-food-systems-and-markets-todays-realities-tomorrows-needs/",
-      "sources": [
-        {
-          "id": "system-dynamics",
-          "name": "System Dynamics Society",
-          "url": "https://systemdynamics.org/events/list/?ical=1"
-        },
-        {
-          "id": "system-dynamics",
-          "name": "System Dynamics Society",
-          "url": "https://systemdynamics.org/events/"
-        }
-      ],
-      "status": "scheduled",
-      "language": "Not specified",
-      "languageRequirement": "",
-      "interpretation": "",
-      "price": "See organiser",
-      "access": "See organiser",
-      "notes": [
-        "No longer found in the latest source listing; confirmation needed.",
-        "Source could not be fully rechecked."
-      ],
-      "lastSeen": "2026-10-02T10:35:00+00:00",
-      "sourceUid": "10002735-1790942400-1790947800@systemdynamics.org",
-      "recurrenceId": "2026-10-02 12:00:00-04:00",
-      "stale": true,
-      "calendarEligible": true,
-      "sequence": 2,
-      "updatedAt": "2026-10-02T10:35:00+00:00",
-      "firstSeen": "2026-09-26T09:25:14+00:00"
-    },
     {
       "id": "9518373cb3b7505f2efdf3f3",
       "title": "From Fear to Forecast: Understanding AI Swarms",
@@ -304,13 +145,13 @@
       "notes": [
         "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#mapping-the-under-visible",
       "recurrenceId": "2026-10-05T16:00:00+01:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 19,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 20,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-12-02T21:23:42+00:00"
     },
     {
@@ -408,13 +249,13 @@
       "price": "�510 excluding VAT for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/relational-leadership/#session-3-2026-10-06",
       "recurrenceId": "2026-10-06",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -609,13 +450,13 @@
       "notes": [
         "Earlier programme listing: this session was not shown in the final organiser session list checked on 2 December 2026. Its earlier time has not been reconfirmed; no cancellation or replacement is inferred."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#shades-of-metadesign-diversity-and-coherence-in-emergence",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 108,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 109,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-25T07:28:40+00:00"
     },
     {
@@ -708,13 +549,13 @@
       "price": "See organiser",
       "access": "Registration through the organiser's Zoom event page",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#cmm-office-hours",
       "recurrenceId": "2026-10-07T09:00:00-07:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 107,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 108,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-25T07:31:10+00:00"
     },
     {
@@ -762,13 +603,13 @@
       "price": "�575 for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/leading-with-learning/#session-2-2026-10-07",
       "recurrenceId": "2026-10-07",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -816,13 +657,13 @@
       "price": "�510 excluding VAT for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/relational-leadership/#session-4-2026-10-07",
       "recurrenceId": "2026-10-07",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -917,13 +758,13 @@
       "notes": [
         "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#symbiotic-design-framework",
       "recurrenceId": "2026-10-07T14:00:00+01:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 19,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 20,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-12-02T21:23:42+00:00"
     },
     {
@@ -1178,7 +1019,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://rsdsymposium.org/rsd15-paper-talks/",
       "recurrenceId": "",
       "stale": false,
@@ -1334,13 +1175,13 @@
       "notes": [
         "Organiser page checked 7 October 2026. Separate from the cancelled conference appearance."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "sysprac26-online-relational-20261008",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 90,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 91,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-07T22:09:43+00:00"
     },
     {
@@ -1383,7 +1224,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/5ea1ef85-35de-4e54-9a0c-772f4dcd0185/",
       "recurrenceId": "",
       "stale": false,
@@ -1434,13 +1275,13 @@
       "notes": [
         "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#kaizo-futures",
       "recurrenceId": "2026-10-09T13:00:00+01:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 19,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 20,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-12-02T21:23:42+00:00"
     },
     {
@@ -1485,13 +1326,13 @@
       "notes": [
         "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#shifting-systems-awareness",
       "recurrenceId": "2026-10-09T14:00:00+01:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 19,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 20,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-12-02T21:23:42+00:00"
     },
     {
@@ -1536,13 +1377,13 @@
       "notes": [
         "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#a-quest-for-roots-lecture",
       "recurrenceId": "2026-10-09T15:00:00+01:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 19,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 20,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-12-02T21:23:42+00:00"
     },
     {
@@ -1637,13 +1478,13 @@
       "notes": [
         "Official programme checked 2 December 2026. This is a programme listing, not proof of attendance or recording availability."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#a-quest-for-roots-discussion",
       "recurrenceId": "2026-10-09T16:00:00+01:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 19,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 20,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-12-02T21:23:42+00:00"
     },
     {
@@ -1695,7 +1536,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://rsdsymposium.org/rsd15-turin/",
       "recurrenceId": "",
       "stale": false,
@@ -2263,7 +2104,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/9c489a0c-f18a-4960-b95c-dfb865807d46/",
       "recurrenceId": "",
       "stale": false,
@@ -2312,7 +2153,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/ddd282c1-1830-468c-83f6-04eae91724f3/",
       "recurrenceId": "",
       "stale": false,
@@ -2361,7 +2202,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/72e9b78b-9bd6-4014-9bf2-ac15441cf3d5/",
       "recurrenceId": "",
       "stale": false,
@@ -2570,7 +2411,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.cecan.ac.uk/events/cecan-webinar-place-based-evaluation-is-missing-the-point-about-place/",
       "recurrenceId": "",
       "stale": false,
@@ -2619,7 +2460,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2187770082",
       "recurrenceId": "2026-10-15 12:00:00-04:00",
       "stale": false,
@@ -2726,13 +2567,13 @@
       "notes": [
         "Date, time, speaker, and Zoom registration checked against the organiser's event page on 15 October 2026."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "cybsoc-ashby-fuzzy-and-me-2026-10-15",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 80,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 81,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-15T09:23:00+00:00"
     },
     {
@@ -2944,7 +2785,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://rsdsymposium.org/rsd15-mon-viso/",
       "recurrenceId": "",
       "stale": false,
@@ -2991,7 +2832,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://asc-cybernetics.org/speaker-series-season-72/",
       "recurrenceId": "",
       "stale": false,
@@ -3202,13 +3043,13 @@
       "notes": [
         "Organiser JSON-LD checked 18 October 2026: 12:00-14:00 -04:00, equivalent to 17:00-19:00 Europe/London."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "meetup-316861213",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 73,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 74,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T22:34:58+00:00"
     },
     {
@@ -3362,13 +3203,13 @@
       "price": "�575 for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/leading-with-learning/#session-3-2026-10-21",
       "recurrenceId": "2026-10-21",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -3466,7 +3307,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2026-10-21 12:00:00-04:00",
       "stale": false,
@@ -3565,13 +3406,13 @@
       "notes": [
         "Checked 7 October 2026: organiser prose gives 21 October, 18:30-20:15 local time; structured dates are 22:30-00:15 UTC. The UTC date crossing is preserved."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://guild.host/events/method-showcase-logosofia-tu5ovo",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 89,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 90,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-07T22:14:54+00:00"
     },
     {
@@ -3926,13 +3767,13 @@
         "Official organiser page and location checked 18 October 2026.",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "incose-aise-mind-the-system-2026",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 72,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 73,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T23:04:03+00:00"
     },
     {
@@ -4495,13 +4336,13 @@
       "price": "�510 excluding VAT for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/relational-leadership/#session-5-2026-11-03",
       "recurrenceId": "2026-11-03",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -4751,13 +4592,13 @@
       "price": "�575 for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/leading-with-learning/#session-4-2026-11-04",
       "recurrenceId": "2026-11-04",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -4805,13 +4646,13 @@
       "price": "�510 excluding VAT for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/relational-leadership/#session-6-2026-11-04",
       "recurrenceId": "2026-11-04",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -4910,13 +4751,13 @@
       "notes": [
         "Metaphorum's October-December 2026 newsletter confirms the speaker, title and 4 November date. The submitted organiser announcement supplies 17:00-18:30 GMT on Zoom. Retained as a past event; no new date inferred."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "metaphorum-beers-pedagogy-2026-11-04",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 50,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 51,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-11-05T13:06:29+00:00"
     },
     {
@@ -5256,7 +5097,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/community-of-practice-sociocratic-intentional-communities-3/2026-11-09/",
       "recurrenceId": "",
       "stale": false,
@@ -5306,13 +5147,13 @@
       "notes": [
         "Organiser’s live Zoom registration and full community invitation checked 2 November 2026. Calendar entry covers the main hour; staying until 15:00 GMT for the community-of-practice discussion is optional."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "surrey-system-conveners-2026-11-09",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 55,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 56,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-11-02T08:51:53+00:00"
     },
     {
@@ -5505,7 +5346,7 @@
       "price": "85 USD",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/permission-to-lead/",
       "recurrenceId": "",
       "stale": false,
@@ -5711,13 +5552,13 @@
         "Official organiser page and location checked 18 October 2026.",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "incose-dutch-se-days-2026",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 72,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 73,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T23:04:03+00:00"
     },
     {
@@ -5767,13 +5608,13 @@
         "The canonical chapter page explicitly states 08:00–16:00 EST. This takes precedence over conflicting EDT/UTC labels on the global listing.",
         "Official organiser page and location checked 18 October 2026."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "incose-new-england-fall-workshop-2026",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 72,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 73,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T23:04:03+00:00"
     },
     {
@@ -5967,11 +5808,13 @@
       "interpretation": "",
       "price": "See organiser",
       "access": "See organiser",
-      "notes": [],
+      "notes": [
+        "No longer found in the latest source listing; confirmation needed."
+      ],
       "lastSeen": "2026-12-31T12:29:57+00:00",
       "sourceUid": "https://ifsr.org/event/25th-international-symposium-on-knowledge-and-systems-sciences-kss2026/#event",
       "recurrenceId": "",
-      "stale": false,
+      "stale": true,
       "calendarEligible": true,
       "sequence": 1,
       "updatedAt": "2026-12-26T18:01:11+00:00",
@@ -6076,7 +5919,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2205036728",
       "recurrenceId": "2026-11-15 12:00:00-05:00",
       "stale": false,
@@ -6232,13 +6075,13 @@
       "notes": [
         "Manually checked against the SCiO event page on 30 October 2026. Check the organiser for later changes."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november-2026",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 45,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 46,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-05T16:41:47+00:00"
     },
     {
@@ -6290,13 +6133,13 @@
         "Venue reference: https://tdse.org/informationen/allgemeines.html",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "incose-tdse-2026",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 72,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 73,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T23:04:03+00:00"
     },
     {
@@ -6445,13 +6288,13 @@
       "notes": [
         "Public organiser Facebook event and linked Eventbrite page checked 2 November 2026: both display 16:30–18:30 GMT, equivalent to 17:30–19:30 Europe/Rome. Public event visibility does not remove the stated Community-membership restriction."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "complexity-institute-luca-ferri-2026-11-17",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 55,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 56,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-11-02T08:51:53+00:00"
     },
     {
@@ -6497,7 +6340,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2195664710",
       "recurrenceId": "2026-11-18",
       "stale": false,
@@ -6551,13 +6394,13 @@
       "price": "�575 for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/leading-with-learning/#session-5-2026-11-18",
       "recurrenceId": "2026-11-18",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -6654,7 +6497,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2026-11-18 12:00:00-05:00",
       "stale": false,
@@ -6760,13 +6603,13 @@
         "Date, time, hybrid format, and speakers checked against Guild and the organiser's event page on 9 November 2026. Toronto time is 18:30–20:15 EST on 18 November; UK time is 23:30 GMT on 18 November to 01:15 GMT on 19 November.",
         "Cost is not stated on the accessible event pages; check registration."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://guild.host/events/systems-of-traditional-si2lqm",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 44,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 45,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-11-09T09:30:10+00:00"
     },
     {
@@ -6967,7 +6810,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2205608865",
       "recurrenceId": "2026-11-19 12:30:00-05:00",
       "stale": false,
@@ -7223,7 +7066,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2205605753",
       "recurrenceId": "2026-11-20 12:00:00-05:00",
       "stale": false,
@@ -7379,7 +7222,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/intentional-communities-conference-2026/",
       "recurrenceId": "",
       "stale": false,
@@ -7548,13 +7391,13 @@
       "notes": [
         "Details transcribed from the System Dynamics Society announcement supplied for publication. The organiser's RSVP short link resolves to this event page. Direct automated verification of the page is restricted by robots.txt; check with the organiser before attending. New York time on 23 November is EST (UTC-05:00), equivalent to 12:00-13:00 UTC."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002755-1795417200-1795420800@systemdynamics.org",
       "recurrenceId": "2026-11-23 07:00:00-05:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 51,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 52,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-28T10:40:20+00:00"
     },
     {
@@ -7596,7 +7439,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2205616161",
       "recurrenceId": "2026-11-23 11:00:00-05:00",
       "stale": false,
@@ -7703,13 +7546,13 @@
         "Venue reference: https://www.asec2026.org.uk/Pages/Standard/General_Information/Venue",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "incose-asec-2026",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 72,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 73,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T23:04:03+00:00"
     },
     {
@@ -7863,13 +7706,13 @@
       "price": "�510 excluding VAT for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/relational-leadership/#session-7-2026-11-25",
       "recurrenceId": "2026-11-25",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -8060,7 +7903,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/a-taste-of-sociocracy-toronto/",
       "recurrenceId": "",
       "stale": false,
@@ -8206,7 +8049,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/sociocracy-in-toronto-intensive/",
       "recurrenceId": "",
       "stale": false,
@@ -8459,7 +8302,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/48d831be-35b8-4789-81ed-6ef517743032/",
       "recurrenceId": "",
       "stale": false,
@@ -8563,13 +8406,13 @@
       "price": "�575 for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/leading-with-learning/#session-6-2026-12-02",
       "recurrenceId": "2026-12-02",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -8612,7 +8455,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2205047512",
       "recurrenceId": "2026-12-02 12:00:00-05:00",
       "stale": false,
@@ -8708,7 +8551,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/free-info-session-december-2026/",
       "recurrenceId": "",
       "stale": false,
@@ -8762,7 +8605,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2205620523",
       "recurrenceId": "2026-12-03 12:00:00-05:00",
       "stale": false,
@@ -8964,7 +8807,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2205607123",
       "recurrenceId": "2026-12-04 12:00:00-05:00",
       "stale": false,
@@ -9361,7 +9204,7 @@
       "price": "0 USD",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/sociocracy-in-cooperatives-community-of-practice/",
       "recurrenceId": "",
       "stale": false,
@@ -9415,13 +9258,13 @@
       "price": "�510 excluding VAT for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/relational-leadership/#session-8-2026-12-09",
       "recurrenceId": "2026-12-09",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -9482,7 +9325,7 @@
       "notes": [
         "Title and 17:00–19:00 GMT times verified against the organiser’s event page on 6 November 2026."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2195681597",
       "recurrenceId": "2026-12-09 17:00:00-05:00",
       "stale": false,
@@ -9529,7 +9372,7 @@
       "price": "76.71 USD",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/roadmap-to-implement-sociocracy-december/",
       "recurrenceId": "",
       "stale": false,
@@ -9774,7 +9617,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/sociocracy-and-transformative-communication-dec/",
       "recurrenceId": "",
       "stale": false,
@@ -9928,7 +9771,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/community-of-practice-sociocratic-intentional-communities-3/2026-12-14/",
       "recurrenceId": "",
       "stale": false,
@@ -9975,7 +9818,7 @@
       "price": "76.71 USD",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/lets-build-the-future/",
       "recurrenceId": "",
       "stale": false,
@@ -10371,7 +10214,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2026-12-16 12:00:00-05:00",
       "stale": false,
@@ -10418,7 +10261,7 @@
       "price": "0 USD",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.sociocracyforall.org/event/sociocracy-permaculture-community-of-practice/2026-12-16/",
       "recurrenceId": "",
       "stale": false,
@@ -10780,7 +10623,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2205608576",
       "recurrenceId": "2026-12-19 12:30:00-05:00",
       "stale": false,
@@ -10834,7 +10677,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2225476854",
       "recurrenceId": "2026-12-20 12:00:00-05:00",
       "stale": false,
@@ -10880,11 +10723,13 @@
       "interpretation": "",
       "price": "See organiser",
       "access": "See organiser",
-      "notes": [],
+      "notes": [
+        "No longer found in the latest source listing; confirmation needed."
+      ],
       "lastSeen": "2026-12-31T12:29:57+00:00",
       "sourceUid": "70736-1797840000-1798736400@iscpif.fr",
       "recurrenceId": "2026-12-21 08:00:00+02:00",
-      "stale": false,
+      "stale": true,
       "calendarEligible": true,
       "sequence": 4,
       "updatedAt": "2026-12-31T12:29:57+00:00",
@@ -10991,6 +10836,55 @@
       "firstSeen": "2026-09-05T16:50:03+00:00"
     },
     {
+      "id": "f0b6298b0e0ea3cd1c53436d",
+      "title": "Férié",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "allDay": true,
+      "timezone": "Europe/Paris",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "",
+      "url": "https://iscpif.fr/evenements/ferie-12/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [
+        "Date-only listing; check the organiser for session times."
+      ],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "68741-1798761600-1798847999@iscpif.fr",
+      "recurrenceId": "2027-01-01",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
       "id": "b39164ce325aea6d25b88065",
       "title": "When Money Isn't Fungible: A Stock-and-Flow Interpretation of Mental Accounting",
       "start": "2027-01-05T11:00:00-05:00",
@@ -11082,7 +10976,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10003098-1799344800-1799348400@www.sociocracyforall.org",
       "recurrenceId": "2027-01-07 18:00:00+00:00",
       "stale": false,
@@ -11134,7 +11028,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002521-1799666100-1799671500@www.sociocracyforall.org",
       "recurrenceId": "2027-01-11 11:15:00-05:00",
       "stale": false,
@@ -11243,6 +11137,53 @@
       "firstSeen": "2026-09-10T09:00:26+00:00"
     },
     {
+      "id": "34e4293aa2ee59d505b2c913",
+      "title": "Conception d’une nouvelle formation « Introduction à la Gestion des Données Sensibles : le cas des données du microbiome humain »",
+      "start": "2027-01-13T09:00:00+02:00",
+      "end": "2027-01-13T17:30:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "C’est un atelier qui réunit l’équipe pédagogique responsable de la formation Conception d’une nouvelle formation « Introduction à la Gestion des Données Sensibles : le cas des données du microbiome humain » afin de faire un test en présentiel.",
+      "url": "https://iscpif.fr/evenements/conception-dune-nouvelle-formation-introduction-a-la-gestion-des-donnees-sensibles-le-cas-des-donnees-du-microbiome-humain/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70761-1799830800-1799861400@iscpif.fr",
+      "recurrenceId": "2027-01-13 09:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
       "id": "caf49aa274590bf1d9f905bd",
       "title": "Relational Leadership � session 9",
       "start": "2027-01-13T09:30:00+00:00",
@@ -11287,13 +11228,13 @@
       "price": "�510 excluding VAT for the full course; check organiser",
       "access": "Full-course registration required",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.thempra.org.uk/thempra/our-courses/relational-leadership/#session-9-2027-01-13",
       "recurrenceId": "2027-01-13",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -11335,7 +11276,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2225487673",
       "recurrenceId": "2027-01-13 12:00:00-05:00",
       "stale": false,
@@ -11382,7 +11323,7 @@
       "price": "0 EUR",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://csh.ac.at/events/wednesday-talk-with-elisa-omodei/",
       "recurrenceId": "",
       "stale": false,
@@ -11429,7 +11370,7 @@
       "price": "0 EUR",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://csh.ac.at/events/dis-lecture-sociological-theory-and-the-problem-of-subjectivity-in-computational-social-science/",
       "recurrenceId": "",
       "stale": false,
@@ -11437,6 +11378,53 @@
       "sequence": 0,
       "updatedAt": "2026-12-11T21:04:27+00:00",
       "firstSeen": "2026-12-11T21:04:27+00:00"
+    },
+    {
+      "id": "0cea0b9e5207b2e95c0d4494",
+      "title": "ANSES",
+      "start": "2027-01-15T09:00:00+02:00",
+      "end": "2027-01-15T18:00:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "",
+      "url": "https://iscpif.fr/evenements/anses/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70643-1800003600-1800036000@iscpif.fr",
+      "recurrenceId": "2027-01-15 09:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "c9d599a823c77845d2ab14c9",
@@ -11479,7 +11467,7 @@
       "price": "FREE",
       "access": "NL Members + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-nl-monthly-meeting-january-2027-live-woerden-and-dutch",
       "recurrenceId": "",
       "stale": false,
@@ -11528,7 +11516,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/a8ad6479-58ac-4e93-8807-cba7de02ccbe/",
       "recurrenceId": "",
       "stale": false,
@@ -11536,6 +11524,194 @@
       "sequence": 0,
       "updatedAt": "2026-09-16T09:22:03+00:00",
       "firstSeen": "2026-09-16T09:22:03+00:00"
+    },
+    {
+      "id": "9ef17dd0783e19d5772de57f",
+      "title": "Réunion de montage MobiGen shakerspace",
+      "start": "2027-01-18T09:00:00+02:00",
+      "end": "2027-01-18T13:00:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Réunion de montage d’un projet INRAE sur la génétique de la résistance",
+      "url": "https://iscpif.fr/evenements/reunion-de-montage-mobigen-2/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70537-1800262800-1800277200@iscpif.fr",
+      "recurrenceId": "2027-01-18 09:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
+      "id": "f650d73c036277ad34a761b6",
+      "title": "Expliquer et explorer avec l'improvisation théâtrale",
+      "start": "2027-01-18T09:30:00+02:00",
+      "end": "2027-01-18T12:30:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Cette formation vise à donner un premier bagage technique de l’improvisation théâtrale à des chercheurs, ingénieurs ou médiateurs scientifiques pour la vulgarisation scientifique et la recherche opérationnelle.",
+      "url": "https://iscpif.fr/evenements/expliquer-et-explorer-avec-limprovisation-theatrale/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70420-1800264600-1800275400@iscpif.fr",
+      "recurrenceId": "2027-01-18 09:30:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
+      "id": "aa63bfa6859ced93ab660c7d",
+      "title": "Réunion de montage MobiGen",
+      "start": "2027-01-18T13:00:00+02:00",
+      "end": "2027-01-19T17:30:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Réunion de montage d’un projet INRAE sur la génétique de la résistance",
+      "url": "https://iscpif.fr/evenements/reunion-de-montage-mobigen/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70533-1800277200-1800379800@iscpif.fr",
+      "recurrenceId": "2027-01-18 13:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
+      "id": "2ced3cd8cb0219ae2186eebc",
+      "title": "Alliance médias et réseaux sociaux",
+      "start": "2027-01-18T13:30:00+02:00",
+      "end": "2027-01-18T21:00:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "",
+      "url": "https://iscpif.fr/evenements/alliance-medias-et-reseaux-sociaux/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "71054-1800279000-1800306000@iscpif.fr",
+      "recurrenceId": "2027-01-18 13:30:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "3ba4b6e7432a5cc34e37d1d4",
@@ -11576,7 +11752,7 @@
       "price": "FREE",
       "access": "All welcome",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-uk-virtual-open-meeting-january-2027",
       "recurrenceId": "",
       "stale": false,
@@ -11636,6 +11812,53 @@
       "firstSeen": "2026-10-03T09:56:02+00:00"
     },
     {
+      "id": "02243913156af08784ee4a3c",
+      "title": "Semaine Européenne de l'Indépendance Numérique",
+      "start": "2027-01-20T08:00:00+02:00",
+      "end": "2027-01-20T17:00:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Les récentes sanctions des États-Unis contre la cour pénale internationale ont démontré l’extrême vulnérabilité des institutions qui se rendent dépendantes de services numériques soumis à une réglementation extra-territoriale. De nombreuses institutions, dont le CNRS, ont réagi en changeant leurs pratiques numériques par l’utilisation de services libres ou au minimum soumis aux réglementations eur",
+      "url": "https://iscpif.fr/evenements/evenement-isc/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "69242-1800432000-1800464400@iscpif.fr",
+      "recurrenceId": "2027-01-20 08:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
       "id": "520d757d15d93b59522bf299",
       "title": "VSM-AI Special Integration Group",
       "start": "2027-01-20T12:00:00-05:00",
@@ -11675,7 +11898,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-01-20 12:00:00-05:00",
       "stale": false,
@@ -11723,7 +11946,7 @@
       "price": "FREE",
       "access": "All welcome",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-north-america-first-step",
       "recurrenceId": "",
       "stale": false,
@@ -11770,7 +11993,7 @@
       "price": "0 EUR",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://csh.ac.at/events/wednesday-talk-with-hiroki-sayama-binghamton-university/",
       "recurrenceId": "",
       "stale": false,
@@ -11817,7 +12040,7 @@
       "price": "0 EUR",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://csh.ac.at/events/wednesday-salon-why-knowledge-is-hard-to-buy/",
       "recurrenceId": "",
       "stale": false,
@@ -11866,7 +12089,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://csh.ac.at/events/human-nature-relations-towards-a-comparative-understanding-of-ecosystems-and-their-resilience/",
       "recurrenceId": "",
       "stale": false,
@@ -11874,6 +12097,100 @@
       "sequence": 0,
       "updatedAt": "2026-12-11T21:04:27+00:00",
       "firstSeen": "2026-12-11T21:04:27+00:00"
+    },
+    {
+      "id": "37d96ed0ffaf8d23d29ef3ed",
+      "title": "Semaine Européenne de l'Indépendance Numérique 2",
+      "start": "2027-01-21T09:00:00+02:00",
+      "end": "2027-01-21T13:30:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Les récentes sanctions des États-Unis contre la cour pénale internationale ont démontré l’extrême vulnérabilité des institutions qui se rendent dépendantes de services numériques soumis à une réglementation extra-territoriale. De nombreuses institutions, dont le CNRS, ont réagi en changeant leurs pratiques numériques par l’utilisation de services libres ou au minimum soumis aux réglementations eur",
+      "url": "https://iscpif.fr/evenements/evenement-isc-2/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70879-1800522000-1800538200@iscpif.fr",
+      "recurrenceId": "2027-01-21 09:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
+      "id": "35f4f595af0adcdf8c305f09",
+      "title": "Assemblée Générale de l'Association AFSCET",
+      "start": "2027-01-21T14:00:00+02:00",
+      "end": "2027-01-21T17:30:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "L’association AFSCET s’est fixé pour mission d’être un de ces lieux d’échange où peuvent être confrontés pratiques et enseignements issus d’horizons divers. Ces échanges sont ancrés dans la systémique, démarche de pensée complexe issue de la théorie de l’Information et de la cybernétique. La systémique privilégie l’approche transdisciplinaire, comme les sciences de la complexité et celles de la co",
+      "url": "https://iscpif.fr/evenements/assemblee-generale-de-lassociation-afscet/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70733-1800540000-1800552600@iscpif.fr",
+      "recurrenceId": "2027-01-21 14:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "55c289d29789c269f2fc241c",
@@ -11967,7 +12284,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10003317-1800550800-1800554400@www.sociocracyforall.org",
       "recurrenceId": "2027-01-21 17:00:00+00:00",
       "stale": false,
@@ -12017,7 +12334,7 @@
       "price": "30 euro (werkingskost, we voorzien drank en broodjes)",
       "access": "Members only + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/deep-dive-intervisie-critical-systems-heuristics-1",
       "recurrenceId": "",
       "stale": false,
@@ -12025,6 +12342,102 @@
       "sequence": 16,
       "updatedAt": "2026-12-31T12:29:57+00:00",
       "firstSeen": "2026-09-05T16:41:47+00:00"
+    },
+    {
+      "id": "8d8b863160e2a8eb1d4c9f31",
+      "title": "Semaine Européenne de l'Indépendance Numérique 2. 5",
+      "start": "2027-01-22",
+      "end": "2027-01-23",
+      "allDay": true,
+      "timezone": "Europe/Paris",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Les récentes sanctions des États-Unis contre la cour pénale internationale ont démontré l’extrême vulnérabilité des institutions qui se rendent dépendantes de services numériques soumis à une réglementation extra-territoriale. De nombreuses institutions, dont le CNRS, ont réagi en changeant leurs pratiques numériques par l’utilisation de services libres ou au minimum soumis aux réglementations eur",
+      "url": "https://iscpif.fr/evenements/evenement-isc-2-3/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [
+        "Date-only listing; check the organiser for session times."
+      ],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70883-1800576000-1800662399@iscpif.fr",
+      "recurrenceId": "2027-01-22",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
+      "id": "550c423c4b8a9343bd267332",
+      "title": "Assemblée générale du projet lauréat GEOSIC du PEPR TRACCS",
+      "start": "2027-01-22T09:00:00+02:00",
+      "end": "2027-01-22T17:30:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Il s’agit de l’AG du projet lauréat GEOSIC du PEPR TRACCS. Le PEPR vise à améliorer la modélisation climatique et les projections climatiques, et développer des services climatiques en France. La recherche dans le PEPR TRACCS vise, par exemple, à mieux décrire le système complexe qu’est le système climatique et quantifier les incertitudes associées. Le projet lauréat GEOSIC se focalise en particul",
+      "url": "https://iscpif.fr/evenements/assemblee-generale-du-projet-laureat-geosic-du-pepr-traccs/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70749-1800608400-1800639000@iscpif.fr",
+      "recurrenceId": "2027-01-22 09:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "faacdf6592b29a74b31e6345",
@@ -12069,7 +12482,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10003280-1800637200-1800644400@www.sociocracyforall.org",
       "recurrenceId": "2027-01-22 17:00:00+00:00",
       "stale": false,
@@ -12077,6 +12490,55 @@
       "sequence": 0,
       "updatedAt": "2026-12-26T18:01:11+00:00",
       "firstSeen": "2026-12-26T18:01:11+00:00"
+    },
+    {
+      "id": "3f39033e9daa531de7637eac",
+      "title": "Semaine Européenne de l'Indépendance Numérique 3",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "allDay": true,
+      "timezone": "Europe/Paris",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Les récentes sanctions des États-Unis contre la cour pénale internationale ont démontré l’extrême vulnérabilité des institutions qui se rendent dépendantes de services numériques soumis à une réglementation extra-territoriale. De nombreuses institutions, dont le CNRS, ont réagi en changeant leurs pratiques numériques par l’utilisation de services libres ou au minimum soumis aux réglementations eur",
+      "url": "https://iscpif.fr/evenements/evenement-isc-2-2/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [
+        "Date-only listing; check the organiser for session times."
+      ],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70881-1800835200-1801094399@iscpif.fr",
+      "recurrenceId": "2027-01-25",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "7a26e2b56211c76d41c72024",
@@ -12117,7 +12579,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "12016-1800950400-1801245600@metaphorum.org",
       "recurrenceId": "2027-01-26 08:00:00+00:00",
       "stale": false,
@@ -12125,6 +12587,101 @@
       "sequence": 1,
       "updatedAt": "2026-12-26T18:01:11+00:00",
       "firstSeen": "2026-11-03T12:04:18+00:00"
+    },
+    {
+      "id": "c7e4b1f316c883e0c10c5c16",
+      "title": "Journée de stratégie de l'infrastructure France LIfe Imaging",
+      "start": "2027-01-26T08:30:00+02:00",
+      "end": "2027-01-26T17:30:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "L’objectif est d’échanger avec les chercheuses et les chercheurs de l’infrastructure de recherche en imagerie biomédicale France Life Imaging, FLI, pour dresser les thématiques et les orientation du futur proche pour l’infrastructure et la stratégie de développement. https://www.francelifeimaging.fr",
+      "url": "https://iscpif.fr/evenements/france-life-imaging/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "71025-1800952200-1800984600@iscpif.fr",
+      "recurrenceId": "2027-01-26 08:30:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
+      "id": "b316382ef2211fb9e277b352",
+      "title": "SCiO UK Virtual Development Event - January 2027",
+      "start": "2027-01-26T13:00:00+00:00",
+      "end": "2027-01-26T15:00:00+00:00",
+      "allDay": false,
+      "timezone": "Europe/London",
+      "location": "Online event",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "locationPrecision": null,
+      "format": "online",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "SCiO UK",
+      "organisationIds": [
+        "scio"
+      ],
+      "topics": [
+        "systems",
+        "cybernetics"
+      ],
+      "description": "",
+      "url": "https://www.systemspractice.org/events/scio-uk-virtual-development-event-january-2027",
+      "sources": [
+        {
+          "id": "scio",
+          "name": "SCiO — international chapters",
+          "url": "https://www.systemspractice.org/events/scio-uk-virtual-development-event-january-2027"
+        }
+      ],
+      "status": "scheduled",
+      "language": "English",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "FREE to members",
+      "access": "Members only",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "https://www.systemspractice.org/events/scio-uk-virtual-development-event-january-2027",
+      "recurrenceId": "",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "f3ec09002d3ce63e5040297f",
@@ -12168,7 +12725,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2195686600",
       "recurrenceId": "2027-01-27",
       "stale": false,
@@ -12178,12 +12735,12 @@
       "firstSeen": "2026-10-29T10:57:46+00:00"
     },
     {
-      "id": "ce5c96bde1a4f4fb0ea8e03d",
+      "id": "fcdd03984a8e3710fe2dac97",
       "title": "11th Business Systems Laboratory International Symposium: The end of “One World”: Systemic Consequences of De-Globalization",
       "start": "2027-01-27T13:00:00+01:00",
       "end": "2027-01-29T18:00:00+01:00",
       "allDay": false,
-      "timezone": "Europe/Vienna",
+      "timezone": "Europe/Berlin",
       "location": "Università di Napoli “Federico II”, via Partenope, 36, Napoli, Italy",
       "country": "Italy",
       "latitude": null,
@@ -12207,12 +12764,17 @@
         {
           "id": "ifsr",
           "name": "International Federation for Systems Research (IFSR)",
-          "url": "https://ifsr.org/events/month/2027-01/"
+          "url": "https://ifsr.org/events/month/?ical=1"
         },
         {
           "id": "ifsr",
           "name": "International Federation for Systems Research (IFSR)",
-          "url": "https://ifsr.org/events/list/"
+          "url": "https://ifsr.org/event/11th-business-systems-laboratory-international-symposium-the-end-of-one-world-systemic-consequences-of-de-globalization/"
+        },
+        {
+          "id": "ifsr",
+          "name": "International Federation for Systems Research (IFSR)",
+          "url": "https://ifsr.org/events/2027-01-29/"
         }
       ],
       "status": "scheduled",
@@ -12222,14 +12784,14 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
-      "sourceUid": "https://ifsr.org/event/11th-business-systems-laboratory-international-symposium-the-end-of-one-world-systemic-consequences-of-de-globalization/#event",
-      "recurrenceId": "",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "2641-1801054800-1801245600@ifsr.org",
+      "recurrenceId": "2027-01-27 13:00:00+01:00",
       "stale": false,
       "calendarEligible": true,
       "sequence": 0,
-      "updatedAt": "2026-12-26T18:01:11+00:00",
-      "firstSeen": "2026-12-26T18:01:11+00:00"
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "d34fe30f13d7b41891a4993e",
@@ -12274,7 +12836,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10003574-1801062000-1801072800@www.sociocracyforall.org",
       "recurrenceId": "2027-01-27 15:00:00+00:00",
       "stale": false,
@@ -12282,6 +12844,100 @@
       "sequence": 1,
       "updatedAt": "2026-12-30T12:00:10+00:00",
       "firstSeen": "2026-12-26T18:01:11+00:00"
+    },
+    {
+      "id": "c76db5978964dcd09169efb2",
+      "title": "Comité de Pilotage IBISBA",
+      "start": "2027-01-28T09:00:00+02:00",
+      "end": "2027-01-28T17:30:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "La réunion est un comité de gouvernance de l’infrastructure européenne IBISBA. Le comité est composé de personnes provenant d’environ 10 pays européens.",
+      "url": "https://iscpif.fr/evenements/comite-de-pilotage-ibisba/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "70907-1801126800-1801157400@iscpif.fr",
+      "recurrenceId": "2027-01-28 09:00:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
+    },
+    {
+      "id": "489e627327b63cf809815481",
+      "title": "Réunion PEPR LUMA",
+      "start": "2027-01-28T09:30:00+02:00",
+      "end": "2027-01-28T12:00:00+02:00",
+      "allDay": false,
+      "timezone": "Europe/Helsinki",
+      "location": "ISC-PIF, 113 rue Nationale, Paris, Paris, 75013, France",
+      "country": "France",
+      "latitude": 48.857,
+      "longitude": 2.352,
+      "locationPrecision": "city",
+      "format": "in-person",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "Institut des systèmes complexes Paris Île-de-France",
+      "organisationIds": [
+        "iscpif"
+      ],
+      "topics": [
+        "complexity"
+      ],
+      "description": "Réunion scientifique dans le cadre du PEPR LUMA sur les interactions lumière-matière, co-piloté par le CEA et le CNRS.",
+      "url": "https://iscpif.fr/evenements/reunion-pepr-luma/",
+      "sources": [
+        {
+          "id": "iscpif",
+          "name": "Institut des systèmes complexes Paris Île-de-France",
+          "url": "https://iscpif.fr/evenements/?lang=en%2F&ical=1"
+        }
+      ],
+      "status": "scheduled",
+      "language": "Not specified",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "See organiser",
+      "access": "See organiser",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "71056-1801128600-1801137600@iscpif.fr",
+      "recurrenceId": "2027-01-28 09:30:00+02:00",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "043f3fc354ac8095f3db9b2c",
@@ -12331,13 +12987,13 @@
         "Official organiser page and location checked 18 October 2026.",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "incose-international-workshop-2027",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 72,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 73,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T23:04:03+00:00"
     },
     {
@@ -12383,7 +13039,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002522-1802085300-1802090700@www.sociocracyforall.org",
       "recurrenceId": "2027-02-08 11:15:00-05:00",
       "stale": false,
@@ -12485,7 +13141,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10003063-1802246400-1815584400@www.sociocracyforall.org",
       "recurrenceId": "2027-02-10 08:00:00-05:00",
       "stale": false,
@@ -12548,13 +13204,13 @@
         "Previously cached feed timestamps began on 11 February, conflicting with its own description and the supplied announcement specifying 12 February. Corrected to a date-only 12 February listing; existing subscription identity retained.",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002660-1802340000-1802451600@systemdynamics.org",
       "recurrenceId": "2027-02-11 10:00:00+11:00",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 54,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 55,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-05T16:50:03+00:00"
     },
     {
@@ -12598,7 +13254,7 @@
       "price": "FREE",
       "access": "NL Members + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-nl-monthly-meeting-february-2027-live-woerden-and-dutch",
       "recurrenceId": "",
       "stale": false,
@@ -12647,7 +13303,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-02-17 12:00:00-05:00",
       "stale": false,
@@ -12697,7 +13353,7 @@
       "price": "30 euro (werkingskost, we voorzien drank en broodjes)",
       "access": "Members only + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/deep-dive-intervisie-critical-systems-heuristics-3",
       "recurrenceId": "",
       "stale": false,
@@ -12705,6 +13361,54 @@
       "sequence": 16,
       "updatedAt": "2026-12-31T12:29:57+00:00",
       "firstSeen": "2026-09-05T16:41:47+00:00"
+    },
+    {
+      "id": "752c3033e361deb535f3d161",
+      "title": "SCiO UK Virtual Development Event - February 2027",
+      "start": "2027-02-23T13:30:00+00:00",
+      "end": "2027-02-23T15:30:00+00:00",
+      "allDay": false,
+      "timezone": "Europe/London",
+      "location": "Online event",
+      "country": "",
+      "latitude": null,
+      "longitude": null,
+      "locationPrecision": null,
+      "format": "online",
+      "audienceCountries": [],
+      "audienceRegions": [],
+      "organiser": "SCiO UK",
+      "organisationIds": [
+        "scio"
+      ],
+      "topics": [
+        "systems",
+        "cybernetics"
+      ],
+      "description": "",
+      "url": "https://www.systemspractice.org/events/scio-uk-virtual-development-event-february-2027",
+      "sources": [
+        {
+          "id": "scio",
+          "name": "SCiO — international chapters",
+          "url": "https://www.systemspractice.org/events/scio-uk-virtual-development-event-february-2027"
+        }
+      ],
+      "status": "scheduled",
+      "language": "English",
+      "languageRequirement": "",
+      "interpretation": "",
+      "price": "FREE to members",
+      "access": "Members only",
+      "notes": [],
+      "lastSeen": "2027-01-01T12:57:41+00:00",
+      "sourceUid": "https://www.systemspractice.org/events/scio-uk-virtual-development-event-february-2027",
+      "recurrenceId": "",
+      "stale": false,
+      "calendarEligible": true,
+      "sequence": 0,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
+      "firstSeen": "2027-01-01T12:57:41+00:00"
     },
     {
       "id": "8a01d8d95b35fce685bbe6b4",
@@ -12746,7 +13450,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://csh.ac.at/events/winter-school-2027/",
       "recurrenceId": "",
       "stale": false,
@@ -12798,7 +13502,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002523-1804504500-1804509900@www.sociocracyforall.org",
       "recurrenceId": "2027-03-08 11:15:00-05:00",
       "stale": false,
@@ -12897,7 +13601,7 @@
       "price": "FREE",
       "access": "NL Members + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-nl-monthly-meeting-march-2027-live-woerden-and-dutch",
       "recurrenceId": "",
       "stale": false,
@@ -12994,7 +13698,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "12018-1805270400-1805479200@metaphorum.org",
       "recurrenceId": "2027-03-17 08:00:00+00:00",
       "stale": false,
@@ -13043,7 +13747,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-03-17 12:00:00-04:00",
       "stale": false,
@@ -13093,7 +13797,7 @@
       "price": "30 euro (werkingskost, we voorzien drank en broodjes)",
       "access": "Members only + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/deep-dive-intervisie-critical-systems-heuristics-4",
       "recurrenceId": "",
       "stale": false,
@@ -13192,7 +13896,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "12147-1807016400-1808848800@metaphorum.org",
       "recurrenceId": "2027-04-06 13:00:00+01:00",
       "stale": false,
@@ -13242,7 +13946,7 @@
       "price": "FREE",
       "access": "NL Members + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-nl-monthly-meeting-april-2027-live-woerden-and-dutch",
       "recurrenceId": "",
       "stale": false,
@@ -13299,13 +14003,13 @@
         "Official organiser page and location checked 18 October 2026.",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "incose-cser-2027",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 72,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 73,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T23:04:03+00:00"
     },
     {
@@ -13351,7 +14055,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002524-1807528500-1807533900@www.sociocracyforall.org",
       "recurrenceId": "2027-04-12 11:15:00-04:00",
       "stale": false,
@@ -13498,7 +14202,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-04-21 12:00:00-04:00",
       "stale": false,
@@ -13548,7 +14252,7 @@
       "price": "FREE",
       "access": "NL Members + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-nl-monthly-meeting-may-2027-live-woerden-and-dutch",
       "recurrenceId": "",
       "stale": false,
@@ -13600,7 +14304,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002525-1809947700-1809953100@www.sociocracyforall.org",
       "recurrenceId": "2027-05-10 11:15:00-04:00",
       "stale": false,
@@ -13698,7 +14402,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-05-19 12:00:00-04:00",
       "stale": false,
@@ -13748,7 +14452,7 @@
       "price": "30 euro (werkingskost, we voorzien drank en broodjes)",
       "access": "Members only + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/deep-dive-intervisie-critical-systems-heuristics-5",
       "recurrenceId": "",
       "stale": false,
@@ -13797,7 +14501,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/8d8fa1dd-bb50-40f5-b856-0624fc61c8fc/",
       "recurrenceId": "",
       "stale": false,
@@ -13846,7 +14550,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/2443de27-30ce-40b5-829c-007439a06699/",
       "recurrenceId": "",
       "stale": false,
@@ -13946,7 +14650,7 @@
       "price": "FREE",
       "access": "NL Members + Guests",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.systemspractice.org/events/scio-nl-monthly-meeting-june-2027-live-woerden-and-dutch",
       "recurrenceId": "",
       "stale": false,
@@ -14048,7 +14752,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002526-1812971700-1812977100@www.sociocracyforall.org",
       "recurrenceId": "2027-06-14 11:15:00-04:00",
       "stale": false,
@@ -14105,13 +14809,13 @@
       "notes": [
         "The page title and URL retain 2026, but its current Time & Location explicitly gives 16-18 June 2027. Confirm this discrepancy with WOSC before booking."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://www.wosc.world/event-details/wosc-congress-2026-addressing-planetary-challenges",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 129,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 130,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-09-09T08:23:11+00:00"
     },
     {
@@ -14154,7 +14858,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-06-16 12:00:00-04:00",
       "stale": false,
@@ -14203,7 +14907,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2226217565",
       "recurrenceId": "2027-06-16 13:00:00+02:00",
       "stale": false,
@@ -14251,7 +14955,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU2191231031",
       "recurrenceId": "2027-06-23 13:00:00+02:00",
       "stale": false,
@@ -14353,7 +15057,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002527-1815390900-1815396300@www.sociocracyforall.org",
       "recurrenceId": "2027-07-12 11:15:00-04:00",
       "stale": false,
@@ -14461,13 +15165,13 @@
         "Official organiser page and location checked 18 October 2026.",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "incose-international-symposium-2027",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 72,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 73,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-10-18T23:04:03+00:00"
     },
     {
@@ -14510,7 +15214,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-07-21 12:00:00-04:00",
       "stale": false,
@@ -14559,7 +15263,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/5bc59df7-f92a-47d3-8f82-c4f18928f4f6/",
       "recurrenceId": "",
       "stale": false,
@@ -14606,7 +15310,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002528-1817810100-1817815500@www.sociocracyforall.org",
       "recurrenceId": "2027-08-09 11:15:00-04:00",
       "stale": false,
@@ -14705,7 +15409,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-08-18 12:00:00-04:00",
       "stale": false,
@@ -14755,13 +15459,13 @@
         "Official conference, venue and thematic-session call pages checked 5 November 2026. Conference runs 12-15 September; calendar end 16 September is exclusive. Session times, fees and registration availability are not established. Venue: https://2027.fedcsis.org/venue ; call: https://2027.fedcsis.org/node/74",
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "fedcsis-2027",
       "recurrenceId": "",
       "stale": false,
       "calendarEligible": true,
-      "sequence": 49,
-      "updatedAt": "2026-12-31T12:29:57+00:00",
+      "sequence": 50,
+      "updatedAt": "2027-01-01T12:57:41+00:00",
       "firstSeen": "2026-11-05T13:24:51+00:00"
     },
     {
@@ -14802,7 +15506,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002529-1820834100-1820839500@www.sociocracyforall.org",
       "recurrenceId": "2027-09-13 11:15:00-04:00",
       "stale": false,
@@ -14901,7 +15605,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-09-15 12:00:00-04:00",
       "stale": false,
@@ -14950,7 +15654,7 @@
       "notes": [
         "Date-only listing; check the organiser for session times."
       ],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "https://cssociety.org/event/4815535f-a660-49a9-b82d-5ce91ba893e7/",
       "recurrenceId": "",
       "stale": false,
@@ -14997,7 +15701,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002530-1823253300-1823258700@www.sociocracyforall.org",
       "recurrenceId": "2027-10-11 11:15:00-04:00",
       "stale": false,
@@ -15096,7 +15800,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-10-20 12:00:00-04:00",
       "stale": false,
@@ -15143,7 +15847,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002531-1825672500-1825677900@www.sociocracyforall.org",
       "recurrenceId": "2027-11-08 11:15:00-05:00",
       "stale": false,
@@ -15242,7 +15946,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-11-17 12:00:00-05:00",
       "stale": false,
@@ -15289,7 +15993,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002532-1828696500-1828701900@www.sociocracyforall.org",
       "recurrenceId": "2027-12-13 11:15:00-05:00",
       "stale": false,
@@ -15388,7 +16092,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2027-12-15 12:00:00-05:00",
       "stale": false,
@@ -15435,7 +16139,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002533-1831115700-1831121100@www.sociocracyforall.org",
       "recurrenceId": "2028-01-10 11:15:00-05:00",
       "stale": false,
@@ -15534,7 +16238,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2028-01-19 12:00:00-05:00",
       "stale": false,
@@ -15581,7 +16285,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002534-1834139700-1834145100@www.sociocracyforall.org",
       "recurrenceId": "2028-02-14 11:15:00-05:00",
       "stale": false,
@@ -15630,7 +16334,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2028-02-16 12:00:00-05:00",
       "stale": false,
@@ -15677,7 +16381,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002535-1836558900-1836564300@www.sociocracyforall.org",
       "recurrenceId": "2028-03-13 11:15:00-04:00",
       "stale": false,
@@ -15726,7 +16430,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2028-03-15 12:00:00-04:00",
       "stale": false,
@@ -15773,7 +16477,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002536-1838978100-1838983500@www.sociocracyforall.org",
       "recurrenceId": "2028-04-10 11:15:00-04:00",
       "stale": false,
@@ -15822,7 +16526,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2028-04-19 12:00:00-04:00",
       "stale": false,
@@ -15869,7 +16573,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002537-1841397300-1841402700@www.sociocracyforall.org",
       "recurrenceId": "2028-05-08 11:15:00-04:00",
       "stale": false,
@@ -15918,7 +16622,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2028-05-17 12:00:00-04:00",
       "stale": false,
@@ -15965,7 +16669,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "10002538-1844421300-1844426700@www.sociocracyforall.org",
       "recurrenceId": "2028-06-12 11:15:00-04:00",
       "stale": false,
@@ -16014,7 +16718,7 @@
       "price": "See organiser",
       "access": "See organiser",
       "notes": [],
-      "lastSeen": "2026-12-31T12:29:57+00:00",
+      "lastSeen": "2027-01-01T12:57:41+00:00",
       "sourceUid": "TU1863187423",
       "recurrenceId": "2028-06-21 12:00:00-04:00",
       "stale": false,
