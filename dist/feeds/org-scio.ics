@@ -143,9 +143,9 @@ BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - November 2026
 DTSTART:20261116T183000Z
 DTEND:20261116T210000Z
-DTSTAMP:20270102T082034Z
+DTSTAMP:20270102T113713Z
 UID:76da874472c5593ae9184169@systemsmap.antlerboy.com
-SEQUENCE:47
+SEQUENCE:48
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  ion for systems practitioners and others. See the organiser’s page for c
@@ -154,7 +154,7 @@ DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  tps://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november
  -2026\nManually checked against the SCiO event page on 30 October 2026. Ch
  eck the organiser for later changes.
-LAST-MODIFIED:20270102T082034Z
+LAST-MODIFIED:20270102T113713Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
