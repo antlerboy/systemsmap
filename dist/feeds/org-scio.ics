@@ -143,9 +143,9 @@ BEGIN:VEVENT
 SUMMARY:SCiO UK Virtual Open Meeting - November 2026
 DTSTART:20261116T183000Z
 DTEND:20261116T210000Z
-DTSTAMP:20270101T125741Z
+DTSTAMP:20270102T082034Z
 UID:76da874472c5593ae9184169@systemsmap.antlerboy.com
-SEQUENCE:46
+SEQUENCE:47
 CATEGORIES:Cybernetics,Systems thinking
 DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  ion for systems practitioners and others. See the organiser’s page for c
@@ -154,7 +154,7 @@ DESCRIPTION:SCiO UK\nAn online open meeting with presentations and discuss
  tps://www.systemspractice.org/events/scio-uk-virtual-open-meeting-november
  -2026\nManually checked against the SCiO event page on 30 October 2026. Ch
  eck the organiser for later changes.
-LAST-MODIFIED:20270101T125741Z
+LAST-MODIFIED:20270102T082034Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -398,16 +398,21 @@ URL:https://www.systemspractice.org/events/scio-uk-virtual-open-meeting-ja
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SCiO North America: A first step
-DTSTART:20270120T140000Z
-DTEND:20270120T160000Z
-DTSTAMP:20261231T122957Z
+DTSTART:20270120T190000Z
+DTEND:20270120T210000Z
+DTSTAMP:20270102T082034Z
 UID:97752b9cfaedd27002bbd6c1@systemsmap.antlerboy.com
-SEQUENCE:1
-CATEGORIES:Systems thinking,Cybernetics
-DESCRIPTION:SCiO North America\n\nLanguage: English\nLanguage requirements
- : Not specified\nInterpretation: Not specified\nAccess: All welcome\nhttps
- ://www.systemspractice.org/events/scio-north-america-first-step
-LAST-MODIFIED:20261231T122957Z
+SEQUENCE:2
+CATEGORIES:Cybernetics,Systems thinking
+DESCRIPTION:SCiO North America\nFirst gathering of the new SCiO North Amer
+ ica regional chapter. The organiser explicitly specifies 14:00–16:00 US 
+ EST (19:00–21:00 UK).\nGeographic focus: Canada\, Mexico\, United States
+ \nLanguage: English\nLanguage requirements: Not specified\nInterpretation:
+  Not specified\nAccess: All welcome\nhttps://www.systemspractice.org/event
+ s/scio-north-america-first-step\nTime zone verified against the organiser
+ ’s event page on 2 January 2027\; this reviewed correction supersedes th
+ e listing-card parser’s incorrect UK time zone for this occurrence.
+LAST-MODIFIED:20270102T082034Z
 LOCATION:Online event
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
