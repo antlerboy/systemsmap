@@ -1552,5 +1552,39 @@
     "uid": "https://events.zoom.us/ev/AsJqkev_ZcUPAGluSOWc6DjQxYaYQGd9kagT_Drg23D5OITbNgOX~ArynT6gEsXmOQjjkOI_WuC2x3_EmtEFsynXLVcvT57PukTlDQGXyaqccCA#a-quest-for-roots-discussion",
     "recurrenceId": "2026-10-09T16:00:00+01:00",
     "submission": "https://github.com/antlerboy/systemsmap/issues/3"
+  },
+  {
+    "title": "SCiO North America: A first step",
+    "url": "https://www.systemspractice.org/events/scio-north-america-first-step",
+    "uid": "https://www.systemspractice.org/events/scio-north-america-first-step",
+    "organiser": "SCiO North America",
+    "start": "2027-01-20T14:00:00-05:00",
+    "end": "2027-01-20T16:00:00-05:00",
+    "timezone": "America/New_York",
+    "location": "Online event",
+    "format": "online",
+    "language": "English",
+    "price": "Free",
+    "access": "All welcome",
+    "topics": [
+      "systems",
+      "cybernetics"
+    ],
+    "audienceCountries": [
+      "United States",
+      "Canada",
+      "Mexico"
+    ],
+    "description": "First gathering of the new SCiO North America regional chapter. The organiser explicitly specifies 14:00–16:00 US EST (19:00–21:00 UK).",
+    "notes": [
+      "Time zone verified against the organiser’s event page on 2 January 2027; this reviewed correction supersedes the listing-card parser’s incorrect UK time zone for this occurrence."
+    ],
+    "discoverySources": [
+      {
+        "id": "scio",
+        "name": "SCiO — international chapters",
+        "url": "https://www.systemspractice.org/events/scio-north-america-first-step"
+      }
+    ]
   }
 ]
